@@ -6768,22 +6768,6 @@
     "category": "國際新聞"
   },
   {
-    "id": "6074168f58915bf1469d134a",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "神舟二十四號｜巴國太空人航天清真餐曝光 充滿家鄉風味",
-    "url": "https://www.stheadline.com/realtime-china/3642009/%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E5%9B%9B%E8%99%9F%E5%B7%B4%E5%9C%8B%E5%A4%AA%E7%A9%BA%E4%BA%BA%E8%88%AA%E5%A4%A9%E6%B8%85%E7%9C%9F%E9%A4%90%E6%9B%9D%E5%85%89-%E5%85%85%E6%BB%BF%E5%AE%B6%E9%84%89%E9%A2%A8%E5%91%B3",
-    "published_date": "2026-11-28",
-    "summary": [
-      "巴基斯坦籍太空人齊尚·阿里隨神舟二十四號進駐中國空間站，中方為其研製七款清真航天餐。",
-      "航天餐包括尼哈里牛肉、庫爾瑪羊肉、咖喱鷹嘴豆等家鄉風味，生產線全程採用清真標準。",
-      "齊尚·阿里為中國「天宮」首位外籍航天員，曾於伊斯蘭堡孔子學院學習中文並糾正發音。"
-    ],
-    "summary_version": 2,
-    "category": "內地新聞"
-  },
-  {
     "id": "a8f75b9dc884b2188b6dcd5c",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -7259,6 +7243,310 @@
       "解放軍新一代隱形戰機殲-35A今日飛抵珠海金灣機場，將首次以真機形式在1號館作近距離靜態展示。",
       "殲-35A由航空工業集團自主研製，屬單座雙發翼身融合布局，以制空作戰為主並兼顧對面作戰。",
       "該機兩年前珠海航展僅作十多秒掠空飛行，今次開放真機進館，分析指反映已進入批量列裝成熟階段。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "e92290c03a040e9189f6fa20",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "西班牙大選｜桑切斯承認落敗　特朗普：活該輸選舉  中右翼人民黨料夥極右組閣",
+    "url": "https://www.stheadline.com/realtime-world/3642527/%E8%A5%BF%E7%8F%AD%E7%89%99%E5%A4%A7%E9%81%B8%E6%A1%91%E5%88%87%E6%96%AF%E6%89%BF%E8%AA%8D%E8%90%BD%E6%95%97%E7%89%B9%E6%9C%97%E6%99%AE%E6%B4%BB%E8%A9%B2%E8%BC%B8%E9%81%B8%E8%88%89-%E4%B8%AD%E5%8F%B3%E7%BF%BC%E4%BA%BA%E6%B0%91%E9%BB%A8%E6%96%99%E5%A4%A5%E6%A5%B5%E5%8F%B3%E7%B5%84%E9%96%A3",
+    "published_date": "2026-11-30",
+    "summary": [
+      "西班牙大選點票逾九成，人民黨料成第一大黨，與呼聲黨合共取得過半議席。",
+      "桑切斯承認敗選，特朗普稱其表現糟糕、活該輸掉選舉。",
+      "人民黨與呼聲黨將談判組閣，極右勢力或首次進入中央政府。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "c16726b800d13cb8b97555aa",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "5旬漢失明36載獨力耕20畝地養豬雞  奮鬥故事感動全網︱有片",
+    "url": "https://www.stheadline.com/realtime-china/3642327/5%E6%97%AC%E6%BC%A2%E5%A4%B1%E6%98%8E36%E8%BC%89%E7%8D%A8%E5%8A%9B%E8%80%9520%E7%95%9D%E5%9C%B0%E9%A4%8A%E8%B1%AC%E9%9B%9E-%E5%A5%AE%E9%AC%A5%E6%95%85%E4%BA%8B%E6%84%9F%E5%8B%95%E5%85%A8%E7%B6%B2%E6%9C%89%E7%89%87",
+    "published_date": "2026-11-30",
+    "summary": [
+      "湖北利川56歲失明男子黃鳳澤失明36年，仍獨力耕種20畝地並養豬雞。",
+      "其自力更生故事經媒體報道後感動全網，政府部門及愛心人士上門慰問。",
+      "眼科專家指其視神經壞死不可逆轉，腦機接口技術仍未普及，復明希望渺茫。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "0ef58b26559419f1c7e8f508",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "第94屆國際刑警組織全體大會專題系列：籌備部隊篇｜歷史性首度在港揭幕 籌備工作盡顯「One Force」精神",
+    "url": "https://www.stheadline.com/breaking-news/3642317/%E7%AC%AC94%E5%B1%86%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E7%B5%84%E7%B9%94%E5%85%A8%E9%AB%94%E5%A4%A7%E6%9C%83%E5%B0%88%E9%A1%8C%E7%B3%BB%E5%88%97%E7%B1%8C%E5%82%99%E9%83%A8%E9%9A%8A%E7%AF%87%E6%AD%B7%E5%8F%B2%E6%80%A7%E9%A6%96%E5%BA%A6%E5%9C%A8%E6%B8%AF%E6%8F%AD%E5%B9%95-%E7%B1%8C%E5%82%99%E5%B7%A5%E4%BD%9C%E7%9B%A1%E9%A1%AFOne-Force%E7%B2%BE%E7%A5%9E",
+    "published_date": "2026-11-30",
+    "summary": [
+      "第94屆國際刑警組織全體大會首度在香港舉行，196個成員逾千名代表出席。",
+      "警隊2023年起籌備，設8人秘書處統籌安保、流程及禮賓等工作。",
+      "團隊研發互動式電子座位管理系統，獲國際刑警組織秘書長讚賞。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "769b38f0004a53a390f64ac9",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "龍翔道3車連環相撞 74歲的哥遭撞飛10米亡 28歲司機涉危駕致死被捕",
+    "url": "https://www.stheadline.com/breaking-news/3642516/%E9%BE%8D%E7%BF%94%E9%81%933%E8%BB%8A%E9%80%A3%E7%92%B0%E7%9B%B8%E6%92%9E-74%E6%AD%B2%E7%9A%84%E5%93%A5%E9%81%AD%E6%92%9E%E9%A3%9B10%E7%B1%B3%E4%BA%A1-28%E6%AD%B2%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%87%B4%E6%AD%BB%E8%A2%AB%E6%8D%95",
+    "published_date": "2026-11-30",
+    "summary": [
+      "龍翔道往觀塘方向凌晨發生三車連環相撞，一輛電單車起火。",
+      "74歲的士司機落車協助鐵騎士時遭另一的士撞飛約10米，送院不治。",
+      "28歲司機涉危險駕駛導致他人死亡被捕，龍翔道天橋往觀塘全線封閉。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "a6b9e7fbcfbc557f4a65c0f7",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜天水圍兩婦擅闖輕鐵路軌範圍打咭 女子如玩平衡木友人助拍照 網民：嫌命長",
+    "url": "https://www.stheadline.com/breaking-news/3642503/%E6%9C%89%E7%89%87%E5%A4%A9%E6%B0%B4%E5%9C%8D%E5%85%A9%E5%A9%A6%E6%93%85%E9%97%96%E8%BC%95%E9%90%B5%E8%B7%AF%E8%BB%8C%E7%AF%84%E5%9C%8D%E6%89%93%E5%92%AD-%E5%A5%B3%E5%AD%90%E5%A6%82%E7%8E%A9%E5%B9%B3%E8%A1%A1%E6%9C%A8%E5%8F%8B%E4%BA%BA%E5%8A%A9%E6%8B%8D%E7%85%A7-%E7%B6%B2%E6%B0%91%E5%AB%8C%E5%91%BD%E9%95%B7",
+    "published_date": "2026-11-30",
+    "summary": [
+      "兩名女子在天水圍後備輕鐵路軌張臂行走拍照，無視警告告示。",
+      "路軌旁告示列明嚴禁進入，違者可被罰款5,000元。",
+      "網民批評兩人行為危險，憂連累車長並要求罰款。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "2569d7d51b290bbbc2daea8d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "加國「Z罩杯」跨性別教師轉校遭預警  新校區被判歧視須賠$11萬",
+    "url": "https://www.stheadline.com/realtime-world/3642422/%E5%8A%A0%E5%9C%8BZ%E7%BD%A9%E6%9D%AF%E8%B7%A8%E6%80%A7%E5%88%A5%E6%95%99%E5%B8%AB%E8%BD%89%E6%A0%A1%E9%81%AD%E9%A0%90%E8%AD%A6-%E6%96%B0%E6%A0%A1%E5%8D%80%E8%A2%AB%E5%88%A4%E6%AD%A7%E8%A6%96%E9%A0%88%E8%B3%A011%E8%90%AC",
+    "published_date": "2026-11-29",
+    "summary": [
+      "加拿大跨性別教師勒米厄轉校後，學區委員會向家長發信預警，被裁定變相公開其身份。",
+      "勞資仲裁法庭裁定委員會構成性別歧視及違反職場安全法例，須賠償2萬加元。",
+      "勒米厄原於奧克維爾任教時屢遭投訴及炸彈恐嚇，2023年離職後轉往漢密爾頓教書。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "4f26eda64cd91c9bd1946736",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黎家盈返回地球順利出艙 鼓勵港澳年輕人勇於追夢：一齊加油｜神舟二十三號",
+    "url": "https://www.stheadline.com/realtime-china/3642408/%E9%BB%8E%E5%AE%B6%E7%9B%88%E8%BF%94%E5%9B%9E%E5%9C%B0%E7%90%83%E9%A0%86%E5%88%A9%E5%87%BA%E8%89%99-%E9%BC%93%E5%8B%B5%E6%B8%AF%E6%BE%B3%E5%B9%B4%E8%BC%95%E4%BA%BA%E5%8B%87%E6%96%BC%E8%BF%BD%E5%A4%A2%E4%B8%80%E9%BD%8A%E5%8A%A0%E6%B2%B9%E7%A5%9E%E8%88%9F%E4%BA%8C%E5%8D%81%E4%B8%89%E8%99%9F",
+    "published_date": "2026-11-29",
+    "summary": [
+      "黎家盈完成近190天太空任務，創中國女太空人單次在軌最長紀錄，乘神舟二十三號返回地球。",
+      "返回艙於內蒙古東風着陸場成功着陸，黎家盈順利出艙，稱代表香港參與國家航天任務是畢生光榮。",
+      "她以廣東話鼓勵港澳青年抬頭追夢、埋頭努力，同機太空人張志遠及巴基斯坦籍齊尚·阿里亦安全出艙。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "9f9430e19c0055784ae75f5a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜銅鑼灣11歲百厭仔打爛店舖水晶 被母親要求行乞負責 警到場了解",
+    "url": "https://www.stheadline.com/breaking-news/3642458/%E6%9C%89%E7%89%87%E9%8A%85%E9%91%BC%E7%81%A311%E6%AD%B2%E7%99%BE%E5%8E%AD%E4%BB%94%E6%89%93%E7%88%9B%E5%BA%97%E8%88%96%E6%B0%B4%E6%99%B6-%E8%A2%AB%E6%AF%8D%E8%A6%AA%E8%A6%81%E6%B1%82%E8%A1%8C%E4%B9%9E%E8%B2%A0%E8%B2%AC-%E8%AD%A6%E5%88%B0%E5%A0%B4%E4%BA%86%E8%A7%A3",
+    "published_date": "2026-11-29",
+    "summary": [
+      "銅鑼灣時代廣場一名11歲男童打碎兩件共值約2,160元水晶擺件，其37歲母親拒絕賠償。",
+      "母親其後要求兒子在希慎廣場附近街頭行乞，紙板寫明打爛水晶要賠錢，引途人圍觀理論。",
+      "途人報警求助，警員到場了解，店舖擬循民事索償，事件在社交平台引發討論。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "17ff49f93b80a81b0a836ac4",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "童黨欺凌｜美11歲女孩夥9歲童虐打性侵5歲女   法官嘆30年來最可怕一案",
+    "url": "https://www.stheadline.com/realtime-world/3642359/%E7%AB%A5%E9%BB%A8%E6%AC%BA%E5%87%8C%E7%BE%8E11%E6%AD%B2%E5%A5%B3%E5%AD%A9%E5%A4%A59%E6%AD%B2%E7%AB%A5%E8%99%90%E6%89%93%E6%80%A7%E4%BE%B55%E6%AD%B2%E5%A5%B3-%E6%B3%95%E5%AE%98%E5%98%8630%E5%B9%B4%E4%BE%86%E6%9C%80%E5%8F%AF%E6%80%95%E4%B8%80%E6%A1%88",
+    "published_date": "2026-11-29",
+    "summary": [
+      "美國俄亥俄州11歲女童夥同9歲男童誘拐5歲女童，施以虐打、性侵及勒頸。",
+      "受害女童重傷命危，送院留醫數周後保住性命，事後身心受創需接受心理治療。",
+      "法官判11歲女童入少年拘留中心至少7年、最長至21歲，男童共犯12月3日判刑。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "aa6420fd7de69241771aae9d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "「梁山伯與祝英台」現代版︱四川女友猝逝男友辦畢後事身亡  家人安排二人合葬",
+    "url": "https://www.stheadline.com/realtime-china/3642424/%E6%A2%81%E5%B1%B1%E4%BC%AF%E8%88%87%E7%A5%9D%E8%8B%B1%E5%8F%B0%E7%8F%BE%E4%BB%A3%E7%89%88%E5%9B%9B%E5%B7%9D%E5%A5%B3%E5%8F%8B%E7%8C%9D%E9%80%9D%E7%94%B7%E5%8F%8B%E8%BE%A6%E7%95%A2%E5%BE%8C%E4%BA%8B%E8%BA%AB%E4%BA%A1-%E5%AE%B6%E4%BA%BA%E5%AE%89%E6%8E%92%E4%BA%8C%E4%BA%BA%E5%90%88%E8%91%AC",
+    "published_date": "2026-11-29",
+    "summary": [
+      "四川德陽29歲男子小曾女友本月16日猝逝，他奔喪守靈三天並辦妥後事。",
+      "小曾19日留下「喜靜勿擾」後失聯，27日遺體在水庫被尋獲。",
+      "雙方家屬尊重二人生前心願，已於29日下午將兩人合葬於同鎮。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "47de63ceaf225bca425b5701",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "青衣南三級火｜毗鄰全港最大油庫群 消防動用13喉9煙帽隊 灌救近4小時大致撲熄",
+    "url": "https://www.stheadline.com/breaking-news/3642428/%E9%9D%92%E8%A1%A3%E5%8D%97%E4%B8%89%E7%B4%9A%E7%81%AB%E6%AF%97%E9%84%B0%E5%85%A8%E6%B8%AF%E6%9C%80%E5%A4%A7%E6%B2%B9%E5%BA%AB%E7%BE%A4-%E6%B6%88%E9%98%B2%E5%8B%95%E7%94%A813%E5%96%899%E7%85%99%E5%B8%BD%E9%9A%8A-%E7%81%8C%E6%95%91%E8%BF%914%E5%B0%8F%E6%99%82%E5%A4%A7%E8%87%B4%E6%92%B2%E7%86%84",
+    "published_date": "2026-11-29",
+    "summary": [
+      "青衣南青衣路鐵皮貨倉下午5時36分起火，5時53分升為三級，晚上9時26分大致救熄。",
+      "消防動用13條喉及9隊煙帽隊灌救，10人自行疏散，火警中沒有接獲受傷報告。",
+      "現場毗鄰全港最大油庫群，消防調派19輛消防車射水降溫並啟動水簾系統及水炮。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "91c0c212ea7a2d5db81607fb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "冇細路犯法？｜德國31歲女獨坐遊樂場長椅哭泣  執法人員無安慰反罰$200",
+    "url": "https://www.stheadline.com/realtime-world/3642399/%E5%86%87%E7%B4%B0%E8%B7%AF%E7%8A%AF%E6%B3%95%E5%BE%B7%E5%9C%8B31%E6%AD%B2%E5%A5%B3%E7%8D%A8%E5%9D%90%E9%81%8A%E6%A8%82%E5%A0%B4%E9%95%B7%E6%A4%85%E5%93%AD%E6%B3%A3-%E5%9F%B7%E6%B3%95%E4%BA%BA%E5%93%A1%E7%84%A1%E5%AE%89%E6%85%B0%E5%8F%8D%E7%BD%B0200",
+    "published_date": "2026-11-29",
+    "summary": [
+      "德國31歲敘利亞裔女碩士生獨坐遊樂場長椅哭泣，遭3名市政人員票控罰款25歐元。",
+      "事主質疑執法人員未先關心問候，反直接開罰，批評執法僵化欠缺人情味。",
+      "當地綠黨議員指口頭提醒已足夠，基民盟議員則稱執法溫和且合乎比例。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "122b095ed898ccf0016d78d2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "ANGRY BIRDS重返中國市場  AppStore上架料12月30日推出",
+    "url": "https://www.stheadline.com/realtime-china/3642410/ANGRY-BIRDS%E9%87%8D%E8%BF%94%E4%B8%AD%E5%9C%8B%E5%B8%82%E5%A0%B4-AppStore%E4%B8%8A%E6%9E%B6%E6%96%9912%E6%9C%8830%E6%97%A5%E6%8E%A8%E5%87%BA",
+    "published_date": "2026-11-29",
+    "summary": [
+      "《憤怒的小鳥：經典歸來》已在蘋果App Store上架，預計今年12月30日正式推出。",
+      "遊戲由Rovio原班團隊打造、金山世游獨家代理，是《憤怒的小鳥2》的重續新篇。",
+      "新作首度採用3D引擎，加入自由出戰順序、魔法道具及逾3000個動態隨機關卡。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "e96b9561995af8f866ca2358",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "AI熱潮｜銅價飆升殃及日本神社  200kg銅瓦被偷改鋪不鏽鋼",
+    "url": "https://www.stheadline.com/realtime-world/3642372/AI%E7%86%B1%E6%BD%AE%E9%8A%85%E5%83%B9%E9%A3%86%E5%8D%87%E6%AE%83%E5%8F%8A%E6%97%A5%E6%9C%AC%E7%A5%9E%E7%A4%BE-200kg%E9%8A%85%E7%93%A6%E8%A2%AB%E5%81%B7%E6%94%B9%E9%8B%AA%E4%B8%8D%E9%8F%BD%E9%8B%BC",
+    "published_date": "2026-11-29",
+    "summary": [
+      "全球AI及電動車產業帶動銅需求，國際銅價兩年飆升50%，引發各地偷銅案。",
+      "日本神奈川縣吾妻神社今年遭竊約200公斤銅瓦片，被迫棄用1943年沿用的青銅瓦。",
+      "神社改用成本較低且較難吸引賊人的不銹鋼板修補，當地空置房屋等亦成偷銅目標。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "6b6132ec930c0095d8d3a56a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "貓奴注意︱浙江男遭愛貓咬   傷口發炎流膿終截指︱附正確治理方法",
+    "url": "https://www.stheadline.com/realtime-china/3642389/%E8%B2%93%E5%A5%B4%E6%B3%A8%E6%84%8F%E6%B5%99%E6%B1%9F%E7%94%B7%E9%81%AD%E6%84%9B%E8%B2%93%E5%92%AC-%E5%82%B7%E5%8F%A3%E7%99%BC%E7%82%8E%E6%B5%81%E8%86%BF%E7%B5%82%E6%88%AA%E6%8C%87%E9%99%84%E6%AD%A3%E7%A2%BA%E6%B2%BB%E7%90%86%E6%96%B9%E6%B3%95",
+    "published_date": "2026-11-29",
+    "summary": [
+      "浙江諸暨王姓男子被愛貓咬傷左手拇指，傷口反覆腫痛流膿，三周後確診骨髓炎及重度感染。",
+      "因延誤就醫致指骨壞死，為防感染蔓延，醫生最終為其進行截指手術。",
+      "醫生提醒被流浪貓咬傷須24小時內就醫，傷口深或出血應盡快求診並接種疫苗。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "5a6607284a5a219ab4a6624b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "英國婦遭夫落藥供陌生人迷姦   「他是世上最壞的人」",
+    "url": "https://www.stheadline.com/realtime-world/3642354/%E8%8B%B1%E5%9C%8B%E5%A9%A6%E9%81%AD%E5%A4%AB%E8%90%BD%E8%97%A5%E4%BE%9B%E9%99%8C%E7%94%9F%E4%BA%BA%E8%BF%B7%E5%A7%A6-%E4%BB%96%E6%98%AF%E4%B8%96%E4%B8%8A%E6%9C%80%E5%A3%9E%E7%9A%84%E4%BA%BA",
+    "published_date": "2026-11-29",
+    "summary": [
+      "英國前保守黨地方議員菲利普．楊涉13年間對妻子下藥性侵，並在網上招募陌生男子到家中侵犯及拍攝。",
+      "菲利普已承認多項性侵罪名，涉案另外四名男子本月亦被法院裁定性侵罪成。",
+      "另一受害人勞拉．畢曉普的丈夫丹尼爾同類犯案被判監14年多，但其招募的七名男子無一落網。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "6b6814c0f5487c657e8079de",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "上海迪士尼︱男生丟¥14萬戒指允酬八千尋回  事後縮沙拒付¥5000尾數成熱議",
+    "url": "https://www.stheadline.com/realtime-china/3642360/%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E7%94%B7%E7%94%9F%E4%B8%9F14%E8%90%AC%E6%88%92%E6%8C%87%E5%85%81%E9%85%AC%E5%85%AB%E5%8D%83%E5%B0%8B%E5%9B%9E-%E4%BA%8B%E5%BE%8C%E7%B8%AE%E6%B2%99%E6%8B%92%E4%BB%985000%E5%B0%BE%E6%95%B8%E6%88%90%E7%86%B1%E8%AD%B0",
+    "published_date": "2026-11-29",
+    "summary": [
+      "上海迪士尼男遊客遺失價值14萬元戒指，發帖承諾重酬1萬元尋回。",
+      "女遊客拾獲後答允只收8000元，先收3000元，物主取回戒指後拒付5000元尾數。",
+      "物主被網民批評言而無信後刪帖，並揚言對攻擊他的網民提告。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "fffa6f827e72ea299d691c8e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "品勝PISEN回收逾1.1萬個「尿袋」  涵蓋6個型號存過熱風險",
+    "url": "https://www.stheadline.com/realtime-china/3642368/%E5%93%81%E5%8B%9DPISEN%E5%9B%9E%E6%94%B6%E9%80%BE11%E8%90%AC%E5%80%8B%E5%B0%BF%E8%A2%8B-%E6%B6%B5%E8%93%8B6%E5%80%8B%E5%9E%8B%E8%99%9F%E5%AD%98%E9%81%8E%E7%86%B1%E9%A2%A8%E9%9A%AA",
+    "published_date": "2026-11-29",
+    "summary": [
+      "廣東品勝主動向深圳市監局報告召回計劃，回收11860個PISEN移動電源。",
+      "涉及TP-D114、TP-D133等六個型號部分批次，因設計裕度不足或生產偏差存過熱風險。",
+      "品勝呼籲消費者立即停用及充電，將指導無害化處理並退款或退貨退款。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "8e6eaf86963a30dd4f6acbb2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "北京68歲阿婆失獨子  冒死再懷龍鳯胎遭網民轟自私",
+    "url": "https://www.stheadline.com/realtime-china/3642337/%E5%8C%97%E4%BA%AC68%E6%AD%B2%E9%98%BF%E5%A9%86%E5%A4%B1%E7%8D%A8%E5%AD%90-%E5%86%92%E6%AD%BB%E5%86%8D%E6%87%B7%E9%BE%8D%E9%B3%AF%E8%83%8E%E9%81%AD%E7%B6%B2%E6%B0%91%E8%BD%9F%E8%87%AA%E7%A7%81",
+    "published_date": "2026-11-29",
+    "summary": [
+      "北京朝陽醫院公開68歲產婦案例，其獨子車禍離世後冒死再懷孕，最終誕下龍鳳胎。",
+      "產婦受孕後血壓一度飆升至200/100mmHg，並出現急性腎損傷等多器官功能損害。",
+      "院方於2018年最後一個工作日緊急剖宮產，母嬰均安全，網民批評其行為自私。"
     ],
     "summary_version": 2,
     "category": "內地新聞"
