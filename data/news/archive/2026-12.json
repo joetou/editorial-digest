@@ -1,5 +1,341 @@
 [
   {
+    "id": "adac458b0265a2f3f6c61492",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "政府化驗師涉將毒品案報告帶走銷毀 環境局要求紀律調查 警交重案組跟進",
+    "url": "https://www.stheadline.com/breaking-news/3643524/%E6%94%BF%E5%BA%9C%E5%8C%96%E9%A9%97%E5%B8%AB%E6%B6%89%E5%B0%87%E6%AF%92%E5%93%81%E6%A1%88%E5%A0%B1%E5%91%8A%E5%B8%B6%E8%B5%B0%E9%8A%B7%E6%AF%80-%E7%92%B0%E5%A2%83%E5%B1%80%E8%A6%81%E6%B1%82%E7%B4%80%E5%BE%8B%E8%AA%BF%E6%9F%A5-%E8%AD%A6%E4%BA%A4%E9%87%8D%E6%A1%88%E7%B5%84%E8%B7%9F%E9%80%B2",
+    "published_date": "2026-12-02",
+    "summary": [
+      "政府化驗所一名化驗師涉擅自帶走並銷毀製毒工場案化驗報告。",
+      "環境及生態局要求化驗所作紀律調查，並檢視如何防止同類事件重現。",
+      "警方將案件列作求警調查，交由西九龍總區重案組跟進，暫未有人被捕。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "ac7d7717f6141dc30a87c008",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "壁屋懲教所在囚青少年考獲佳績 懲教署舉行典禮肯定成果 周守仁樞機主禮",
+    "url": "https://www.stheadline.com/breaking-news/3643526/%E5%A3%81%E5%B1%8B%E6%87%B2%E6%95%99%E6%89%80%E5%9C%A8%E5%9B%9A%E9%9D%92%E5%B0%91%E5%B9%B4%E8%80%83%E7%8D%B2%E4%BD%B3%E7%B8%BE%E6%87%B2%E6%95%99%E7%BD%B2%E8%88%89%E8%A1%8C%E5%85%B8%E7%A6%AE%E8%82%AF%E5%AE%9A%E6%88%90%E6%9E%9C%E5%91%A8%E5%AE%88%E4%BB%81%E6%A8%9E%E6%A9%9F%E4%B8%BB%E7%A6%AE",
+    "published_date": "2026-12-02",
+    "summary": [
+      "壁屋懲教所舉行證書頒發典禮，肯定青少年在囚人士學術及職業訓練成果。",
+      "過去一年101名青少年在囚人士報考各類考試，共考獲231張證書，其中25張為優良。",
+      "周守仁樞機主禮，稱教區設教育基金資助35歲或以下在囚人士持續進修。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "d2bf78e87e75ea6e57603cd2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "FB騙徒自稱賣金救父 訛指西非源頭取貨有特價 7旬婆婆被呃18萬元",
+    "url": "https://www.stheadline.com/breaking-news/3643539/FB%E9%A8%99%E5%BE%92%E8%87%AA%E7%A8%B1%E8%B3%A3%E9%87%91%E6%95%91%E7%88%B6-%E8%A8%9B%E6%8C%87%E8%A5%BF%E9%9D%9E%E6%BA%90%E9%A0%AD%E5%8F%96%E8%B2%A8%E6%9C%89%E7%89%B9%E5%83%B9-7%E6%97%AC%E5%A9%86%E5%A9%86%E8%A2%AB%E5%91%8318%E8%90%AC%E5%85%83",
+    "published_date": "2026-12-02",
+    "summary": [
+      "警方指過去一周接獲近150宗網購騙案，損失逾540萬元。",
+      "7旬婆婆誤信Facebook金飾廣告，被「賣金救父」話術騙走18萬元。",
+      "警方呼籲查核賣家背景，轉賬前用防騙視伏器評估風險。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "56b6ee5e496e7b0201a9fc16",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "海關一日破兩毒品案檢490萬貨 搗元朗依托咪酯工場拘無業漢 六旬美籍商人機場落網",
+    "url": "https://www.stheadline.com/breaking-news/3643549/%E6%B5%B7%E9%97%9C%E4%B8%80%E6%97%A5%E7%A0%B4%E5%85%A9%E6%AF%92%E5%93%81%E6%A1%88%E6%AA%A2490%E8%90%AC%E8%B2%A8-%E6%90%97%E5%85%83%E6%9C%97%E4%BE%9D%E6%89%98%E5%92%AA%E9%85%AF%E5%B7%A5%E5%A0%B4%E6%8B%98%E7%84%A1%E6%A5%AD%E6%BC%A2-%E5%85%AD%E6%97%AC%E7%BE%8E%E7%B1%8D%E5%95%86%E4%BA%BA%E6%A9%9F%E5%A0%B4%E8%90%BD%E7%B6%B2",
+    "published_date": "2026-12-02",
+    "summary": [
+      "海關在元朗村屋搗破依托咪酯製毒工場，檢獲約280萬元毒品，拘捕33歲無業男子。",
+      "該男子被控3項販運危險藥物罪，明日於屯門裁判法院提堂，海關相信可製約一萬粒煙彈。",
+      "一名60歲美國籍商人由胡志明市抵港，寄艙行李夾層藏3.2公斤可卡因，被海關拘捕。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e341eca8f022edc023a49467",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "微短劇大整頓｜官方重手治霸總重生劇  年底前禁「看劇送現金」",
+    "url": "https://www.stheadline.com/realtime-china/3643367/%E5%BE%AE%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%95%B4%E9%A0%93%E5%AE%98%E6%96%B9%E9%87%8D%E6%89%8B%E6%B2%BB%E9%9C%B8%E7%B8%BD%E9%87%8D%E7%94%9F%E5%8A%87-%E5%B9%B4%E5%BA%95%E5%89%8D%E7%A6%81%E7%9C%8B%E5%8A%87%E9%80%81%E7%8F%BE%E9%87%91",
+    "published_date": "2026-12-02",
+    "summary": [
+      "廣電總局召開微短劇專項治理推進會，部署八大治理舉措整頓行業亂象。",
+      "當局要求平台大幅削減霸總、重生、逆襲、甜寵等題材比例，並限制演算法推送。",
+      "限令今年12月31日前全量取消看劇送現金及送金幣功能，防範用戶沉迷。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7766fcd50f67f51bf5b89de3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特離世︱生涯僅買兩隻中資港股  曾三度到訪中國",
+    "url": "https://www.stheadline.com/realtime-china/3643369/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E7%94%9F%E6%B6%AF%E5%83%85%E8%B2%B7%E5%85%A9%E9%9A%BB%E4%B8%AD%E8%B3%87%E6%B8%AF%E8%82%A1-%E6%9B%BE%E4%B8%89%E5%BA%A6%E5%88%B0%E8%A8%AA%E4%B8%AD%E5%9C%8B",
+    "published_date": "2026-12-02",
+    "summary": [
+      "巴菲特離世，終年96歲，一生只買入兩隻中資港股，從未購入A股。",
+      "2003年以4.88億美元買入中石油H股，2007年清倉賺約35.5億美元。",
+      "2008年以18億港元入股比亞迪H股，持有近17年至2025年清倉，回報逾600億港元。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ca687d455758d6270173fe19",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "路透：中國太空武器測試五角大樓證實知悉 中方否認參與軍備競賽",
+    "url": "https://www.stheadline.com/realtime-china/3643382/%E8%B7%AF%E9%80%8F%E4%B8%AD%E5%9C%8B%E5%A4%AA%E7%A9%BA%E6%AD%A6%E5%99%A8%E6%B8%AC%E8%A9%A6%E4%BA%94%E8%A7%92%E5%A4%A7%E6%A8%93%E8%AD%89%E5%AF%A6%E7%9F%A5%E6%82%89-%E4%B8%AD%E6%96%B9%E5%90%A6%E8%AA%8D%E5%8F%83%E8%88%87%E8%BB%8D%E5%82%99%E7%AB%B6%E8%B3%BD",
+    "published_date": "2026-12-02",
+    "summary": [
+      "路透社報道中國數月前將新型太空武器送入近地軌道，並於10月下旬測試。",
+      "知情者稱該武器屬動能武器系統，可用導彈或實體拋射物攻擊衛星，未產生碎片。",
+      "五角大樓證實知悉測試，中國駐美使館稱不知情並反對太空軍備競賽。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "02233c355e116cd27a6154f2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "赤膊拍照遭退卡｜HIV男控連鎖健身室歧視 網民掀兩極論戰",
+    "url": "https://www.stheadline.com/realtime-china/3643396/%E8%B5%A4%E8%86%8A%E6%8B%8D%E7%85%A7%E9%81%AD%E9%80%80%E5%8D%A1HIV%E7%94%B7%E6%8E%A7%E9%80%A3%E9%8E%96%E5%81%A5%E8%BA%AB%E5%AE%A4%E6%AD%A7%E8%A6%96-%E7%B6%B2%E6%B0%91%E6%8E%80%E5%85%A9%E6%A5%B5%E8%AB%96%E6%88%B0",
+    "published_date": "2026-12-02",
+    "summary": [
+      "青島一名HIV感染者健身後赤膊拍照3分鐘，遭連鎖健身室強制退會並全線拉黑。",
+      "事主質疑同場其他赤膊男會員未受罰，認為店方因其感染者身分而歧視。",
+      "律師指條例禁止歧視感染者，網民對退卡做法掀起兩極論戰。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "aecb3dcedc47eb3560d3b420",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廁所驚魂｜西安女上廁所驚見牆藏暗門 一推驚現神秘「人臉」",
+    "url": "https://www.stheadline.com/realtime-china/3643408/%E5%BB%81%E6%89%80%E9%A9%9A%E9%AD%82%E8%A5%BF%E5%AE%89%E5%A5%B3%E4%B8%8A%E5%BB%81%E6%89%80%E9%A9%9A%E8%A6%8B%E7%89%86%E8%97%8F%E6%9A%97%E9%96%80-%E4%B8%80%E6%8E%A8%E9%A9%9A%E7%8F%BE%E7%A5%9E%E7%A7%98%E4%BA%BA%E8%87%89",
+    "published_date": "2026-12-02",
+    "summary": [
+      "西安女網民在商場女廁發現側牆有縫隙，推開後驚見漆黑暗室及巨型人臉海報。",
+      "她嚇得立即離開，事後推測暗室是設備維修通道或存放雜物的暗格。",
+      "商場接報後確認暗門位置，承諾派員封堵及整改，避免再驚嚇顧客。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "9b55971a6cfa00bbe35c844a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珠海航展2026｜海軍參展飛機全數抵達 運-9反潛機首秀 航母五件套齊集",
+    "url": "https://www.stheadline.com/realtime-china/3643461/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%952026%E6%B5%B7%E8%BB%8D%E5%8F%83%E5%B1%95%E9%A3%9B%E6%A9%9F%E5%85%A8%E6%95%B8%E6%8A%B5%E9%81%94-%E9%81%8B-9%E5%8F%8D%E6%BD%9B%E6%A9%9F%E9%A6%96%E7%A7%80-%E8%88%AA%E6%AF%8D%E4%BA%94%E4%BB%B6%E5%A5%97%E9%BD%8A%E9%9B%86",
+    "published_date": "2026-12-02",
+    "summary": [
+      "第16屆中國航展12月7日至13日在珠海舉行，海軍參展飛機已全數抵達。",
+      "運-9反潛巡邏機首次亮相中國航展，將進行靜態展示。",
+      "航母「五件套」艦載機體系首度完整集齊，055型萬噸大驅首次開放登艦。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "3c06d4d238e9d67c7f1ffb01",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珍惜生命︱悉尼華裔妻疑難忍喪夫痛  殺兩子女再跳海輕生",
+    "url": "https://www.stheadline.com/realtime-china/3643503/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E6%82%89%E5%B0%BC%E8%8F%AF%E8%A3%94%E5%A6%BB%E7%96%91%E9%9B%A3%E5%BF%8D%E5%96%AA%E5%A4%AB%E7%97%9B-%E6%AE%BA%E5%85%A9%E5%AD%90%E5%A5%B3%E5%86%8D%E8%B7%B3%E6%B5%B7%E8%BC%95%E7%94%9F",
+    "published_date": "2026-12-02",
+    "summary": [
+      "悉尼45歲華裔男子夜釣檢查蟹籠時意外溺斃，警方初步相信事件純屬意外。",
+      "其37歲妻子翌日被發現浮屍皇家國家公園海域，兩名8歲及4歲子女伏屍寓所。",
+      "警方成立專案組循家庭暴力方向調查，強調並無其他在逃疑犯。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "268fce74a7f56ab9fcfc1d76",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黃仁勳復職｜眾院聽證會5大重點 認晶片被走私到中國甩鍋法務長",
+    "url": "https://www.stheadline.com/realtime-china/3643508/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7%E7%9C%BE%E9%99%A2%E8%81%BD%E8%AD%89%E6%9C%835%E5%A4%A7%E9%87%8D%E9%BB%9E-%E8%AA%8D%E6%99%B6%E7%89%87%E8%A2%AB%E8%B5%B0%E7%A7%81%E5%88%B0%E4%B8%AD%E5%9C%8B%E7%94%A9%E9%8D%8B%E6%B3%95%E5%8B%99%E9%95%B7",
+    "published_date": "2026-12-02",
+    "summary": [
+      "黃仁勳在眾議院閉門調查中改口承認AI晶片確實被走私到中國。",
+      "他多次以「不記得」回應關鍵業務問題，並把責任全推給法務長泰特。",
+      "他證實曾讓外遇對象黃樂在無人監控下接觸存有輝達機密的個人裝置。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f767aa180dfc195072e43183",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廈門女遊客坐巨型仙人球照瘋傳  唔痛真相竟是已被「坐到禿頭」",
+    "url": "https://www.stheadline.com/realtime-china/3643519/%E5%BB%88%E9%96%80%E5%A5%B3%E9%81%8A%E5%AE%A2%E5%9D%90%E5%B7%A8%E5%9E%8B%E4%BB%99%E4%BA%BA%E7%90%83%E7%85%A7%E7%98%8B%E5%82%B3-%E5%94%94%E7%97%9B%E7%9C%9F%E7%9B%B8%E7%AB%9F%E6%98%AF%E5%B7%B2%E8%A2%AB%E5%9D%90%E5%88%B0%E7%A6%BF%E9%A0%AD",
+    "published_date": "2026-12-02",
+    "summary": [
+      "廈門植物園一名女遊客坐在巨型金琥仙人球上休息，畫面在網上瘋傳。",
+      "該仙人球因長期被遊客跨坐、踩踏及觸摸，頂端尖刺已被磨平，形同「禿頭」。",
+      "園方已將受損仙人球移出展區隔離救治，並呼籲遊客切勿隨意觸碰植物。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "d0cfad79e063204855fb642b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "華裔女楊蘭蘭突認醉駕   去年悉尼駕勞斯箂斯撞傷他人轟動",
+    "url": "https://www.stheadline.com/realtime-china/3643528/%E8%8F%AF%E8%A3%94%E5%A5%B3%E6%A5%8A%E8%98%AD%E8%98%AD%E7%AA%81%E8%AA%8D%E9%86%89%E9%A7%95-%E5%8E%BB%E5%B9%B4%E6%82%89%E5%B0%BC%E9%A7%95%E5%8B%9E%E6%96%AF%E7%AE%82%E6%96%AF%E6%92%9E%E5%82%B7%E4%BB%96%E4%BA%BA%E8%BD%9F%E5%8B%95",
+    "published_date": "2026-12-02",
+    "summary": [
+      "楊蘭蘭血液樣本雖超時2分鐘採集，法官裁定有效並批准呈堂。",
+      "她周三當庭承認在酒精影響下危險駕駛致人重傷，控方撤銷其餘五項控罪。",
+      "法官下令進行六周量刑評估報告，案件押後至2027年1月28日量刑。"
+    ],
+    "summary_version": 2,
+    "category": "澳聞"
+  },
+  {
+    "id": "5034843f7c3202dcec44c4c7",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "東京JR命案︱19歲枉死女大生品學兼優 中國男疑兇10月才抵日 與母爭吵內容曝光",
+    "url": "https://www.stheadline.com/realtime-world/3643322/%E6%9D%B1%E4%BA%ACJR%E5%91%BD%E6%A1%8819%E6%AD%B2%E6%9E%89%E6%AD%BB%E5%A5%B3%E5%A4%A7%E7%94%9F%E5%93%81%E5%AD%B8%E5%85%BC%E5%84%AA-%E4%B8%AD%E5%9C%8B%E7%94%B7%E7%96%91%E5%85%8710%E6%9C%88%E6%89%8D%E6%8A%B5%E6%97%A5-%E8%88%87%E6%AF%8D%E7%88%AD%E5%90%B5%E5%85%A7%E5%AE%B9%E6%9B%9D%E5%85%89",
+    "published_date": "2026-12-02",
+    "summary": [
+      "19歲日本女大學生簗瀨遙在東京JR馬喰町站月台遭陌生中國籍留學生推落路軌，被列車撞斃。",
+      "20歲疑犯張雨軒案發前與母親通話爭執，供稱想犯重罪被判死刑以見母親，遂隨機殺人。",
+      "張雨軒今年10月才抵日，刻意選無月台幕門車站及高速進站位置行兇，案件改循謀殺調查。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "76d20cd89c9e44232c80fdea",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特離世｜99.5%遺產做慈善僅留0.5%予子女  接班人阿貝爾悼念：「偉大的美國人」",
+    "url": "https://www.stheadline.com/realtime-world/3643355/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96995%E9%81%BA%E7%94%A2%E5%81%9A%E6%85%88%E5%96%84%E5%83%85%E7%95%9905%E4%BA%88%E5%AD%90%E5%A5%B3-%E6%8E%A5%E7%8F%AD%E4%BA%BA%E9%98%BF%E8%B2%9D%E7%88%BE%E6%82%BC%E5%BF%B5%E5%81%89%E5%A4%A7%E7%9A%84%E7%BE%8E%E5%9C%8B%E4%BA%BA",
+    "published_date": "2026-12-02",
+    "summary": [
+      "巴菲特於當地時間周一安詳離世，享年96歲，結束其傳奇投資生涯。",
+      "他決定將99.5%遺產捐作慈善，僅留0.5%予3名子女，體現其財富理念。",
+      "巴郡現任行政總裁阿貝爾發表悼文，讚揚巴菲特是偉大的美國人及投資人。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "c16df41ededb7fd8042556f0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特逝世︱一生兩任妻子相伴  元配離家後親聘「繼室」照料丈夫",
+    "url": "https://www.stheadline.com/realtime-world/3643388/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96%E4%B8%80%E7%94%9F%E5%85%A9%E4%BB%BB%E5%A6%BB%E5%AD%90%E7%9B%B8%E4%BC%B4-%E5%85%83%E9%85%8D%E9%9B%A2%E5%AE%B6%E5%BE%8C%E8%A6%AA%E8%81%98%E7%B9%BC%E5%AE%A4%E7%85%A7%E6%96%99%E4%B8%88%E5%A4%AB",
+    "published_date": "2026-12-02",
+    "summary": [
+      "巴菲特以96歲高齡離世，回顧其一生共有兩任妻子，分別為蘇珊及阿斯特麗德。",
+      "蘇珊1977年搬往三藩市發展歌唱事業並與巴菲特分居，但雙方一直未有離婚。",
+      "蘇珊聘請女侍應阿斯特麗德照料巴菲特起居，蘇珊2004年病逝後，巴菲特2006年與阿斯特麗德結婚。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f420a7e77a1dc1376499c4f0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黃仁勳復職︱聽證會歷時近12小時  被批對國安風險「視而不見」",
+    "url": "https://www.stheadline.com/realtime-world/3643432/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7%E8%81%BD%E8%AD%89%E6%9C%83%E6%AD%B7%E6%99%82%E8%BF%9112%E5%B0%8F%E6%99%82-%E8%A2%AB%E6%89%B9%E5%B0%8D%E5%9C%8B%E5%AE%89%E9%A2%A8%E9%9A%AA%E8%A6%96%E8%80%8C%E4%B8%8D%E8%A6%8B",
+    "published_date": "2026-12-02",
+    "summary": [
+      "黃仁勳出席眾議院閉門聽證會近12小時，會後未回應記者提問。",
+      "穆勒納爾及馬斯特批評黃仁勳對國安風險「視而不見」，可信度受損。",
+      "黃仁勳承認應特朗普要求捐款2,500萬美元，否認洩密及向走私客售晶片。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "44988cd6818dce81f02009ac",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴拉圭銀行倒閉｜前第一夫人蕾蒂西亞被捕 涉藉口裝修別墅洗錢$274萬",
+    "url": "https://www.stheadline.com/realtime-world/3643456/%E5%B7%B4%E6%8B%89%E5%9C%AD%E9%8A%80%E8%A1%8C%E5%80%92%E9%96%89%E5%89%8D%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BA%E8%95%BE%E8%92%82%E8%A5%BF%E4%BA%9E%E8%A2%AB%E6%8D%95-%E6%B6%89%E8%97%89%E5%8F%A3%E8%A3%9D%E4%BF%AE%E5%88%A5%E5%A2%85%E6%B4%97%E9%8C%A2274%E8%90%AC",
+    "published_date": "2026-12-02",
+    "summary": [
+      "巴拉圭檢方拘捕前第一夫人蕾蒂西亞，調查其洗錢及非法致富嫌疑。",
+      "蕾蒂西亞涉以別墅裝修名義，將7筆共35萬美元現金洗白。",
+      "其丈夫前總統培尼亞已被彈劾逮捕，Ueno Bank倒閉引發全國示威。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2203b2aa8fbca4e2a1827835",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特離世︱與蓋茨同遊香港  用麥當勞優惠券「豪氣」請客",
+    "url": "https://www.stheadline.com/realtime-world/3643457/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E8%88%87%E8%93%8B%E8%8C%A8%E5%90%8C%E9%81%8A%E9%A6%99%E6%B8%AF-%E7%94%A8%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%84%AA%E6%83%A0%E5%88%B8%E8%B1%AA%E6%B0%A3%E8%AB%8B%E5%AE%A2",
+    "published_date": "2026-12-02",
+    "summary": [
+      "巴菲特離世，終年96歲，其投資心得與節儉軼事同受關注。",
+      "1995年他與蓋茨同遊中國，香港是其中一站，二人曾一起吃麥當勞。",
+      "蓋茨憶述巴菲特主動請客，卻從口袋掏出一疊優惠券，他笑稱對方是大豪客。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "c435919b14c6dc589359828e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "歐盟禁俄液化天然氣下月生效提前大掃貨  德國天然氣價料再漲14%",
+    "url": "https://www.stheadline.com/realtime-world/3643475/%E6%AD%90%E7%9B%9F%E7%A6%81%E4%BF%84%E6%B6%B2%E5%8C%96%E5%A4%A9%E7%84%B6%E6%B0%A3%E4%B8%8B%E6%9C%88%E7%94%9F%E6%95%88%E6%8F%90%E5%89%8D%E5%A4%A7%E6%8E%83%E8%B2%A8-%E5%BE%B7%E5%9C%8B%E5%A4%A9%E7%84%B6%E6%B0%A3%E5%83%B9%E6%96%99%E5%86%8D%E6%BC%B214",
+    "published_date": "2026-12-02",
+    "summary": [
+      "歐盟對俄液化天然氣進口禁令下月生效，德國天然氣價格料再漲約14%。",
+      "德國約800家地區天然氣供應商中，361家宣布12月至明年2月加價，平均加幅約14%。",
+      "禁令生效前歐洲加速掃貨，11月歐盟港口接收17艘俄羅斯亞馬爾液化天然氣貨船，較10月10艘大增。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "dbd143169b3ca2b25b9d3706",
     "source_id": "singtao",
     "newspaper": "星島日報",
