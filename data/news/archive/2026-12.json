@@ -1,5 +1,341 @@
 [
   {
+    "id": "ea68326ef55e4dc4d1573d85",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "粉嶺傳刺鼻氣味  最少23人不適送院  包括中小學生",
+    "url": "https://www.stheadline.com/breaking-news/3643812/%E7%B2%89%E5%B6%BA%E5%82%B3%E5%88%BA%E9%BC%BB%E6%B0%A3%E5%91%B3-%E6%9C%80%E5%B0%9123%E4%BA%BA%E4%B8%8D%E9%81%A9%E9%80%81%E9%99%A2-%E5%8C%85%E6%8B%AC%E4%B8%AD%E5%B0%8F%E5%AD%B8%E7%94%9F",
+    "published_date": "2026-12-03",
+    "summary": [
+      "粉嶺新運路一帶今早出現不明氣體，涉及5間學校及2處住宅，多人報稱不適。",
+      "消防及環保署到場探測，未發現有毒或可燃氣體洩漏，亦未發現刺鼻異味。",
+      "共23人（16男7女）清醒送往北區醫院及那打素醫院，包括中小學生及校工。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e72b30f42f95c449b52dae2e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜專線小巴司機疑載客期間派外賣 與乘客掀罵戰 今現身解畫：買多咗飯盒送朋友",
+    "url": "https://www.stheadline.com/breaking-news/3643943/%E6%9C%89%E7%89%87%E5%B0%88%E7%B7%9A%E5%B0%8F%E5%B7%B4%E5%8F%B8%E6%A9%9F%E7%96%91%E8%BC%89%E5%AE%A2%E6%9C%9F%E9%96%93%E6%B4%BE%E5%A4%96%E8%B3%A3-%E8%88%87%E4%B9%98%E5%AE%A2%E6%8E%80%E7%BD%B5%E6%88%B0-%E4%BB%8A%E7%8F%BE%E8%BA%AB%E8%A7%A3%E7%95%AB%E8%B2%B7%E5%A4%9A%E5%92%97%E9%A3%AF%E7%9B%92%E9%80%81%E6%9C%8B%E5%8F%8B",
+    "published_date": "2026-12-03",
+    "summary": [
+      "44S專線小巴司機被指載客期間停車派外賣，與男乘客爆粗互罵。",
+      "司機否認送外賣，稱只是買多飯盒送朋友，站頭已作口頭警告。",
+      "運輸署要求營辦商敦促司機專注駕駛，營辦商已警告涉事司機。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "f59a293004cd5baf880cf2aa",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "58歲女子涉保釋候查期間違「行動限制令」 再被國安處拘捕",
+    "url": "https://www.stheadline.com/breaking-news/3643952/58%E6%AD%B2%E5%A5%B3%E5%AD%90%E6%B6%89%E4%BF%9D%E9%87%8B%E5%80%99%E6%9F%A5%E6%9C%9F%E9%96%93%E9%81%95%E8%A1%8C%E5%8B%95%E9%99%90%E5%88%B6%E4%BB%A4-%E5%86%8D%E8%A2%AB%E5%9C%8B%E5%AE%89%E8%99%95%E6%8B%98%E6%8D%95",
+    "published_date": "2026-12-03",
+    "summary": [
+      "58歲女子涉於太子站外作出煽動作為，獲保釋後須守行動限制令。",
+      "她於12月1日及3日兩度進入限制令禁區，涉違反國安條例第86條被捕。",
+      "警方在深水埗區將她拘捕扣查，違令罪成最高可判監一年。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "30a2354b34b3ee2a3653681f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "國際刑警大會閉幕 李家超指打擊跨國犯罪不能單打獨鬥 香港將繼續作出貢獻",
+    "url": "https://www.stheadline.com/breaking-news/3643966/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E9%96%89%E5%B9%95-%E6%9D%8E%E5%AE%B6%E8%B6%85%E6%8C%87%E6%89%93%E6%93%8A%E8%B7%A8%E5%9C%8B%E7%8A%AF%E7%BD%AA%E4%B8%8D%E8%83%BD%E5%96%AE%E6%89%93%E7%8D%A8%E9%AC%A5-%E9%A6%99%E6%B8%AF%E5%B0%87%E7%B9%BC%E7%BA%8C%E4%BD%9C%E5%87%BA%E8%B2%A2%E7%8D%BB",
+    "published_date": "2026-12-03",
+    "summary": [
+      "國際刑警組織第94屆全體大會閉幕，行政長官李家超指各地不能單打獨鬥。",
+      "李家超稱大會推出「銀色通告」機制，香港國際警務學院加入全球學院網絡。",
+      "公安部部長王小洪指成員就2026至2030戰略框架達成共識，明年由卡塔爾主辦。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "f0f47a2027cc84379bf3fd8b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "七姊妹道爆水管｜近健康東街及健康中街一帶無沖廁水 水務署料周五上午6時恢復供應",
+    "url": "https://www.stheadline.com/breaking-news/3643984/%E4%B8%83%E5%A7%8A%E5%A6%B9%E9%81%93%E7%88%86%E6%B0%B4%E7%AE%A1%E8%BF%91%E5%81%A5%E5%BA%B7%E6%9D%B1%E8%A1%97%E5%8F%8A%E5%81%A5%E5%BA%B7%E4%B8%AD%E8%A1%97%E4%B8%80%E5%B8%B6%E7%84%A1%E6%B2%96%E5%BB%81%E6%B0%B4-%E6%B0%B4%E5%8B%99%E7%BD%B2%E6%96%99%E5%91%A8%E4%BA%94%E4%B8%8A%E5%8D%886%E6%99%82%E6%81%A2%E5%BE%A9%E4%BE%9B%E6%87%89",
+    "published_date": "2026-12-03",
+    "summary": [
+      "北角七姊妹道一條直徑600毫米鹹水管爆裂，水柱一度激噴4米高，附近餐廳受波及。",
+      "水務署已關上水掣停止湧水，正全力維修，爭取周五早上6時前恢復沖廁水供應。",
+      "介乎健康東街與健康中街的一段七姊妹道來回方向須暫時封閉，以配合緊急維修。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "3c1d7ad902236d2b1c471144",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "國際刑警大會｜香港國際警務學院成全球學院聯盟培訓夥伴 周一鳴冀互學互鑑推動執法能力建設",
+    "url": "https://www.stheadline.com/breaking-news/3643990/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%AD%A6%E5%8B%99%E5%AD%B8%E9%99%A2%E6%88%90%E5%85%A8%E7%90%83%E5%AD%B8%E9%99%A2%E8%81%AF%E7%9B%9F%E5%9F%B9%E8%A8%93%E5%A4%A5%E4%BC%B4-%E5%91%A8%E4%B8%80%E9%B3%B4%E5%86%80%E4%BA%92%E5%AD%B8%E4%BA%92%E9%91%91%E6%8E%A8%E5%8B%95%E5%9F%B7%E6%B3%95%E8%83%BD%E5%8A%9B%E5%BB%BA%E8%A8%AD",
+    "published_date": "2026-12-03",
+    "summary": [
+      "警務處處長周一鳴總結國際刑警大會成果，指逾百名首長級人員出席。",
+      "香港警隊與38個國家及地區舉行雙邊會議，強化警務交流及培訓協作。",
+      "香港國際警務學院加入國際刑警組織全球學院聯盟，成為培訓夥伴。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "db8306e1eea5252ff76aca56",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珠海航展｜中國首款軍用人形機械兵亮相 穿防彈衣協同機械狼作戰｜有片",
+    "url": "https://www.stheadline.com/realtime-china/3643842/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%B8%AD%E5%9C%8B%E9%A6%96%E6%AC%BE%E8%BB%8D%E7%94%A8%E4%BA%BA%E5%BD%A2%E6%A9%9F%E6%A2%B0%E5%85%B5%E4%BA%AE%E7%9B%B8-%E7%A9%BF%E9%98%B2%E5%BD%88%E8%A1%A3%E5%8D%94%E5%90%8C%E6%A9%9F%E6%A2%B0%E7%8B%BC%E4%BD%9C%E6%88%B0%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-03",
+    "summary": [
+      "中國兵器工業集團研製的代號「大聖」軍用雙足人形機器兵將於本屆珠海航展首度亮相。",
+      "「大聖」身高與成年士兵相仿，可直接穿戴現役步兵防彈衣，節省後勤替換成本。",
+      "「大聖」將與四足「機械狼」聯合演示高危工兵開路流程，並可透過動作捕捉設備遙控。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "3d048f1a076da6ad14ce729a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "微短劇大整頓｜傳龍頭「紅果短劇」遭約談 15萬部作品恐下架",
+    "url": "https://www.stheadline.com/realtime-china/3643870/%E5%BE%AE%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%95%B4%E9%A0%93%E5%82%B3%E9%BE%8D%E9%A0%AD%E7%B4%85%E6%9E%9C%E7%9F%AD%E5%8A%87%E9%81%AD%E7%B4%84%E8%AB%87-15%E8%90%AC%E9%83%A8%E4%BD%9C%E5%93%81%E6%81%90%E4%B8%8B%E6%9E%B6",
+    "published_date": "2026-12-03",
+    "summary": [
+      "字節跳動旗下紅果短劇傳遭廣電部門約談，被要求限期改善。",
+      "多達15萬部涉AI換臉及低品質作品恐下架，每日新增上架傳壓至500部內。",
+      "備案制升級為平台、省級廣電及總局三級把關，炫富拜金等題材列禁區。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7cc13861a4c93b2e8107783e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "上海馬拉松｜南方多地12月氣溫創新高  大會罕設噴霧、冰浴防中暑",
+    "url": "https://www.stheadline.com/realtime-china/3643891/%E4%B8%8A%E6%B5%B7%E9%A6%AC%E6%8B%89%E6%9D%BE%E5%8D%97%E6%96%B9%E5%A4%9A%E5%9C%B012%E6%9C%88%E6%B0%A3%E6%BA%AB%E5%89%B5%E6%96%B0%E9%AB%98-%E5%A4%A7%E6%9C%83%E7%BD%95%E8%A8%AD%E5%99%B4%E9%9C%A7%E5%86%B0%E6%B5%B4%E9%98%B2%E4%B8%AD%E6%9A%91",
+    "published_date": "2026-12-03",
+    "summary": [
+      "上海馬拉松因氣溫偏高、濕度大，組委會發高溫防暑提示，將供應冰塊及冰浴。",
+      "內地南方多地12月異常回暖，上海最高溫達26至27℃，或破1921年12月紀錄。",
+      "氣象專家指異常回暖或與超強厄爾尼諾有關，下周冷空氣南下氣溫將大幅回落。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "6a011319be85bd08ba6edeac",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "矢板明夫遇襲案︱港幫派成員廖港發判監4年半  被指受金主委託毆打",
+    "url": "https://www.stheadline.com/realtime-china/3643900/%E7%9F%A2%E6%9D%BF%E6%98%8E%E5%A4%AB%E9%81%87%E8%A5%B2%E6%A1%88%E6%B8%AF%E5%B9%AB%E6%B4%BE%E6%88%90%E5%93%A1%E5%BB%96%E6%B8%AF%E7%99%BC%E5%88%A4%E7%9B%A34%E5%B9%B4%E5%8D%8A-%E8%A2%AB%E6%8C%87%E5%8F%97%E9%87%91%E4%B8%BB%E5%A7%94%E8%A8%97%E6%AF%86%E6%89%93",
+    "published_date": "2026-12-03",
+    "summary": [
+      "香港幫派成員廖港發今年7月在台中毆打矢板明夫，一審被判監4年半，可上訴。",
+      "檢方指廖為「行動組」組長，曾受金主委託毆打指定對象，犯案後圖逃往南韓被捕。",
+      "53歲矢板明夫出身遺華日僑家庭，曾駐北京及台灣，2024年入籍台灣。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "cc5573e57143bc621c163094",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "微短劇禍害｜小額充值追劇成本難計 老人轉眼花光數十萬養老金",
+    "url": "https://www.stheadline.com/realtime-china/3643911/%E5%BE%AE%E7%9F%AD%E5%8A%87%E7%A6%8D%E5%AE%B3%E5%B0%8F%E9%A1%8D%E5%85%85%E5%80%BC%E8%BF%BD%E5%8A%87%E6%88%90%E6%9C%AC%E9%9B%A3%E8%A8%88-%E8%80%81%E4%BA%BA%E8%BD%89%E7%9C%BC%E8%8A%B1%E5%85%89%E6%95%B8%E5%8D%81%E8%90%AC%E9%A4%8A%E8%80%81%E9%87%91",
+    "published_date": "2026-12-03",
+    "summary": [
+      "內地長者沉迷微短劇，秦阿姨兩年充值4,887筆，共花22.58萬元養老金。",
+      "平台以自動解鎖、默認續費及大數據推送等套路，誘使長者小額付款。",
+      "家屬維權半年僅追回不足2萬元，江蘇消保委指部分頁面未列全劇總價。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "fae83a8b3577d9836c3449ab",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "無良狗主｜購嬰兒服予愛犬試穿後退貨   網店質檢標準成疑恐「二次銷售」",
+    "url": "https://www.stheadline.com/realtime-china/3643942/%E7%84%A1%E8%89%AF%E7%8B%97%E4%B8%BB%E8%B3%BC%E5%AC%B0%E5%85%92%E6%9C%8D%E4%BA%88%E6%84%9B%E7%8A%AC%E8%A9%A6%E7%A9%BF%E5%BE%8C%E9%80%80%E8%B2%A8-%E7%B6%B2%E5%BA%97%E8%B3%AA%E6%AA%A2%E6%A8%99%E6%BA%96%E6%88%90%E7%96%91%E6%81%90%E4%BA%8C%E6%AC%A1%E9%8A%B7%E5%94%AE",
+    "published_date": "2026-12-03",
+    "summary": [
+      "內地社交平台湧現狗主購平價嬰兒服給愛犬試穿後，利用七天無理由退貨機制退款。",
+      "涉事商戶追究網紅不當引導責任，已將片中提及的52碼及59碼等細碼嬰兒服全數下架。",
+      "皮膚科醫生提醒寵物試穿或留下皮屑毛髮及真菌，嬰幼兒接觸後有過敏感染風險。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f4f577703987b34eca784be7",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "慳搬運費｜雲南公司強推1.5噸石入升降機  機廂急墜60厘米壓毀緩衝器",
+    "url": "https://www.stheadline.com/realtime-china/3643962/%E6%85%B3%E6%90%AC%E9%81%8B%E8%B2%BB%E9%9B%B2%E5%8D%97%E5%85%AC%E5%8F%B8%E5%BC%B7%E6%8E%A815%E5%99%B8%E7%9F%B3%E5%85%A5%E5%8D%87%E9%99%8D%E6%A9%9F-%E6%A9%9F%E5%BB%82%E6%80%A5%E5%A2%9C60%E5%8E%98%E7%B1%B3%E5%A3%93%E6%AF%80%E7%B7%A9%E8%A1%9D%E5%99%A8",
+    "published_date": "2026-12-03",
+    "summary": [
+      "雲南曲靖一間公司將約1.5噸景觀石推入最高載重800公斤的升降機，機廂下墜約60厘米。",
+      "升降機底部緩衝裝置被壓毀，救援人員耗時逾兩小時才將巨石移出。",
+      "場館事前已多次禁止私自使用升降機運石材，涉事公司因搬運費談不攏而心存僥倖。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "9afa25fb2926c0174c7ca0ee",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "以色列反對派接近組成新政府",
+    "url": "https://www.stheadline.com/realtime-world/3643751/%E4%BB%A5%E8%89%B2%E5%88%97%E5%8F%8D%E5%B0%8D%E6%B4%BE%E6%8E%A5%E8%BF%91%E7%B5%84%E6%88%90%E6%96%B0%E6%94%BF%E5%BA%9C",
+    "published_date": "2026-12-03",
+    "summary": [
+      "以色列反對黨正直黨黨魁艾森科特接連與多黨達成組閣協議，接近組成新政府。",
+      "艾森科特與特朗普首次通話，雙方稱在阻止伊朗獲取核武立場一致。",
+      "艾森科特擬日內宣布組閣成功，並拉攏極端正統猶太教政黨加入聯盟。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "08841b42ec3f573a5810a205",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特離世｜與「股神」相知35載卻因一事疏遠 蓋茨感觸悼念：他如父親般重要",
+    "url": "https://www.stheadline.com/realtime-world/3643754/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E8%88%87%E8%82%A1%E7%A5%9E%E7%9B%B8%E7%9F%A535%E8%BC%89%E5%8D%BB%E5%9B%A0%E4%B8%80%E4%BA%8B%E7%96%8F%E9%81%A0-%E8%93%8B%E8%8C%A8%E6%84%9F%E8%A7%B8%E6%82%BC%E5%BF%B5%E4%BB%96%E5%A6%82%E7%88%B6%E8%A6%AA%E8%88%AC%E9%87%8D%E8%A6%81",
+    "published_date": "2026-12-03",
+    "summary": [
+      "巴菲特離世，蓋茨發文悼念，形容對方是珍愛好友、導師及如父親般的人物。",
+      "兩人相知35年，後因蓋茨與愛潑斯坦往來曝光而疏遠，巴菲特稱已停止聯絡。",
+      "巴菲特今年7月捐款時，蓋茨基金會首次不在受贈名單，近20年慈善合作告終。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "a8aab6758301322da94ba5bf",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "東京JR命案｜日議員圍堵中使館爆口角 示威者喊「滾出日本」等口號｜有片",
+    "url": "https://www.stheadline.com/realtime-world/3643764/%E6%9D%B1%E4%BA%ACJR%E5%91%BD%E6%A1%88%E6%97%A5%E8%AD%B0%E5%93%A1%E5%9C%8D%E5%A0%B5%E4%B8%AD%E4%BD%BF%E9%A4%A8%E7%88%86%E5%8F%A3%E8%A7%92-%E7%A4%BA%E5%A8%81%E8%80%85%E5%96%8A%E6%BB%BE%E5%87%BA%E6%97%A5%E6%9C%AC%E7%AD%89%E5%8F%A3%E8%99%9F%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-03",
+    "summary": [
+      "日本右翼人士到中國駐日使館外抗議，高喊「中國人滾出去」等排外口號。",
+      "使館人員與示威者隔空爭論，日本警方在場分隔雙方維持秩序。",
+      "抗議由戶田市議員河合悠祐號召，先到疑犯就讀語言學校外集會。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "dbb01d41d04c4ff6e6e4c458",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "俄烏戰爭｜俄狂襲基輔多國使館受損 北約稱會回應惟不以牙還牙",
+    "url": "https://www.stheadline.com/realtime-world/3643769/%E4%BF%84%E7%83%8F%E6%88%B0%E7%88%AD%E4%BF%84%E7%8B%82%E8%A5%B2%E5%9F%BA%E8%BC%94%E5%A4%9A%E5%9C%8B%E4%BD%BF%E9%A4%A8%E5%8F%97%E6%90%8D-%E5%8C%97%E7%B4%84%E7%A8%B1%E6%9C%83%E5%9B%9E%E6%87%89%E6%83%9F%E4%B8%8D%E4%BB%A5%E7%89%99%E9%82%84%E7%89%99",
+    "published_date": "2026-12-03",
+    "summary": [
+      "俄羅斯對烏克蘭全境發動大規模無人機與導彈襲擊，造成至少21死、逾90人受傷。",
+      "基輔市中心多處受襲，德國駐烏大使館及英國大使官邸等外交處所受損。",
+      "北約秘書長呂特稱北約會回應但未必以牙還牙，魯比奧警告戰火外溢風險急升。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "717e6cb85cd455c5410b5424",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美婦違泊阻拖車遭按地制服   幼女哭喊揮拳打警救母引熱議",
+    "url": "https://www.stheadline.com/realtime-world/3643825/%E7%BE%8E%E5%A9%A6%E9%81%95%E6%B3%8A%E9%98%BB%E6%8B%96%E8%BB%8A%E9%81%AD%E6%8C%89%E5%9C%B0%E5%88%B6%E6%9C%8D-%E5%B9%BC%E5%A5%B3%E5%93%AD%E5%96%8A%E6%8F%AE%E6%8B%B3%E6%89%93%E8%AD%A6%E6%95%91%E6%AF%8D%E5%BC%95%E7%86%B1%E8%AD%B0",
+    "published_date": "2026-12-03",
+    "summary": [
+      "美國科羅拉多州一名女子因阻撓拖車被警員按地制服，其幼女在旁哭喊揮拳。",
+      "警長辦公室稱女子違泊在先並辱罵警員，女童及哈士奇犬均無受傷。",
+      "女子被控妨礙執法二級輕罪，最高可判監4個月，影片引發網民熱議。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "5d4022628a14481d3847183d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "超加工食品｜美國首次提出定義草案 納入合成色素、防腐劑、甜味劑",
+    "url": "https://www.stheadline.com/realtime-world/3643841/%E8%B6%85%E5%8A%A0%E5%B7%A5%E9%A3%9F%E5%93%81%E7%BE%8E%E5%9C%8B%E9%A6%96%E6%AC%A1%E6%8F%90%E5%87%BA%E5%AE%9A%E7%BE%A9%E8%8D%89%E6%A1%88-%E7%B4%8D%E5%85%A5%E5%90%88%E6%88%90%E8%89%B2%E7%B4%A0%E9%98%B2%E8%85%90%E5%8A%91%E7%94%9C%E5%91%B3%E5%8A%91",
+    "published_date": "2026-12-03",
+    "summary": [
+      "美國衛生與公共服務部及農業部公布超加工食品聯邦研究定義草案。",
+      "草案擬將含合成色素、化學防腐劑或人工甜味劑等添加劑的食品列為超加工食品。",
+      "定義不具法律約束力，但可為未來立法規管舖路，食品業界曾遊說反對。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "4400c107f428f768851bb6e5",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "哈里梅根「回流」英國觸礁  申請公帑增警力保護被拒",
+    "url": "https://www.stheadline.com/realtime-world/3643878/%E5%93%88%E9%87%8C%E6%A2%85%E6%A0%B9%E5%9B%9E%E6%B5%81%E8%8B%B1%E5%9C%8B%E8%A7%B8%E7%A4%81-%E7%94%B3%E8%AB%8B%E5%85%AC%E5%B8%91%E5%A2%9E%E8%AD%A6%E5%8A%9B%E4%BF%9D%E8%AD%B7%E8%A2%AB%E6%8B%92",
+    "published_date": "2026-12-03",
+    "summary": [
+      "哈里與梅根要求英國警方加強維安被拒，Ravec認為現行安排已符合需求。",
+      "消息人士指兩人平日僅獲一般民眾級別保護，子女維安需求未獲個別考量。",
+      "哈里此前就維安安排提訴訟敗訴，英國政府稱不評論個別維安案例。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "a1753d1cf49dc9697c867dc2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珍珠港事件85周年｜遇襲緊急電報出土  蓋三處「URGENT」紅章宣告對日開戰",
+    "url": "https://www.stheadline.com/realtime-world/3643951/%E7%8F%8D%E7%8F%A0%E6%B8%AF%E4%BA%8B%E4%BB%B685%E5%91%A8%E5%B9%B4%E9%81%87%E8%A5%B2%E7%B7%8A%E6%80%A5%E9%9B%BB%E5%A0%B1%E5%87%BA%E5%9C%9F-%E8%93%8B%E4%B8%89%E8%99%95URGENT%E7%B4%85%E7%AB%A0%E5%AE%A3%E5%91%8A%E5%B0%8D%E6%97%A5%E9%96%8B%E6%88%B0",
+    "published_date": "2026-12-03",
+    "summary": [
+      "美國國家檔案館發現1941年珍珠港遇襲當日美軍發出的緊急電報。",
+      "電報由太平洋艦隊司令金梅爾發出，通報珍珠港遭空襲及對日開戰。",
+      "電報蓋有三處「URGENT」紅章，將於本月3日起在檔案館展出。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "adac458b0265a2f3f6c61492",
     "source_id": "singtao",
     "newspaper": "星島日報",
