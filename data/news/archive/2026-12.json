@@ -80,22 +80,6 @@
     "category": "港聞"
   },
   {
-    "id": "3c1d7ad902236d2b1c471144",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "國際刑警大會｜香港國際警務學院成全球學院聯盟培訓夥伴 周一鳴冀互學互鑑推動執法能力建設",
-    "url": "https://www.stheadline.com/breaking-news/3643990/%E5%9C%8B%E9%9A%9B%E5%88%91%E8%AD%A6%E5%A4%A7%E6%9C%83%E9%A6%99%E6%B8%AF%E5%9C%8B%E9%9A%9B%E8%AD%A6%E5%8B%99%E5%AD%B8%E9%99%A2%E6%88%90%E5%85%A8%E7%90%83%E5%AD%B8%E9%99%A2%E8%81%AF%E7%9B%9F%E5%9F%B9%E8%A8%93%E5%A4%A5%E4%BC%B4-%E5%91%A8%E4%B8%80%E9%B3%B4%E5%86%80%E4%BA%92%E5%AD%B8%E4%BA%92%E9%91%91%E6%8E%A8%E5%8B%95%E5%9F%B7%E6%B3%95%E8%83%BD%E5%8A%9B%E5%BB%BA%E8%A8%AD",
-    "published_date": "2026-12-03",
-    "summary": [
-      "警務處處長周一鳴總結國際刑警大會成果，指逾百名首長級人員出席。",
-      "香港警隊與38個國家及地區舉行雙邊會議，強化警務交流及培訓協作。",
-      "香港國際警務學院加入國際刑警組織全球學院聯盟，成為培訓夥伴。"
-    ],
-    "summary_version": 2,
-    "category": "港聞"
-  },
-  {
     "id": "db8306e1eea5252ff76aca56",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -235,22 +219,6 @@
       "巴菲特離世，蓋茨發文悼念，形容對方是珍愛好友、導師及如父親般的人物。",
       "兩人相知35年，後因蓋茨與愛潑斯坦往來曝光而疏遠，巴菲特稱已停止聯絡。",
       "巴菲特今年7月捐款時，蓋茨基金會首次不在受贈名單，近20年慈善合作告終。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
-    "id": "a8aab6758301322da94ba5bf",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "東京JR命案｜日議員圍堵中使館爆口角 示威者喊「滾出日本」等口號｜有片",
-    "url": "https://www.stheadline.com/realtime-world/3643764/%E6%9D%B1%E4%BA%ACJR%E5%91%BD%E6%A1%88%E6%97%A5%E8%AD%B0%E5%93%A1%E5%9C%8D%E5%A0%B5%E4%B8%AD%E4%BD%BF%E9%A4%A8%E7%88%86%E5%8F%A3%E8%A7%92-%E7%A4%BA%E5%A8%81%E8%80%85%E5%96%8A%E6%BB%BE%E5%87%BA%E6%97%A5%E6%9C%AC%E7%AD%89%E5%8F%A3%E8%99%9F%E6%9C%89%E7%89%87",
-    "published_date": "2026-12-03",
-    "summary": [
-      "日本右翼人士到中國駐日使館外抗議，高喊「中國人滾出去」等排外口號。",
-      "使館人員與示威者隔空爭論，日本警方在場分隔雙方維持秩序。",
-      "抗議由戶田市議員河合悠祐號召，先到疑犯就讀語言學校外集會。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
@@ -400,38 +368,6 @@
     "category": "港聞"
   },
   {
-    "id": "e341eca8f022edc023a49467",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "微短劇大整頓｜官方重手治霸總重生劇  年底前禁「看劇送現金」",
-    "url": "https://www.stheadline.com/realtime-china/3643367/%E5%BE%AE%E7%9F%AD%E5%8A%87%E5%A4%A7%E6%95%B4%E9%A0%93%E5%AE%98%E6%96%B9%E9%87%8D%E6%89%8B%E6%B2%BB%E9%9C%B8%E7%B8%BD%E9%87%8D%E7%94%9F%E5%8A%87-%E5%B9%B4%E5%BA%95%E5%89%8D%E7%A6%81%E7%9C%8B%E5%8A%87%E9%80%81%E7%8F%BE%E9%87%91",
-    "published_date": "2026-12-02",
-    "summary": [
-      "廣電總局召開微短劇專項治理推進會，部署八大治理舉措整頓行業亂象。",
-      "當局要求平台大幅削減霸總、重生、逆襲、甜寵等題材比例，並限制演算法推送。",
-      "限令今年12月31日前全量取消看劇送現金及送金幣功能，防範用戶沉迷。"
-    ],
-    "summary_version": 2,
-    "category": "內地新聞"
-  },
-  {
-    "id": "7766fcd50f67f51bf5b89de3",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "巴菲特離世︱生涯僅買兩隻中資港股  曾三度到訪中國",
-    "url": "https://www.stheadline.com/realtime-china/3643369/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E7%94%9F%E6%B6%AF%E5%83%85%E8%B2%B7%E5%85%A9%E9%9A%BB%E4%B8%AD%E8%B3%87%E6%B8%AF%E8%82%A1-%E6%9B%BE%E4%B8%89%E5%BA%A6%E5%88%B0%E8%A8%AA%E4%B8%AD%E5%9C%8B",
-    "published_date": "2026-12-02",
-    "summary": [
-      "巴菲特離世，終年96歲，一生只買入兩隻中資港股，從未購入A股。",
-      "2003年以4.88億美元買入中石油H股，2007年清倉賺約35.5億美元。",
-      "2008年以18億港元入股比亞迪H股，持有近17年至2025年清倉，回報逾600億港元。"
-    ],
-    "summary_version": 2,
-    "category": "內地新聞"
-  },
-  {
     "id": "ca687d455758d6270173fe19",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -576,54 +512,6 @@
     "category": "國際新聞"
   },
   {
-    "id": "76d20cd89c9e44232c80fdea",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "巴菲特離世｜99.5%遺產做慈善僅留0.5%予子女  接班人阿貝爾悼念：「偉大的美國人」",
-    "url": "https://www.stheadline.com/realtime-world/3643355/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96995%E9%81%BA%E7%94%A2%E5%81%9A%E6%85%88%E5%96%84%E5%83%85%E7%95%9905%E4%BA%88%E5%AD%90%E5%A5%B3-%E6%8E%A5%E7%8F%AD%E4%BA%BA%E9%98%BF%E8%B2%9D%E7%88%BE%E6%82%BC%E5%BF%B5%E5%81%89%E5%A4%A7%E7%9A%84%E7%BE%8E%E5%9C%8B%E4%BA%BA",
-    "published_date": "2026-12-02",
-    "summary": [
-      "巴菲特於當地時間周一安詳離世，享年96歲，結束其傳奇投資生涯。",
-      "他決定將99.5%遺產捐作慈善，僅留0.5%予3名子女，體現其財富理念。",
-      "巴郡現任行政總裁阿貝爾發表悼文，讚揚巴菲特是偉大的美國人及投資人。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
-    "id": "c16df41ededb7fd8042556f0",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "巴菲特逝世︱一生兩任妻子相伴  元配離家後親聘「繼室」照料丈夫",
-    "url": "https://www.stheadline.com/realtime-world/3643388/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%80%9D%E4%B8%96%E4%B8%80%E7%94%9F%E5%85%A9%E4%BB%BB%E5%A6%BB%E5%AD%90%E7%9B%B8%E4%BC%B4-%E5%85%83%E9%85%8D%E9%9B%A2%E5%AE%B6%E5%BE%8C%E8%A6%AA%E8%81%98%E7%B9%BC%E5%AE%A4%E7%85%A7%E6%96%99%E4%B8%88%E5%A4%AB",
-    "published_date": "2026-12-02",
-    "summary": [
-      "巴菲特以96歲高齡離世，回顧其一生共有兩任妻子，分別為蘇珊及阿斯特麗德。",
-      "蘇珊1977年搬往三藩市發展歌唱事業並與巴菲特分居，但雙方一直未有離婚。",
-      "蘇珊聘請女侍應阿斯特麗德照料巴菲特起居，蘇珊2004年病逝後，巴菲特2006年與阿斯特麗德結婚。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
-    "id": "f420a7e77a1dc1376499c4f0",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "黃仁勳復職︱聽證會歷時近12小時  被批對國安風險「視而不見」",
-    "url": "https://www.stheadline.com/realtime-world/3643432/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7%E8%81%BD%E8%AD%89%E6%9C%83%E6%AD%B7%E6%99%82%E8%BF%9112%E5%B0%8F%E6%99%82-%E8%A2%AB%E6%89%B9%E5%B0%8D%E5%9C%8B%E5%AE%89%E9%A2%A8%E9%9A%AA%E8%A6%96%E8%80%8C%E4%B8%8D%E8%A6%8B",
-    "published_date": "2026-12-02",
-    "summary": [
-      "黃仁勳出席眾議院閉門聽證會近12小時，會後未回應記者提問。",
-      "穆勒納爾及馬斯特批評黃仁勳對國安風險「視而不見」，可信度受損。",
-      "黃仁勳承認應特朗普要求捐款2,500萬美元，否認洩密及向走私客售晶片。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
     "id": "44988cd6818dce81f02009ac",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -635,22 +523,6 @@
       "巴拉圭檢方拘捕前第一夫人蕾蒂西亞，調查其洗錢及非法致富嫌疑。",
       "蕾蒂西亞涉以別墅裝修名義，將7筆共35萬美元現金洗白。",
       "其丈夫前總統培尼亞已被彈劾逮捕，Ueno Bank倒閉引發全國示威。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
-    "id": "2203b2aa8fbca4e2a1827835",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "巴菲特離世︱與蓋茨同遊香港  用麥當勞優惠券「豪氣」請客",
-    "url": "https://www.stheadline.com/realtime-world/3643457/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E8%88%87%E8%93%8B%E8%8C%A8%E5%90%8C%E9%81%8A%E9%A6%99%E6%B8%AF-%E7%94%A8%E9%BA%A5%E7%95%B6%E5%8B%9E%E5%84%AA%E6%83%A0%E5%88%B8%E8%B1%AA%E6%B0%A3%E8%AB%8B%E5%AE%A2",
-    "published_date": "2026-12-02",
-    "summary": [
-      "巴菲特離世，終年96歲，其投資心得與節儉軼事同受關注。",
-      "1995年他與蓋茨同遊中國，香港是其中一站，二人曾一起吃麥當勞。",
-      "蓋茨憶述巴菲特主動請客，卻從口袋掏出一疊優惠券，他笑稱對方是大豪客。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
@@ -779,6 +651,214 @@
       "英國首相貝安德警告AI能力或超越人類監督控制，形容正接近危險轉捩點。",
       "Meta首席AI官Alexandr Wang稱超級人工智能逼近，籲勿把決策權交予AI。",
       "英國將於明年接任G20主席國，擬推動各成員國達成AI安全「曼徹斯特契約」。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "cfbbdca88d6534e8b76b2488",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "雲南女術後陰道留手套院方疑自塞 調查揭護士無牌操刀手術",
+    "url": "https://www.stheadline.com/realtime-china/3644173/%E9%9B%B2%E5%8D%97%E5%A5%B3%E8%A1%93%E5%BE%8C%E9%99%B0%E9%81%93%E7%95%99%E6%89%8B%E5%A5%97%E9%99%A2%E6%96%B9%E7%96%91%E8%87%AA%E5%A1%9E-%E8%AA%BF%E6%9F%A5%E6%8F%AD%E8%AD%B7%E5%A3%AB%E7%84%A1%E7%89%8C%E6%93%8D%E5%88%80%E6%89%8B%E8%A1%93",
+    "published_date": "2026-12-04",
+    "summary": [
+      "雲南曲靖王姓女子術後陰道遺留完整醫用膠手套，轉院檢查後於今年1月6日手術取出。",
+      "涉事五洲婦產醫院否認失誤，反指王女為前員工，質疑她自行塞入手套抹黑醫院。",
+      "衛健部門查實護士吳某麗無醫師資格擅自操刀，沒收違法所得200元並罰款2萬元。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "3fd616826b4c5dcbea5d9554",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "蔡天鳳碎屍案│直擊龍尾村兇案單位現況 放滿裝修工具雜物",
+    "url": "https://www.stheadline.com/breaking-news/3644305/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88%E7%9B%B4%E6%93%8A%E9%BE%8D%E5%B0%BE%E6%9D%91%E5%85%87%E6%A1%88%E5%96%AE%E4%BD%8D%E7%8F%BE%E6%B3%81-%E6%94%BE%E6%BB%BF%E8%A3%9D%E4%BF%AE%E5%B7%A5%E5%85%B7%E9%9B%9C%E7%89%A9",
+    "published_date": "2026-12-04",
+    "summary": [
+      "蔡天鳳碎屍案三名被告鄺球、鄺港傑及鄺港智謀殺罪成，判終身監禁。",
+      "三人另被裁定阻止合法埋葬屍體罪成，裁決今日在法院作出。",
+      "記者重返大埔龍尾村兇案單位，見該處空置並用作擺放裝修工具雜物。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "8fe4d745d8f61c3e7b602882",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "加國笨賊調包Meta眼鏡誤觸錄影鍵   照鏡留「自拍罪證」遭警恥笑｜有片",
+    "url": "https://www.stheadline.com/realtime-world/3644281/%E5%8A%A0%E5%9C%8B%E7%AC%A8%E8%B3%8A%E8%AA%BF%E5%8C%85Meta%E7%9C%BC%E9%8F%A1%E8%AA%A4%E8%A7%B8%E9%8C%84%E5%BD%B1%E9%8D%B5-%E7%85%A7%E9%8F%A1%E7%95%99%E8%87%AA%E6%8B%8D%E7%BD%AA%E8%AD%89%E9%81%AD%E8%AD%A6%E6%81%A5%E7%AC%91%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-04",
+    "summary": [
+      "加拿大安大略省一名男子在眼鏡店試戴智能眼鏡時，以假貨調包真品後離開。",
+      "疑犯在鏡前試戴時誤觸錄影鍵，容貌被拍下並自動上載至店內配對裝置。",
+      "警方公開影片追緝並調侃疑犯自行記錄犯案過程，案件發生於11月11日。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "3e98d9f2ff28864459484a8b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "南韓軍方：北韓核潛艇將完工 外觀研判建造近尾聲",
+    "url": "https://www.stheadline.com/realtime-world/3644262/%E5%8D%97%E9%9F%93%E8%BB%8D%E6%96%B9%E5%8C%97%E9%9F%93%E6%A0%B8%E6%BD%9B%E8%89%87%E5%B0%87%E5%AE%8C%E5%B7%A5-%E5%A4%96%E8%A7%80%E7%A0%94%E5%88%A4%E5%BB%BA%E9%80%A0%E8%BF%91%E5%B0%BE%E8%81%B2",
+    "published_date": "2026-12-04",
+    "summary": [
+      "南韓軍方情報機關研判，北韓核動力潛艇建造工程已進入收尾階段。",
+      "南韓國防情報本部指北韓集束彈頭毀傷範圍及垂直打擊能力屬一般水平。",
+      "南韓披露北韓自2024年10月起派1.6萬多名兵員赴俄，逾6100人傷亡。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "ff3684d1d9e8a2d4d02409d1",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣州園博會｜網紅多肉拱門遭順手牽羊 連根挖走僅剩刺眼土坑",
+    "url": "https://www.stheadline.com/realtime-china/3644254/%E5%BB%A3%E5%B7%9E%E5%9C%92%E5%8D%9A%E6%9C%83%E7%B6%B2%E7%B4%85%E5%A4%9A%E8%82%89%E6%8B%B1%E9%96%80%E9%81%AD%E9%A0%86%E6%89%8B%E7%89%BD%E7%BE%8A-%E9%80%A3%E6%A0%B9%E6%8C%96%E8%B5%B0%E5%83%85%E5%89%A9%E5%88%BA%E7%9C%BC%E5%9C%9F%E5%9D%91",
+    "published_date": "2026-12-04",
+    "summary": [
+      "廣州園博會多肉植物拱門遭遊客連根拔走，留下多個土坑。",
+      "主辦方已拉警戒線並安排補種同品種多肉植物。",
+      "園區24小時免費開放，人流過大令管理困難，相關部門介入商討防範方案。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7f17006ce15243ff6145bfa0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "食環署蛇王風波│被捕13人遭揭8至11月多次申請輕工紙 實際處理私人事務",
+    "url": "https://www.stheadline.com/breaking-news/3644247/%E9%A3%9F%E7%92%B0%E7%BD%B2%E8%9B%87%E7%8E%8B%E9%A2%A8%E6%B3%A2%E8%A2%AB%E6%8D%9513%E4%BA%BA%E9%81%AD%E6%8F%AD8%E8%87%B311%E6%9C%88%E5%A4%9A%E6%AC%A1%E7%94%B3%E8%AB%8B%E8%BC%95%E5%B7%A5%E7%B4%99-%E5%AF%A6%E9%9A%9B%E8%99%95%E7%90%86%E7%A7%81%E4%BA%BA%E4%BA%8B%E5%8B%99",
+    "published_date": "2026-12-04",
+    "summary": [
+      "食環署13名職員涉8至11月多次以參加工會會議為名申請暫離崗位，實際處理私人事務。",
+      "警方12月4日拘捕12男1女，年齡38至59歲，涉嫌串謀詐騙，全部扣留調查。",
+      "案件由西九龍總區重案組第三隊跟進，環境局早前斥行為極惡劣並稱嚴懲。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "b362cc0cd94545efcb231455",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "傳黃仁勳曾擁美國高階安全許可 可接觸國家核武機密",
+    "url": "https://www.stheadline.com/realtime-world/3644248/%E5%82%B3%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%93%81%E7%BE%8E%E5%9C%8B%E9%AB%98%E9%9A%8E%E5%AE%89%E5%85%A8%E8%A8%B1%E5%8F%AF-%E5%8F%AF%E6%8E%A5%E8%A7%B8%E5%9C%8B%E5%AE%B6%E6%A0%B8%E6%AD%A6%E6%A9%9F%E5%AF%86",
+    "published_date": "2026-12-04",
+    "summary": [
+      "黃仁勳2019年獲能源部Q級安全許可，可接觸核武機密，近期已遭撤銷。",
+      "他今年3月仍保有許可並進入特朗普科技顧問委員會，惟未申報婚外情對象。",
+      "輝達與洛斯阿拉莫斯實驗所合作超級電腦，其晶片用於核武模擬測試。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "5c84050fefe7cf91777b4328",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珠海航展｜九三閱兵神秘無人機揭名「攻擊-12」 協同殲-20制空",
+    "url": "https://www.stheadline.com/realtime-china/3644212/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E4%B9%9D%E4%B8%89%E9%96%B1%E5%85%B5%E7%A5%9E%E7%A7%98%E7%84%A1%E4%BA%BA%E6%A9%9F%E6%8F%AD%E5%90%8D%E6%94%BB%E6%93%8A-12-%E5%8D%94%E5%90%8C%E6%AE%B2-20%E5%88%B6%E7%A9%BA",
+    "published_date": "2026-12-04",
+    "summary": [
+      "攻擊-12在珠海航展靜態展區正式掛牌，機身編號53431，漆有解放軍空軍八一軍徽。",
+      "該機定位為制空型忠誠僚機，可與殲-20S協同制空，執行壓制防空及近距空中支援。",
+      "攻擊-12採常規布局配機背進氣道，可前出100至200公里偵察並回傳情報。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ed2271c0bce6e8fcf0ea6f8f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "名古屋樂高忍者世界 | 新擴建區明年2月開幕 增設過山車與室內射擊",
+    "url": "https://www.stheadline.com/realtime-world/3644234/%E5%90%8D%E5%8F%A4%E5%B1%8B%E6%A8%82%E9%AB%98%E5%BF%8D%E8%80%85%E4%B8%96%E7%95%8C-%E6%96%B0%E6%93%B4%E5%BB%BA%E5%8D%80%E6%98%8E%E5%B9%B42%E6%9C%88%E9%96%8B%E5%B9%95-%E5%A2%9E%E8%A8%AD%E9%81%8E%E5%B1%B1%E8%BB%8A%E8%88%87%E5%AE%A4%E5%85%A7%E5%B0%84%E6%93%8A",
+    "published_date": "2026-12-04",
+    "summary": [
+      "日本樂高樂園宣布「樂高旋風忍者世界」擴建區明年2月19日開幕。",
+      "擴建後忍者主題區總面積達1萬760平方米，約為原本2.4倍，成全球最大。",
+      "新增旋轉忍者過山車及全球首創3D室內黑暗射擊設施，另設主題餐廳商店。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f8b7fb1ccf76c4e0dd3b15e3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "反强拆致死案｜被囚1023天判無罪 陝西男翻案索償¥76萬",
+    "url": "https://www.stheadline.com/realtime-china/3644192/%E5%8F%8D%E5%BC%BA%E6%8B%86%E8%87%B4%E6%AD%BB%E6%A1%88%E8%A2%AB%E5%9B%9A1023%E5%A4%A9%E5%88%A4%E7%84%A1%E7%BD%AA-%E9%99%9D%E8%A5%BF%E7%94%B7%E7%BF%BB%E6%A1%88%E7%B4%A2%E5%84%9F76%E8%90%AC",
+    "published_date": "2026-12-04",
+    "summary": [
+      "陝西西咸新區村民張恒因抵抗強拆致拆遷方1死3傷，被羈押1023天後獲判無罪。",
+      "法院認定張恒屬正當防衛，10名參與強拆人員因故意毀壞財物罪被判緩刑至監禁2年。",
+      "張恒申請76萬餘元國家賠償，要求恢復名譽及賠禮道歉，望推動拆遷法治進程。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f4c247a129e5383c73bbcb14",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "超強厄爾尼諾 | 全球11月氣溫創新高 衝破巴黎協定2℃防線",
+    "url": "https://www.stheadline.com/realtime-world/3644219/%E8%B6%85%E5%BC%B7%E5%8E%84%E7%88%BE%E5%B0%BC%E8%AB%BE-%E5%85%A8%E7%90%8311%E6%9C%88%E6%B0%A3%E6%BA%AB%E5%89%B5%E6%96%B0%E9%AB%98-%E8%A1%9D%E7%A0%B4%E5%B7%B4%E9%BB%8E%E5%8D%94%E5%AE%9A2%E9%98%B2%E7%B7%9A",
+    "published_date": "2026-12-04",
+    "summary": [
+      "全球11月平均氣溫較工業化前高2.05℃，首度單月突破2℃防線。",
+      "專家指化石燃料氣候變化與超強厄爾尼諾疊加，升溫較模型預測早7至8年。",
+      "北極秋季氣溫較正常高12至16℃，西伯利亞局部更偏高17.7℃。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "76140c5a696856c10080904c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "諾貝爾獎得主︱丁肇中九回山東尋根  答問會連環「我不知道」獲讚",
+    "url": "https://www.stheadline.com/realtime-china/3644201/%E8%AB%BE%E8%B2%9D%E7%88%BE%E7%8D%8E%E5%BE%97%E4%B8%BB%E4%B8%81%E8%82%87%E4%B8%AD%E4%B9%9D%E5%9B%9E%E5%B1%B1%E6%9D%B1%E5%B0%8B%E6%A0%B9-%E7%AD%94%E5%95%8F%E6%9C%83%E9%80%A3%E7%92%B0%E6%88%91%E4%B8%8D%E7%9F%A5%E9%81%93%E7%8D%B2%E8%AE%9A",
+    "published_date": "2026-12-04",
+    "summary": [
+      "諾貝爾物理學獎得主丁肇中第九次回山東日照尋根，並出席濟南實驗室開放日。",
+      "90歲丁肇中答問時連環稱「我不知道」，解釋對物理以外話題不了解亦不發表言論。",
+      "網民讚揚他實事求是、沒有不懂裝懂，並指其研究出於興趣，不分工作日與周末。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "fc5d439ce7940633fc293118",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美國隊長 | 化身超級英雄痛毆記者 阿根廷總統分享AI影片惹爭議",
+    "url": "https://www.stheadline.com/realtime-world/3644208/%E7%BE%8E%E5%9C%8B%E9%9A%8A%E9%95%B7-%E5%8C%96%E8%BA%AB%E8%B6%85%E7%B4%9A%E8%8B%B1%E9%9B%84%E7%97%9B%E6%AF%86%E8%A8%98%E8%80%85-%E9%98%BF%E6%A0%B9%E5%BB%B7%E7%B8%BD%E7%B5%B1%E5%88%86%E4%BA%ABAI%E5%BD%B1%E7%89%87%E6%83%B9%E7%88%AD%E8%AD%B0",
+    "published_date": "2026-12-04",
+    "summary": [
+      "阿根廷總統米萊分享AI生成影片，片中他化身超級英雄痛毆記者，引發爭議。",
+      "影片由其所屬自由前進黨青年部門發布，配文號召群眾上街捍衛米萊。",
+      "阿根廷新聞論壇嚴厲譴責，指此舉合理化針對新聞工作的暴力，將向國際機構舉報。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
