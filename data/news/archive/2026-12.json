@@ -192,22 +192,6 @@
     "category": "國際新聞"
   },
   {
-    "id": "ab6bfdfbe8fdc01d1d6cd521",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "黃仁勳將3度赴美國會作證 下周四出席眾院情報委員會閉門聽證會",
-    "url": "https://www.stheadline.com/realtime-world/3644525/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%B0%873%E5%BA%A6%E8%B5%B4%E7%BE%8E%E5%9C%8B%E6%9C%83%E4%BD%9C%E8%AD%89-%E4%B8%8B%E5%91%A8%E5%9B%9B%E5%87%BA%E5%B8%AD%E7%9C%BE%E9%99%A2%E6%83%85%E5%A0%B1%E5%A7%94%E5%93%A1%E6%9C%83%E9%96%89%E9%96%80%E8%81%BD%E8%AD%89%E6%9C%83",
-    "published_date": "2026-12-05",
-    "summary": [
-      "美國眾院情報委員會宣布，輝達行政總裁黃仁勳將於下周四出席閉門聽證會。",
-      "這將是黃仁勳婚外情曝光以來第3度在國會山莊作證，焦點涉及國安疑慮。",
-      "黃仁勳早前承認與Megaspeed前高階主管黃樂發生婚外情，但否認晶片轉運中國。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
     "id": "7f17006ce15243ff6145bfa0",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -219,22 +203,6 @@
       "食環署13名職員涉8至11月多次以參加工會會議為名申請暫離崗位，實際處理私人事務。",
       "警方12月4日拘捕12男1女，年齡38至59歲，涉嫌串謀詐騙，全部扣留調查。",
       "案件由西九龍總區重案組第三隊跟進，環境局早前斥行為極惡劣並稱嚴懲。"
-    ],
-    "summary_version": 2,
-    "category": "港聞"
-  },
-  {
-    "id": "3fd616826b4c5dcbea5d9554",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "蔡天鳳碎屍案│直擊龍尾村兇案單位現況 放滿裝修工具雜物",
-    "url": "https://www.stheadline.com/breaking-news/3644305/%E8%94%A1%E5%A4%A9%E9%B3%B3%E7%A2%8E%E5%B1%8D%E6%A1%88%E7%9B%B4%E6%93%8A%E9%BE%8D%E5%B0%BE%E6%9D%91%E5%85%87%E6%A1%88%E5%96%AE%E4%BD%8D%E7%8F%BE%E6%B3%81-%E6%94%BE%E6%BB%BF%E8%A3%9D%E4%BF%AE%E5%B7%A5%E5%85%B7%E9%9B%9C%E7%89%A9",
-    "published_date": "2026-12-04",
-    "summary": [
-      "蔡天鳳碎屍案三名被告鄺球、鄺港傑及鄺港智謀殺罪成，判終身監禁。",
-      "三人另被裁定阻止合法埋葬屍體罪成，裁決今日在法院作出。",
-      "記者重返大埔龍尾村兇案單位，見該處空置並用作擺放裝修工具雜物。"
     ],
     "summary_version": 2,
     "category": "港聞"
@@ -427,22 +395,6 @@
       "日本樂高樂園宣布「樂高旋風忍者世界」擴建區明年2月19日開幕。",
       "擴建後忍者主題區總面積達1萬760平方米，約為原本2.4倍，成全球最大。",
       "新增旋轉忍者過山車及全球首創3D室內黑暗射擊設施，另設主題餐廳商店。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
-    "id": "b362cc0cd94545efcb231455",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "傳黃仁勳曾擁美國高階安全許可 可接觸國家核武機密",
-    "url": "https://www.stheadline.com/realtime-world/3644248/%E5%82%B3%E9%BB%83%E4%BB%81%E5%8B%B3%E6%9B%BE%E6%93%81%E7%BE%8E%E5%9C%8B%E9%AB%98%E9%9A%8E%E5%AE%89%E5%85%A8%E8%A8%B1%E5%8F%AF-%E5%8F%AF%E6%8E%A5%E8%A7%B8%E5%9C%8B%E5%AE%B6%E6%A0%B8%E6%AD%A6%E6%A9%9F%E5%AF%86",
-    "published_date": "2026-12-04",
-    "summary": [
-      "黃仁勳2019年獲能源部Q級安全許可，可接觸核武機密，近期已遭撤銷。",
-      "他今年3月仍保有許可並進入特朗普科技顧問委員會，惟未申報婚外情對象。",
-      "輝達與洛斯阿拉莫斯實驗所合作超級電腦，其晶片用於核武模擬測試。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
@@ -1150,5 +1102,245 @@
     ],
     "summary_version": 2,
     "category": "國際新聞"
+  },
+  {
+    "id": "48aec39f3f27f2554fe33092",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美軍處決胡德堡槍擊案兇手哈桑 上訴遭法院駁回 相隔65年再有軍人被處死",
+    "url": "https://www.stheadline.com/realtime-world/3644777/%E7%BE%8E%E8%BB%8D%E8%99%95%E6%B1%BA%E8%83%A1%E5%BE%B7%E5%A0%A1%E6%A7%8D%E6%93%8A%E6%A1%88%E5%85%87%E6%89%8B%E5%93%88%E6%A1%91-%E4%B8%8A%E8%A8%B4%E9%81%AD%E6%B3%95%E9%99%A2%E9%A7%81%E5%9B%9E-%E7%9B%B8%E9%9A%9465%E5%B9%B4%E5%86%8D%E6%9C%89%E8%BB%8D%E4%BA%BA%E8%A2%AB%E8%99%95%E6%AD%BB",
+    "published_date": "2026-12-06",
+    "summary": [
+      "美軍以行刑隊槍決2009年胡德堡槍擊案兇手哈桑，為二戰後首次。",
+      "哈桑行刑前提出暫緩執行申請，遭最高法院及聯邦法院先後駁回。",
+      "行刑在胡德堡基地進行，約55名生還者及死者家屬到場見證。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "78dca9c8e90ee903e075727a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "奇案解密｜浙江富商三代6口慘遭滅門  警窮追19年逮最後兇手",
+    "url": "https://www.stheadline.com/realtime-china/3643124/%E5%A5%87%E6%A1%88%E8%A7%A3%E5%AF%86%E6%B5%99%E6%B1%9F%E5%AF%8C%E5%95%86%E4%B8%89%E4%BB%A36%E5%8F%A3%E6%85%98%E9%81%AD%E6%BB%85%E9%96%80-%E8%AD%A6%E7%AA%AE%E8%BF%BD19%E5%B9%B4%E9%80%AE%E6%9C%80%E5%BE%8C%E5%85%87%E6%89%8B",
+    "published_date": "2026-12-06",
+    "summary": [
+      "浙江富陽2001年發生滅門案，樓姓富商三代六口被殺，最細死者僅2歲。",
+      "警方鎖定4名貴州疑兇，先後拘捕3人，最後一人田興壽潛逃19年。",
+      "田興壽2020年在貴陽被捕，其餘3人已於2002年執行死刑。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "0d18c19a739ac952cf4672e6",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "石硤尾快餐店假天花疑塌下 女食客遭擊中頭部 網民籲盡快求醫",
+    "url": "https://www.stheadline.com/breaking-news/3644774/%E7%9F%B3%E7%A1%A4%E5%B0%BE%E5%BF%AB%E9%A4%90%E5%BA%97%E5%81%87%E5%A4%A9%E8%8A%B1%E7%96%91%E5%A1%8C%E4%B8%8B-%E5%A5%B3%E9%A3%9F%E5%AE%A2%E9%81%AD%E6%93%8A%E4%B8%AD%E9%A0%AD%E9%83%A8-%E7%B6%B2%E6%B0%91%E7%B1%B2%E7%9B%A1%E5%BF%AB%E6%B1%82%E9%86%AB",
+    "published_date": "2026-12-06",
+    "summary": [
+      "石硤尾窩仔街一間連鎖快餐店周六晚有假天花塌下，擊中一名女食客頭部。",
+      "事主同行友人指傷勢似乎不重，職員未察覺事故，只着她們轉換座位。",
+      "網民提醒事主盡快求醫檢查，並建議報警及驗傷以留下紀錄。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "f55b58be1ec5e3268a1f2c41",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴基斯坦金礦遭武裝分子襲擊 3外籍人士及5名平民死亡 軍方擊斃7名武裝分子",
+    "url": "https://www.stheadline.com/realtime-world/3644772/%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E9%87%91%E7%A4%A6%E9%81%AD%E6%AD%A6%E8%A3%9D%E5%88%86%E5%AD%90%E8%A5%B2%E6%93%8A-3%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E5%8F%8A5%E5%90%8D%E5%B9%B3%E6%B0%91%E6%AD%BB%E4%BA%A1-%E8%BB%8D%E6%96%B9%E6%93%8A%E6%96%837%E5%90%8D%E6%AD%A6%E8%A3%9D%E5%88%86%E5%AD%90",
+    "published_date": "2026-12-06",
+    "summary": [
+      "巴基斯坦俾路支省雷科迪克銅金礦遭分離主義武裝分子襲擊，造成3名外籍人士及5名平民死亡。",
+      "軍方展開營救行動，擊斃全部7名襲擊者，另有一名士兵殉職，行動已結束。",
+      "俾路支解放陣線承認策動襲擊，人質包括澳洲及南非公民，澳洲正緊急了解情況。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "ff67adee615dda9240e871ff",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美國男子遭華女按摩師強摸下體兼偷碌$400小費   駕車痛哭被警截查揭發",
+    "url": "https://www.stheadline.com/realtime-china/3644710/%E7%BE%8E%E5%9C%8B%E7%94%B7%E5%AD%90%E9%81%AD%E8%8F%AF%E5%A5%B3%E6%8C%89%E6%91%A9%E5%B8%AB%E5%BC%B7%E6%91%B8%E4%B8%8B%E9%AB%94%E5%85%BC%E5%81%B7%E7%A2%8C400%E5%B0%8F%E8%B2%BB-%E9%A7%95%E8%BB%8A%E7%97%9B%E5%93%AD%E8%A2%AB%E8%AD%A6%E6%88%AA%E6%9F%A5%E6%8F%AD%E7%99%BC",
+    "published_date": "2026-12-06",
+    "summary": [
+      "美國猶他州一名男子在按摩店遭58歲華人女按摩師強摸下體，明確拒絕後對方仍繼續。",
+      "女按摩師事後擅自用男事主信用卡過數50美元作小費，事主駕車痛哭被警截查揭發。",
+      "警方調查發現該店早被鎖定，12月1日拘捕女按摩師及51歲女東主，兩人涉非法賣淫等罪。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "55377c699fa5d4182821dcd2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中九龍繞道油麻地段周日凌晨封7小時　工人通宵趕工做通車前準備",
+    "url": "https://www.stheadline.com/breaking-news/3644738/%E4%B8%AD%E4%B9%9D%E9%BE%8D%E7%B9%9E%E9%81%93%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%AE%B5%E5%91%A8%E6%97%A5%E5%87%8C%E6%99%A8%E5%B0%817%E5%B0%8F%E6%99%82%E5%B7%A5%E4%BA%BA%E9%80%9A%E5%AE%B5%E8%B6%95%E5%B7%A5%E5%81%9A%E9%80%9A%E8%BB%8A%E5%89%8D%E6%BA%96%E5%82%99",
+    "published_date": "2026-12-06",
+    "summary": [
+      "中九龍繞道油麻地段周日凌晨零時至早上7時臨時封閉7小時，進行通車前準備。",
+      "九龍灣往中九龍隧道一帶有工程車及工人設置雪糕筒，通往油麻地方向入口封閉。",
+      "運輸署呼籲駕駛人士改行龍翔道、加士居道等道路，並預留充足行車時間。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "7cc6f2d58d5334f10e9d4934",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梨泰院｜2中國女子偷竊講英文詐傻 斷正再轉用日文道歉",
+    "url": "https://www.stheadline.com/realtime-world/3644716/%E6%A2%A8%E6%B3%B0%E9%99%A22%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%AD%90%E5%81%B7%E7%AB%8A%E8%AC%9B%E8%8B%B1%E6%96%87%E8%A9%90%E5%82%BB-%E6%96%B7%E6%AD%A3%E5%86%8D%E8%BD%89%E7%94%A8%E6%97%A5%E6%96%87%E9%81%93%E6%AD%89",
+    "published_date": "2026-12-06",
+    "summary": [
+      "兩名疑似中國籍女子在首爾梨泰院雜貨店偷鎖匙扣及圍巾等商品，總值約30萬韓圜。",
+      "店家發現後，兩人先以英文否認，被搜出贓物後改用日語道歉，但店內曾以普通話交談。",
+      "兩人趁亂逃離未留身分資料，店家最終報警，事件引發日韓網友熱議。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "62644fed5ae022b62c44961c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "大圍站老婦疑非法擺賣遭票控 推跌食環署男職員 警到場列糾紛｜有片",
+    "url": "https://www.stheadline.com/breaking-news/3644733/%E5%A4%A7%E5%9C%8D%E7%AB%99%E8%80%81%E5%A9%A6%E7%96%91%E9%9D%9E%E6%B3%95%E6%93%BA%E8%B3%A3%E9%81%AD%E7%A5%A8%E6%8E%A7-%E6%8E%A8%E8%B7%8C%E9%A3%9F%E7%92%B0%E7%BD%B2%E7%94%B7%E8%81%B7%E5%93%A1-%E8%AD%A6%E5%88%B0%E5%A0%B4%E5%88%97%E7%B3%BE%E7%B4%9B%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-06",
+    "summary": [
+      "大圍站B出口一名白髮老婦疑非法擺賣，遭食環署職員票控期間拒絕合作。",
+      "老婦與職員爭執，期間疑推跌一名男職員，引來大批途人圍觀。",
+      "警方到場後老婦出示身份證，案件列作「糾紛」，無人被捕。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "2880b15dc9eea81b91f39584",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "泰南北大年府7-Eleven遭劫財炸店    3蒙面匪涉分離主義武裝組織",
+    "url": "https://www.stheadline.com/realtime-world/3644706/%E6%B3%B0%E5%8D%97%E5%8C%97%E5%A4%A7%E5%B9%B4%E5%BA%9C7-Eleven%E9%81%AD%E5%8A%AB%E8%B2%A1%E7%82%B8%E5%BA%97-3%E8%92%99%E9%9D%A2%E5%8C%AA%E6%B6%89%E5%88%86%E9%9B%A2%E4%B8%BB%E7%BE%A9%E6%AD%A6%E8%A3%9D%E7%B5%84%E7%B9%94",
+    "published_date": "2026-12-05",
+    "summary": [
+      "泰國北大年府一間7-Eleven便利店凌晨遭3名蒙面持械匪徒闖入，劫走現金及店員手機。",
+      "匪徒得手後驅趕店內人員，約半小時後引爆簡易爆炸裝置，便利店被大火燒毀。",
+      "當局初步研判事件與泰南分離主義武裝組織有關，正追緝匪徒並提升戒備級別。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "3b5f32c46e17b2ce64dc4061",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "零元麵館｜殷巷店突無限期停業   整排鄰舖疑被搶客全數棄續租",
+    "url": "https://www.stheadline.com/realtime-china/3644705/%E9%9B%B6%E5%85%83%E9%BA%B5%E9%A4%A8%E6%AE%B7%E5%B7%B7%E5%BA%97%E7%AA%81%E7%84%A1%E9%99%90%E6%9C%9F%E5%81%9C%E6%A5%AD-%E6%95%B4%E6%8E%92%E9%84%B0%E8%88%96%E7%96%91%E8%A2%AB%E6%90%B6%E5%AE%A2%E5%85%A8%E6%95%B8%E6%A3%84%E7%BA%8C%E7%A7%9F",
+    "published_date": "2026-12-05",
+    "summary": [
+      "南京「零元麵館」殷巷店12月1日起無限期停業，相連整排商舖亦全數不續租。",
+      "該店10月開業標榜免費派素麵，曾日派3,000碗，引發周邊食肆生意大跌爭議。",
+      "11月中收緊免費對象至4類人士，惟商戶仍指客源被搶，停業後附近生意好轉。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f2fba437e3817c0b1a6bd1fb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜銅鑼灣老翁捱撞昏迷 人員急救兼耐心安慰「我哋嚟幫你㗎」 小巴司機涉危駕被捕",
+    "url": "https://www.stheadline.com/breaking-news/3644685/%E6%9C%89%E7%89%87%E9%8A%85%E9%91%BC%E7%81%A3%E8%80%81%E7%BF%81%E6%8D%B1%E6%92%9E%E6%98%8F%E8%BF%B7-%E4%BA%BA%E5%93%A1%E6%80%A5%E6%95%91%E5%85%BC%E8%80%90%E5%BF%83%E5%AE%89%E6%85%B0%E6%88%91%E5%93%8B%E5%9A%9F%E5%B9%AB%E4%BD%A0%E3%97%8E-%E5%B0%8F%E5%B7%B4%E5%8F%B8%E6%A9%9F%E6%B6%89%E5%8D%B1%E9%A7%95%E8%A2%AB%E6%8D%95",
+    "published_date": "2026-12-05",
+    "summary": [
+      "銅鑼灣邊寧頓街一輛56A專線小巴右轉怡和街時，疑撞倒一名74歲姓羅過路老翁。",
+      "羅翁頭部受傷昏迷，送往瑪麗醫院搶救；68歲姓陳小巴司機涉危險駕駛引致他人身體受嚴重傷害被捕。",
+      "數名聖約翰救傷隊員剛完成AED課程途經現場，主動為老翁急救並安慰他不要亂動頭部。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "bc6494f3ae110c141bf0fa0d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "箍牙固定器｜男子網購材料自製牙套出事 石膏粉誤放入口卡死要消防救援",
+    "url": "https://www.stheadline.com/realtime-china/3644689/%E7%AE%8D%E7%89%99%E5%9B%BA%E5%AE%9A%E5%99%A8%E7%94%B7%E5%AD%90%E7%B6%B2%E8%B3%BC%E6%9D%90%E6%96%99%E8%87%AA%E8%A3%BD%E7%89%99%E5%A5%97%E5%87%BA%E4%BA%8B-%E7%9F%B3%E8%86%8F%E7%B2%89%E8%AA%A4%E6%94%BE%E5%85%A5%E5%8F%A3%E5%8D%A1%E6%AD%BB%E8%A6%81%E6%B6%88%E9%98%B2%E6%95%91%E6%8F%B4",
+    "published_date": "2026-12-05",
+    "summary": [
+      "湖南長沙22歲男子遺失箍牙固定器，為省時省錢網購石膏粉自製牙套。",
+      "他誤將石膏粉當取模材料放入口中，石膏硬化卡死口腔無法取出。",
+      "醫院聯同消防員合力清除異物，男子牙齒未受功能性損傷。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ac01d591e550d7767e154fbb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "IShowSpeed︱「甲亢哥」上海街頭跳「閃身步、狗熊哆嗦毛」  為13國亞洲行直播預熱︱有片",
+    "url": "https://www.stheadline.com/realtime-china/3644678/IShowSpeed%E7%94%B2%E4%BA%A2%E5%93%A5%E4%B8%8A%E6%B5%B7%E8%A1%97%E9%A0%AD%E8%B7%B3%E9%96%83%E8%BA%AB%E6%AD%A5%E7%8B%97%E7%86%8A%E5%93%86%E5%97%A6%E6%AF%9B-%E7%82%BA13%E5%9C%8B%E4%BA%9E%E6%B4%B2%E8%A1%8C%E7%9B%B4%E6%92%AD%E9%A0%90%E7%86%B1%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-05",
+    "summary": [
+      "美國網紅「甲亢哥」抵上海街頭跳三套舞步，為12月7日亞洲行直播預熱。",
+      "他早前到外灘打太極拳熱身，亞洲行將赴汶萊、中國、日本等13國。",
+      "「狗熊哆嗦毛」及「閃身步」分別源自山東秧歌與安徽花鼓燈非遺動作。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "9f6b149255d182842d7f9567",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "臥龍雪山｜22歲985博士生違規行山遇雨雪    隊友折返獨衝頂失聯28日",
+    "url": "https://www.stheadline.com/realtime-china/3644661/%E8%87%A5%E9%BE%8D%E9%9B%AA%E5%B1%B122%E6%AD%B2985%E5%8D%9A%E5%A3%AB%E7%94%9F%E9%81%95%E8%A6%8F%E8%A1%8C%E5%B1%B1%E9%81%87%E9%9B%A8%E9%9B%AA-%E9%9A%8A%E5%8F%8B%E6%8A%98%E8%BF%94%E7%8D%A8%E8%A1%9D%E9%A0%82%E5%A4%B1%E8%81%AF28%E6%97%A5",
+    "published_date": "2026-12-05",
+    "summary": [
+      "22歲985高校直讀博士生小楊11月7日獨自衝頂臥龍大板召雪山後失聯，至今28日。",
+      "3名同伴因體力不支折返，小楊在雨雪惡劣天氣下堅持獨自登山，當地兩輪搜救未果。",
+      "大板召屬大熊貓國家公園核心保護區禁區，小楊屬非法穿越，當局規定違規者須付搜救費。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "688ffa298e307cb7ea716e5f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "江西男中974萬頭獎憶祖母養家苦  連續5年親向拾荒長者派錢",
+    "url": "https://www.stheadline.com/realtime-china/3644650/%E6%B1%9F%E8%A5%BF%E7%94%B7%E4%B8%AD974%E8%90%AC%E9%A0%AD%E7%8D%8E%E6%86%B6%E7%A5%96%E6%AF%8D%E9%A4%8A%E5%AE%B6%E8%8B%A6-%E9%80%A3%E7%BA%8C5%E5%B9%B4%E8%A6%AA%E5%90%91%E6%8B%BE%E8%8D%92%E9%95%B7%E8%80%85%E6%B4%BE%E9%8C%A2",
+    "published_date": "2026-12-05",
+    "summary": [
+      "江西男子2021年中福利彩票974萬元，稅後實得700多萬元。",
+      "他5年來親自駕車尋找拾荒長者，每次派一、兩百元現金。",
+      "他稱祖母曾拾荒養家，強調不引流、不募捐、不組團隊。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
   }
 ]
