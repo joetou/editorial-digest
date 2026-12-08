@@ -1,5 +1,229 @@
 [
   {
+    "id": "35143e56bf78d7461a605a65",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廉政公署新劇《火槍隊之煉成》今日首播 一連三集現役隊員親身參演 展現「火槍隊」專業實力",
+    "url": "https://www.stheadline.com/breaking-news/3645615/%E5%BB%89%E6%94%BF%E5%85%AC%E7%BD%B2%E6%96%B0%E5%8A%87%E7%81%AB%E6%A7%8D%E9%9A%8A%E4%B9%8B%E7%85%89%E6%88%90%E4%BB%8A%E6%97%A5%E9%A6%96%E6%92%AD-%E4%B8%80%E9%80%A3%E4%B8%89%E9%9B%86%E7%8F%BE%E5%BD%B9%E9%9A%8A%E5%93%A1%E8%A6%AA%E8%BA%AB%E5%8F%83%E6%BC%94-%E5%B1%95%E7%8F%BE%E7%81%AB%E6%A7%8D%E9%9A%8A%E5%B0%88%E6%A5%AD%E5%AF%A6%E5%8A%9B",
+    "published_date": "2026-12-08",
+    "summary": [
+      "廉政公署推出原創短劇《火槍隊之煉成》，一連三集於社交平台播出。",
+      "劇集在廉署總部及槍械訓練場實景拍攝，並邀現役「火槍隊」成員參演。",
+      "劇情圍繞女學員阿淳與隊友阿朗的選拔訓練，展現保護證人工作。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "528a6df1e3d3ac75e8e23706",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣東廚師紐約遭毆斃︱被捕少女母稱女兒倒地腳碰不算施襲  兩少年被控謀殺",
+    "url": "https://www.stheadline.com/realtime-china/3645434/%E5%BB%A3%E6%9D%B1%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%AD%E6%AF%86%E6%96%83%E8%A2%AB%E6%8D%95%E5%B0%91%E5%A5%B3%E6%AF%8D%E7%A8%B1%E5%A5%B3%E5%85%92%E5%80%92%E5%9C%B0%E8%85%B3%E7%A2%B0%E4%B8%8D%E7%AE%97%E6%96%BD%E8%A5%B2-%E5%85%A9%E5%B0%91%E5%B9%B4%E8%A2%AB%E6%8E%A7%E8%AC%80%E6%AE%BA",
+    "published_date": "2026-12-08",
+    "summary": [
+      "紐約地鐵襲擊案中，15歲少女母親稱女兒倒地時腳碰死者，否認施襲。",
+      "檢方指涉案青少年先發動襲擊，死者僅自衛，法醫裁定死於他殺。",
+      "13歲及17歲疑犯分別被控謀殺等罪，17歲將按成人程序受審。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "8649f22efd4249210093af45",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣東廚師紐約遭毆斃︱特朗普形容兇手為畜牲  「正安排家屬赴美奔喪」",
+    "url": "https://www.stheadline.com/realtime-china/3645462/%E5%BB%A3%E6%9D%B1%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%AD%E6%AF%86%E6%96%83%E7%89%B9%E6%9C%97%E6%99%AE%E5%BD%A2%E5%AE%B9%E5%85%87%E6%89%8B%E7%82%BA%E7%95%9C%E7%89%B2-%E6%AD%A3%E5%AE%89%E6%8E%92%E5%AE%B6%E5%B1%AC%E8%B5%B4%E7%BE%8E%E5%A5%94%E5%96%AA",
+    "published_date": "2026-12-08",
+    "summary": [
+      "特朗普形容殺害梁傑財的兇手是「畜牲」，稱不論年齡都應受懲罰。",
+      "特朗普答應紐約市長請求，安排梁傑財在中國的家人及11歲兒子赴美奔喪。",
+      "梁傑財在紐約地鐵遭三名青少年襲擊，留醫9日後不治，案件列作他殺。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "df8e3bea5a0c90d11353ee2f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珠海航展開幕 美俄伊軍官到場觀摩",
+    "url": "https://www.stheadline.com/realtime-china/3645486/%E7%8F%A0%E6%B5%B7%E8%88%AA%E5%B1%95%E9%96%8B%E5%B9%95-%E7%BE%8E%E4%BF%84%E4%BC%8A%E8%BB%8D%E5%AE%98%E5%88%B0%E5%A0%B4%E8%A7%80%E6%91%A9",
+    "published_date": "2026-12-08",
+    "summary": [
+      "珠海航展在廣東珠海開幕，展出殲-35A、殲-20A等解放軍最新裝備。",
+      "美國空軍准將克拉克及俄羅斯、伊朗等國軍事代表到場觀摩。",
+      "中國商飛與多間航司及租賃公司簽署共250架C919及C909飛機定單。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "6083e86812035ba0c201b8a4",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "福田口岸︱北上女鬆身衫圖遮大肚腩  海關揭腰纏18隻陸龜",
+    "url": "https://www.stheadline.com/realtime-china/3645494/%E7%A6%8F%E7%94%B0%E5%8F%A3%E5%B2%B8%E5%8C%97%E4%B8%8A%E5%A5%B3%E9%AC%86%E8%BA%AB%E8%A1%AB%E5%9C%96%E9%81%AE%E5%A4%A7%E8%82%9A%E8%85%A9-%E6%B5%B7%E9%97%9C%E6%8F%AD%E8%85%B0%E7%BA%8F18%E9%9A%BB%E9%99%B8%E9%BE%9C",
+    "published_date": "2026-12-08",
+    "summary": [
+      "皇崗海關在福田口岸截獲一名入境女子，腰間束腰帶內藏18隻活體龜。",
+      "海關以透明保鮮膜及黑色絲襪包裹龜隻，分6包每包3隻。",
+      "經鑑定該批龜為豹紋陸龜，屬CITES附錄Ⅱ瀕危物種，海關依法處理。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ef67c7840822c07b0123dd75",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "湖南岳陽放大型犬追咬流浪狗  被轟殘忍血腥",
+    "url": "https://www.stheadline.com/realtime-china/3645509/%E6%B9%96%E5%8D%97%E5%B2%B3%E9%99%BD%E6%94%BE%E5%A4%A7%E5%9E%8B%E7%8A%AC%E8%BF%BD%E5%92%AC%E6%B5%81%E6%B5%AA%E7%8B%97-%E8%A2%AB%E8%BD%9F%E6%AE%98%E5%BF%8D%E8%A1%80%E8%85%A5",
+    "published_date": "2026-12-08",
+    "summary": [
+      "湖南湘陰縣捉狗隊放大型犬追咬流浪狗，流浪狗多處受傷流血，場面血腥。",
+      "居民質疑捕狗方式殘忍，指狗咬狗場面發生在老人及小孩面前，令他們受驚。",
+      "街道辦通報共收容10隻流浪犬，承認過程中造成流浪犬輕微咬傷，承諾今後低傷害捕捉。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f24290e1d960bec68d653e60",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "前水利部副部長田學斌遭起訴  非法收受他人財物數額特別巨大",
+    "url": "https://www.stheadline.com/realtime-china/3645515/%E5%89%8D%E6%B0%B4%E5%88%A9%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%B7%E7%94%B0%E5%AD%B8%E6%96%8C%E9%81%AD%E8%B5%B7%E8%A8%B4-%E9%9D%9E%E6%B3%95%E6%94%B6%E5%8F%97%E4%BB%96%E4%BA%BA%E8%B2%A1%E7%89%A9%E6%95%B8%E9%A1%8D%E7%89%B9%E5%88%A5%E5%B7%A8%E5%A4%A7",
+    "published_date": "2026-12-08",
+    "summary": [
+      "最高人民檢察院通報，水利部原副部長田學斌涉受賄被起訴。",
+      "檢方指田學斌利用多個職務便利為他人謀利，非法收受財物數額特別巨大。",
+      "案件由北京市第一中級人民法院審理，田學斌今年已被開除黨籍及公職。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "b3e474fd48ae6900f788694f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中國物理學家黃燕萍  入選《自然》年度十大科學人物",
+    "url": "https://www.stheadline.com/realtime-china/3645523/%E4%B8%AD%E5%9C%8B%E7%89%A9%E7%90%86%E5%AD%B8%E5%AE%B6%E9%BB%83%E7%87%95%E8%90%8D-%E5%85%A5%E9%81%B8%E8%87%AA%E7%84%B6%E5%B9%B4%E5%BA%A6%E5%8D%81%E5%A4%A7%E7%A7%91%E5%AD%B8%E4%BA%BA%E7%89%A9",
+    "published_date": "2026-12-08",
+    "summary": [
+      "中國科學院粒子物理學家黃燕萍證實「膠球」存在，入選《自然》年度十大科學人物。",
+      "《自然》指該發現鞏固中國作為粒子物理學領域重要力量的地位。",
+      "同榜另有數學家巴克馬斯特、腫瘤學家沃爾平等八名科學家。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "26abf778450907b49215a182",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "殺夫女醫生與探監15歲女兒互換衣服  瞞過監控成功逃獄",
+    "url": "https://www.stheadline.com/realtime-world/3645478/%E6%AE%BA%E5%A4%AB%E5%A5%B3%E9%86%AB%E7%94%9F%E8%88%87%E6%8E%A2%E7%9B%A315%E6%AD%B2%E5%A5%B3%E5%85%92%E4%BA%92%E6%8F%9B%E8%A1%A3%E6%9C%8D-%E7%9E%9E%E9%81%8E%E7%9B%A3%E6%8E%A7%E6%88%90%E5%8A%9F%E9%80%83%E7%8D%84",
+    "published_date": "2026-12-08",
+    "summary": [
+      "比利時44歲女囚蘭西尼在哈倫監獄探監時與15歲長女互換衣物，成功逃獄。",
+      "蘭西尼因謀殺前夫被判囚30年，上訴遭駁回後策劃越獄，現遭警方通緝。",
+      "長女穿囚服留在獄中頂包被捕，獄方被指過度依賴科技致人手不足。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "570cedd57dbb60138747e83c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "NAZA︱揭以色列軍方殺害加沙平民內幕  獲奬記錄片英媒免費播",
+    "url": "https://www.stheadline.com/realtime-world/3645495/NAZA%E6%8F%AD%E4%BB%A5%E8%89%B2%E5%88%97%E8%BB%8D%E6%96%B9%E6%AE%BA%E5%AE%B3%E5%8A%A0%E6%B2%99%E5%B9%B3%E6%B0%91%E5%85%A7%E5%B9%95-%E7%8D%B2%E5%A5%AC%E8%A8%98%E9%8C%84%E7%89%87%E8%8B%B1%E5%AA%92%E5%85%8D%E8%B2%BB%E6%92%AD",
+    "published_date": "2026-12-08",
+    "summary": [
+      "紀錄片《NAZA》在英國《衛報》網站免費上架，提供24種語言字幕。",
+      "該片訪問24名以軍及情報機構匿名吹哨人，揭露以軍用AI鎖定目標。",
+      "影片獲威尼斯電影節評審團特別獎，以色列當局譴責並要求徹查消息來源。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "a81bacfbe13e5f3b3d9f861a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "米高堅離世︱塗鴉大師Banksy倫敦街頭新作致敬  CCTV變招牌「眼神」",
+    "url": "https://www.stheadline.com/realtime-world/3645502/%E7%B1%B3%E9%AB%98%E5%A0%85%E9%9B%A2%E4%B8%96%E5%A1%97%E9%B4%89%E5%A4%A7%E5%B8%ABBanksy%E5%80%AB%E6%95%A6%E8%A1%97%E9%A0%AD%E6%96%B0%E4%BD%9C%E8%87%B4%E6%95%AC-CCTV%E8%AE%8A%E6%8B%9B%E7%89%8C%E7%9C%BC%E7%A5%9E",
+    "published_date": "2026-12-08",
+    "summary": [
+      "Banksy在倫敦白廳磚牆發表新作，向本月1日離世的米高堅致敬。",
+      "作品以牆上兩部閉路電視鏡頭作米高堅雙眼及黑框眼鏡，再噴漆畫鼻嘴。",
+      "Banksy在官方IG留言R.I.P. Michael Caine並貼相，吸引民眾到場打卡。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "a4407041d963ffe810332b74",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "東京JR馬喰站︱再有少女遭列車撞斃  上周中國男同站推女大生落路軌致死",
+    "url": "https://www.stheadline.com/realtime-world/3645544/%E6%9D%B1%E4%BA%ACJR%E9%A6%AC%E5%96%B0%E7%AB%99%E5%86%8D%E6%9C%89%E5%B0%91%E5%A5%B3%E9%81%AD%E5%88%97%E8%BB%8A%E6%92%9E%E6%96%83-%E4%B8%8A%E5%91%A8%E4%B8%AD%E5%9C%8B%E7%94%B7%E5%90%8C%E7%AB%99%E6%8E%A8%E5%A5%B3%E5%A4%A7%E7%94%9F%E8%90%BD%E8%B7%AF%E8%BB%8C%E8%87%B4%E6%AD%BB",
+    "published_date": "2026-12-08",
+    "summary": [
+      "東京JR馬喰町站凌晨有20多歲女子墮軌遭列車撞擊，送院後不治。",
+      "警方初步調查未發現第三者介入或推搡跡象，暫排除他殺，循意外方向調查。",
+      "該站上月30日曾發生中國留學生推女大生落軌案，是次悲劇再引社會關注。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "ceac333aebf8feac987c8bb8",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黃仁勳復職︱眾議院「重炮手」閉門質詢   24年前美版《午夜凶鈴》童星",
+    "url": "https://www.stheadline.com/realtime-world/3645577/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%BE%A9%E8%81%B7%E7%9C%BE%E8%AD%B0%E9%99%A2%E9%87%8D%E7%82%AE%E6%89%8B%E9%96%89%E9%96%80%E8%B3%AA%E8%A9%A2-24%E5%B9%B4%E5%89%8D%E7%BE%8E%E7%89%88%E5%8D%88%E5%A4%9C%E5%87%B6%E9%88%B4%E7%AB%A5%E6%98%9F",
+    "published_date": "2026-12-08",
+    "summary": [
+      "黃仁勳因婚外情醜聞接受美國眾議院閉門質詢，被質詢數小時。",
+      "負責質詢的多夫曼是眾議院美中戰略競爭特別委員會首席法律顧問兼副幕僚長。",
+      "33歲的多夫曼20多年前曾以童星身份參演美版《午夜凶鈴》系列電影。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "fc0cedbd9d2138d916394e20",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "《福布斯》︱高市早苗登全球百大影響力女性榜首  蘇姿丰升至第6",
+    "url": "https://www.stheadline.com/realtime-world/3645610/%E7%A6%8F%E5%B8%83%E6%96%AF%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E7%99%BB%E5%85%A8%E7%90%83%E7%99%BE%E5%A4%A7%E5%BD%B1%E9%9F%BF%E5%8A%9B%E5%A5%B3%E6%80%A7%E6%A6%9C%E9%A6%96-%E8%98%87%E5%A7%BF%E4%B8%B0%E5%8D%87%E8%87%B3%E7%AC%AC6",
+    "published_date": "2026-12-08",
+    "summary": [
+      "《福布斯》公布2026年全球百大最具影響力女性榜，日本首相高市早苗首次登上榜首。",
+      "歐盟委員會主席馮德萊恩排第二，意大利總理梅洛尼第三，墨西哥總統辛鮑姆第四。",
+      "AMD董事長兼行政總裁蘇姿丰排第六，較去年第十名大幅躍升。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "0d3533d4e7b9723a6538e5b0",
     "source_id": "singtao",
     "newspaper": "星島日報",
