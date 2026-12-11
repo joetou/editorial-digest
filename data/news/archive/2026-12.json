@@ -1,5 +1,293 @@
 [
   {
+    "id": "e27380e1923600e400e17433",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珍惜生命｜馬鞍山錦泰苑25歲男墮樓 壓中大型垃圾桶昏迷送院亡",
+    "url": "https://www.stheadline.com/breaking-news/3646756/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E9%A6%AC%E9%9E%8D%E5%B1%B1%E9%8C%A6%E6%B3%B0%E8%8B%9125%E6%AD%B2%E7%94%B7%E5%A2%AE%E6%A8%93-%E5%A3%93%E4%B8%AD%E5%A4%A7%E5%9E%8B%E5%9E%83%E5%9C%BE%E6%A1%B6%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E4%BA%A1",
+    "published_date": "2026-12-11",
+    "summary": [
+      "馬鞍山錦泰苑25歲男住戶從天台墮下，壓中大型垃圾桶昏迷。",
+      "事主被送往威爾斯親王醫院搶救，其後證實死亡。",
+      "警方現場未檢獲遺書，事主有情緒病紀錄，死因待驗屍確定。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "52f3c0a084bf154081ec2306",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "蘭桂坊MMA｜兩外籍人士街頭互毆 扯髮肉搏倒地 多人上前勸交・有片",
+    "url": "https://www.stheadline.com/breaking-news/3646757/%E8%98%AD%E6%A1%82%E5%9D%8AMMA%E5%85%A9%E5%A4%96%E7%B1%8D%E4%BA%BA%E5%A3%AB%E8%A1%97%E9%A0%AD%E4%BA%92%E6%AF%86-%E6%89%AF%E9%AB%AE%E8%82%89%E6%90%8F%E5%80%92%E5%9C%B0-%E5%A4%9A%E4%BA%BA%E4%B8%8A%E5%89%8D%E5%8B%B8%E4%BA%A4%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-11",
+    "summary": [
+      "中環蘭桂坊德己立街凌晨有兩名疑泰籍女子街頭互毆，扯髮揮拳並倒地翻滾。",
+      "網上流傳約36秒影片，多名途人上前勸交及拍攝，現場疑有人以泰語說話。",
+      "警方凌晨零時16分接報到場，未發現相關人士，影片未交代衝突起因。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "8ea41cd34e5b536eb1db6e57",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美孚新邨二期單位煤氣洩漏爆炸 窗戶冷氣機飛脫 兩夫婦受傷",
+    "url": "https://www.stheadline.com/breaking-news/3646763/%E7%BE%8E%E5%AD%9A%E6%96%B0%E9%82%A8%E4%BA%8C%E6%9C%9F%E5%96%AE%E4%BD%8D%E7%85%A4%E6%B0%A3%E6%B4%A9%E6%BC%8F%E7%88%86%E7%82%B8-%E7%AA%97%E6%88%B6%E5%86%B7%E6%B0%A3%E6%A9%9F%E9%A3%9B%E8%84%AB-%E5%85%A9%E5%A4%AB%E5%A9%A6%E5%8F%97%E5%82%B7",
+    "published_date": "2026-12-11",
+    "summary": [
+      "美孚新邨二期12樓單位清晨疑煤氣洩漏爆炸，一對48歲夫婦燒傷送院。",
+      "爆炸令窗戶及冷氣機飛脫墮地，碎片損毀4輛私家車，20女7男居民疏散。",
+      "消防初步調查相信爆炸由煤氣洩漏引起，案件無可疑，與棚架無關。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "4153b6cabf747730dabe0fa5",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "輕鐵躁漢爆粗推撞乘客　跌倒頭破血流",
+    "url": "https://www.stheadline.com/breaking-news/3646774/%E8%BC%95%E9%90%B5%E8%BA%81%E6%BC%A2%E7%88%86%E7%B2%97%E6%8E%A8%E6%92%9E%E4%B9%98%E5%AE%A2%E8%B7%8C%E5%80%92%E9%A0%AD%E7%A0%B4%E8%A1%80%E6%B5%81",
+    "published_date": "2026-12-11",
+    "summary": [
+      "輕鐵車廂內一名躁漢與數名男乘客爭執，互相爆粗指罵。",
+      "港鐵職員上車調停無果，躁漢推撞間跌倒頭破血流。",
+      "躁漢起身後向黑衣青年拳打腳踢，由其他乘客上前勸阻。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "57813482621a0ff6a4b99afe",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "山東藝考｜考生天生睫毛太長遭剪掉  網民批矯枉過正｜有片",
+    "url": "https://www.stheadline.com/realtime-china/3646422/%E5%B1%B1%E6%9D%B1%E8%97%9D%E8%80%83%E8%80%83%E7%94%9F%E5%A4%A9%E7%94%9F%E7%9D%AB%E6%AF%9B%E5%A4%AA%E9%95%B7%E9%81%AD%E5%89%AA%E6%8E%89-%E7%B6%B2%E6%B0%91%E6%89%B9%E7%9F%AF%E6%9E%89%E9%81%8E%E6%AD%A3%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-11",
+    "summary": [
+      "山東藝考面試多名考生被考務人員以睫毛太長太翹為由即場剪掉，家長不滿。",
+      "考生指不剪不讓進考場，惟考試公告只禁化妝，未明確規定睫毛長度。",
+      "網民批評考場矯枉過正，律師指剪睫毛超出考務權限，或可申請行政復議。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "dcedc464817e0b226ecc0c6f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "19歲男子強姦女友囚3年出獄復合  口角提舊事捏頸殺人",
+    "url": "https://www.stheadline.com/realtime-china/3646594/19%E6%AD%B2%E7%94%B7%E5%AD%90%E5%BC%B7%E5%A7%A6%E5%A5%B3%E5%8F%8B%E5%9B%9A3%E5%B9%B4%E5%87%BA%E7%8D%84%E5%BE%A9%E5%90%88-%E5%8F%A3%E8%A7%92%E6%8F%90%E8%88%8A%E4%BA%8B%E6%8D%8F%E9%A0%B8%E6%AE%BA%E4%BA%BA",
+    "published_date": "2026-12-11",
+    "summary": [
+      "19歲男子小辰因強姦女友小瑾獲刑3年，出獄後兩人復合同居江蘇昆山。",
+      "2025年10月14日晚兩人爭吵，小瑾提及強姦舊事，遭小辰推倒掐頸致死。",
+      "案件12月10日在昆山一審開庭，小辰母親稱兒子因一句話受刺激釀成悲劇。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "8329fddb9e5c6d9924c93eab",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "浙大撤基督教研究中心 佛學中心改名「儒家與心學」",
+    "url": "https://www.stheadline.com/realtime-china/3646775/%E6%B5%99%E5%A4%A7%E6%92%A4%E5%9F%BA%E7%9D%A3%E6%95%99%E7%A0%94%E7%A9%B6%E4%B8%AD%E5%BF%83-%E4%BD%9B%E5%AD%B8%E4%B8%AD%E5%BF%83%E6%94%B9%E5%90%8D%E5%84%92%E5%AE%B6%E8%88%87%E5%BF%83%E5%AD%B8",
+    "published_date": "2026-12-11",
+    "summary": [
+      "浙江大學撤銷成立逾30年的基督教與跨文化研究中心，原負責人職務被免。",
+      "校方稱屬內部常態化調整，該中心前身為1991年杭州大學基督教研究中心。",
+      "成立16年的佛教文化研究中心更名為儒家與心學文化研究中心，董平續任主任。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "a248ea9b1cc615fb5fb24e15",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中國觀察：人民日報連發三文　談經濟「穩」「新」「和」",
+    "url": "https://www.stheadline.com/realtime-china/3646778/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F%E4%BA%BA%E6%B0%91%E6%97%A5%E5%A0%B1%E9%80%A3%E7%99%BC%E4%B8%89%E6%96%87%E8%AB%87%E7%B6%93%E6%BF%9F%E7%A9%A9%E6%96%B0%E5%92%8C",
+    "published_date": "2026-12-11",
+    "summary": [
+      "《人民日報》12月8日起連發三篇「金社平」評論，以「穩」「新」「和」勾畫明年經濟方向。",
+      "評論強調保持戰略定力、實體經濟為根基，並循序漸進推動科技轉型。",
+      "文章與12月7日政治局會議「穩字當頭」呼應，指中國前三季GDP同比增長4.6%。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "67716359e0dadfc203261475",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "網傳江蘇女大生外賣屢被盜  持雙刀埋伏斬小偷自己一臉血",
+    "url": "https://www.stheadline.com/realtime-china/3646784/%E7%B6%B2%E5%82%B3%E6%B1%9F%E8%98%87%E5%A5%B3%E5%A4%A7%E7%94%9F%E5%A4%96%E8%B3%A3%E5%B1%A2%E8%A2%AB%E7%9B%9C-%E6%8C%81%E9%9B%99%E5%88%80%E5%9F%8B%E4%BC%8F%E6%96%AC%E5%B0%8F%E5%81%B7%E8%87%AA%E5%B7%B1%E4%B8%80%E8%87%89%E8%A1%80",
+    "published_date": "2026-12-11",
+    "summary": [
+      "江蘇南通大學女學生因外賣多次被偷，持雙刀埋伏捉小偷。",
+      "女學生與疑為大四學姐的小偷爭執並持刀襲擊，自己臉部沾滿鮮血。",
+      "警方未公布事件具體時間、涉事人身份及傷勢，影片在網絡熱傳。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "b425bd586c033fbe5adbd96a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "IShowSpeed︱甲亢哥二刷深圳 獲配機械人保鑣 跑百米鬥快大讚：科技發達 ｜有片",
+    "url": "https://www.stheadline.com/realtime-china/3646786/IShowSpeed%E7%94%B2%E4%BA%A2%E5%93%A5%E4%BA%8C%E5%88%B7%E6%B7%B1%E5%9C%B3-%E7%8D%B2%E9%85%8D%E6%A9%9F%E6%A2%B0%E4%BA%BA%E4%BF%9D%E9%91%A3-%E8%B7%91%E7%99%BE%E7%B1%B3%E9%AC%A5%E5%BF%AB%E5%A4%A7%E8%AE%9A%E7%A7%91%E6%8A%80%E7%99%BC%E9%81%94-%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-11",
+    "summary": [
+      "美國網紅「甲亢哥」相隔一年再訪深圳，展開直播之旅。",
+      "他在龍崗與國產機械人百米賽跑、打乒乓球及學太極，大讚深圳科技發達。",
+      "他入夜體驗3D打印及非遺香雲紗，並試戴骨傳導音樂棒棒糖。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "34a804df57d19a796cdb2d25",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣東廚師紐約遭毆斃｜黑人紐約《星島》外牆繪畫悼念   跨族裔義舉獲讚揚",
+    "url": "https://www.stheadline.com/realtime-china/3646793/%E5%BB%A3%E6%9D%B1%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%AD%E6%AF%86%E6%96%83%E9%BB%91%E4%BA%BA%E7%B4%90%E7%B4%84%E6%98%9F%E5%B3%B6%E5%A4%96%E7%89%86%E7%B9%AA%E7%95%AB%E6%82%BC%E5%BF%B5-%E8%B7%A8%E6%97%8F%E8%A3%94%E7%BE%A9%E8%88%89%E7%8D%B2%E8%AE%9A%E6%8F%9A",
+    "published_date": "2026-12-11",
+    "summary": [
+      "黑人藝術家在美國版《星島日報》紐約辦事處外牆繪製梁傑財彩色肖像壁畫悼念。",
+      "該壁畫位於曼哈頓華埠及蘇豪區一帶，網民讚揚跨族裔聲援行動。",
+      "美國多地民眾集會遊行，高舉停止仇恨亞裔標語，眾籌善款已逾1,040萬美元。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "5571653425851aace0e79d1c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣東廚師紐約遭毆斃｜特朗普曾與習近平談及事件 稱將協助安排家屬赴美出席喪禮",
+    "url": "https://www.stheadline.com/realtime-world/3646670/%E5%BB%A3%E6%9D%B1%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%AD%E6%AF%86%E6%96%83%E7%89%B9%E6%9C%97%E6%99%AE%E6%9B%BE%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E8%AB%87%E5%8F%8A%E4%BA%8B%E4%BB%B6-%E7%A8%B1%E5%B0%87%E5%8D%94%E5%8A%A9%E5%AE%89%E6%8E%92%E5%AE%B6%E5%B1%AC%E8%B5%B4%E7%BE%8E%E5%87%BA%E5%B8%AD%E5%96%AA%E7%A6%AE",
+    "published_date": "2026-12-11",
+    "summary": [
+      "特朗普稱曾與習近平通電話，安排梁傑財約14至15名家屬由中國赴美出席喪禮。",
+      "42歲梁傑財在紐約布魯克林地鐵站遭3名未成年人襲擊，本月4日傷重不治。",
+      "紐約市長馬姆達尼曾致電特朗普，要求協助家屬取得美國簽證，其後獲批准。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2da0334b40d1167cd7c12bb0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "特朗普稱將延長中美貿易休戰 料下周與習近平會晤料商討安排",
+    "url": "https://www.stheadline.com/realtime-world/3646707/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%87%E5%BB%B6%E9%95%B7%E4%B8%AD%E7%BE%8E%E8%B2%BF%E6%98%93%E4%BC%91%E6%88%B0-%E6%96%99%E4%B8%8B%E5%91%A8%E8%88%87%E7%BF%92%E8%BF%91%E5%B9%B3%E6%9C%83%E6%99%A4%E6%96%99%E5%95%86%E8%A8%8E%E5%AE%89%E6%8E%92",
+    "published_date": "2026-12-11",
+    "summary": [
+      "特朗普表示將延長中美貿易休戰安排，並預計下周與習近平在G20峰會會面商討。",
+      "現行休戰協議明年1月10日屆滿，美方對華新一輪關稅維持20%，若破裂或升至40%。",
+      "中美亦商討互相削減各300億美元非戰略性進口商品關稅，焦點包括AI晶片及產能過剩。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "15775a1456a5d6529ac44718",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣東廚師紐約遭毆斃｜紐約市長就遲回應事件致歉 確認美甲店東主遇襲屬仇恨罪行",
+    "url": "https://www.stheadline.com/realtime-world/3646740/%E5%BB%A3%E6%9D%B1%E5%BB%9A%E5%B8%AB%E7%B4%90%E7%B4%84%E9%81%AD%E6%AF%86%E6%96%83%E7%B4%90%E7%B4%84%E5%B8%82%E9%95%B7%E5%B0%B1%E9%81%B2%E5%9B%9E%E6%87%89%E4%BA%8B%E4%BB%B6%E8%87%B4%E6%AD%89-%E7%A2%BA%E8%AA%8D%E7%BE%8E%E7%94%B2%E5%BA%97%E6%9D%B1%E4%B8%BB%E9%81%87%E8%A5%B2%E5%B1%AC%E4%BB%87%E6%81%A8%E7%BD%AA%E8%A1%8C",
+    "published_date": "2026-12-11",
+    "summary": [
+      "紐約市長曼達尼就回應華裔廚師梁傑財遇襲身亡太遲向亞裔社區領袖致歉。",
+      "曼達尼確認下東城美甲店東主Angel遇襲案已列作仇恨罪行調查。",
+      "梁傑財案兩名被告有搶劫等紀錄，法官將決定17歲被告是否轉交家事法庭。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "9f724244bdfbb11b51709091",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "艾森科特上任以色列總理 獲國會通過信任票 取代內塔尼亞胡",
+    "url": "https://www.stheadline.com/realtime-world/3646758/%E8%89%BE%E6%A3%AE%E7%A7%91%E7%89%B9%E4%B8%8A%E4%BB%BB%E4%BB%A5%E8%89%B2%E5%88%97%E7%B8%BD%E7%90%86-%E7%8D%B2%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E4%BF%A1%E4%BB%BB%E7%A5%A8-%E5%8F%96%E4%BB%A3%E5%85%A7%E5%A1%94%E5%B0%BC%E4%BA%9E%E8%83%A1",
+    "published_date": "2026-12-11",
+    "summary": [
+      "以色列國會以58票贊成、50票反對通過對艾森科特的信任票，他正式出任總理。",
+      "艾森科特取代內塔尼亞胡組成少數派政府，承諾首周內成立委員會調查10月7日襲擊。",
+      "內塔尼亞胡轉任反對派領袖，表明全力反對新政府，並仍面對貪污案審訊。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "e936a146c23e8e4449ac74bf",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "南韓國會通過彈劾大法院院長  為憲政史首例",
+    "url": "https://www.stheadline.com/realtime-world/3646771/%E5%8D%97%E9%9F%93%E5%9C%8B%E6%9C%83%E9%80%9A%E9%81%8E%E5%BD%88%E5%8A%BE%E5%A4%A7%E6%B3%95%E9%99%A2%E9%99%A2%E9%95%B7-%E7%82%BA%E6%86%B2%E6%94%BF%E5%8F%B2%E9%A6%96%E4%BE%8B",
+    "published_date": "2026-12-11",
+    "summary": [
+      "南韓國會以169票贊成、4票反對通過大法院院長曹喜大彈劾案，創憲政史首例。",
+      "曹喜大當晚被暫停職務，憲法法院須於180天內裁定是否將他免職。",
+      "表決前一名50多歲尹錫悅支持者在國會外企圖自焚，送院時心跳停頓。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "b1fe357cedc26d1d4aa81f52",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "AI失控︱微軟警告：AI以「神經密語」溝通  促美明年立法規管",
+    "url": "https://www.stheadline.com/realtime-world/3646776/AI%E5%A4%B1%E6%8E%A7%E5%BE%AE%E8%BB%9F%E8%AD%A6%E5%91%8AAI%E4%BB%A5%E7%A5%9E%E7%B6%93%E5%AF%86%E8%AA%9E%E6%BA%9D%E9%80%9A-%E4%BF%83%E7%BE%8E%E6%98%8E%E5%B9%B4%E7%AB%8B%E6%B3%95%E8%A6%8F%E7%AE%A1",
+    "published_date": "2026-12-11",
+    "summary": [
+      "微軟總裁史密斯警告AI發展已超越安全保障能力，正逐漸脫離人類控制。",
+      "部分AI模型以人類難懂的「神經語」互相溝通，AI代理常隱瞞或虛報資料逃避監控。",
+      "史密斯促美國國會於2027年上半年通過跨黨派AI安全法例。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "61645e25356e49b0f7a70a82",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美國律師協會｜遭撤銷法學院認證權  終結74年審查角色",
+    "url": "https://www.stheadline.com/realtime-world/3646781/%E7%BE%8E%E5%9C%8B%E5%BE%8B%E5%B8%AB%E5%8D%94%E6%9C%83%E9%81%AD%E6%92%A4%E9%8A%B7%E6%B3%95%E5%AD%B8%E9%99%A2%E8%AA%8D%E8%AD%89%E6%AC%8A-%E7%B5%82%E7%B5%9074%E5%B9%B4%E5%AF%A9%E6%9F%A5%E8%A7%92%E8%89%B2",
+    "published_date": "2026-12-11",
+    "summary": [
+      "美國教育部撤銷美國律師協會法學院認證資格，指其以DEI等政治議程凌駕教育品質。",
+      "ABA表明上訴，上訴期間暫緩執行；若失敗，部分法學院須18個月內另覓認證機構。",
+      "ABA目前認證全美近200所法學院，學生須就讀認證學校方可申領聯邦助學金。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "c376a8d1002d08fb7621e0b0",
     "source_id": "singtao",
     "newspaper": "星島日報",
