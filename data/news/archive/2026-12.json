@@ -1,5 +1,293 @@
 [
   {
+    "id": "f27304173c42c0782f0cca73",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "警大嶼山打擊電動單車滑板車 連拘兩男女",
+    "url": "https://www.stheadline.com/breaking-news/3647266/%E8%AD%A6%E5%A4%A7%E5%B6%BC%E5%B1%B1%E6%89%93%E6%93%8A%E9%9B%BB%E5%8B%95%E5%96%AE%E8%BB%8A%E6%BB%91%E6%9D%BF%E8%BB%8A-%E9%80%A3%E6%8B%98%E5%85%A9%E7%94%B7%E5%A5%B3",
+    "published_date": "2026-12-12",
+    "summary": [
+      "大嶼山警區交通隊及軍裝巡邏小隊昨日在區內打擊非法使用電動可移動工具。",
+      "行動拘捕42歲本地男子及44歲外籍女子，涉無牌駕駛、車輛未登記及無第三者保險等。",
+      "警方扣查兩輛涉案電動可移動工具，兩人獲准保釋候查，須於一月下旬報到。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "41a6574a2e2be5cb0d9a6cf5",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "警方打擊油尖區無牌賣酒 巡酒吧食肆派對房等拘10人",
+    "url": "https://www.stheadline.com/breaking-news/3647286/%E8%AD%A6%E6%96%B9%E6%89%93%E6%93%8A%E6%B2%B9%E5%B0%96%E5%8D%80%E7%84%A1%E7%89%8C%E8%B3%A3%E9%85%92-%E5%B7%A1%E9%85%92%E5%90%A7%E9%A3%9F%E8%82%86%E6%B4%BE%E5%B0%8D%E6%88%BF%E7%AD%89%E6%8B%9810%E4%BA%BA",
+    "published_date": "2026-12-12",
+    "summary": [
+      "油尖警區展開代號「戰馬」行動，巡查酒吧、食肆及派對房間，共拘捕10人。",
+      "被捕者包括4名負責人、2名職員及4名顧客，涉無牌售酒及在無酒牌處所飲酒。",
+      "行動檢獲391罐啤酒、270支啤酒及烈酒等，市值約4.3萬元。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "92a63f65d75626ed89ded737",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "實惠資料外洩｜警列不誠實取用電腦案跟進 有顧客接假職員來電",
+    "url": "https://www.stheadline.com/breaking-news/3647299/%E5%AF%A6%E6%83%A0%E8%B3%87%E6%96%99%E5%A4%96%E6%B4%A9%E8%AD%A6%E5%88%97%E4%B8%8D%E8%AA%A0%E5%AF%A6%E5%8F%96%E7%94%A8%E9%9B%BB%E8%85%A6%E6%A1%88%E8%B7%9F%E9%80%B2-%E6%9C%89%E9%A1%A7%E5%AE%A2%E6%8E%A5%E5%81%87%E8%81%B7%E5%93%A1%E4%BE%86%E9%9B%BB",
+    "published_date": "2026-12-12",
+    "summary": [
+      "實惠第三方平台疑遭黑客入侵，約130萬會員資料可能外洩。",
+      "警方將案件列作有犯罪或不誠實意圖而取用電腦，暫未有人被捕。",
+      "實惠指有人冒充職員來電詐騙，強調不會要求顧客轉帳或退款。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e4c09fb730b02bf9e33e4f12",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜非裔退伍軍人剖析反亞裔情緒：源於嫉妒和挫折轉移 影片瘋傳",
+    "url": "https://www.stheadline.com/realtime-china/3647124/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E9%9D%9E%E8%A3%94%E9%80%80%E4%BC%8D%E8%BB%8D%E4%BA%BA%E5%89%96%E6%9E%90%E5%8F%8D%E4%BA%9E%E8%A3%94%E6%83%85%E7%B7%92%E6%BA%90%E6%96%BC%E5%AB%89%E5%A6%92%E5%92%8C%E6%8C%AB%E6%8A%98%E8%BD%89%E7%A7%BB-%E5%BD%B1%E7%89%87%E7%98%8B%E5%82%B3",
+    "published_date": "2026-12-12",
+    "summary": [
+      "非裔退伍軍人威廉斯稱部分黑人敵視亞裔源於嫉妒及挫折轉移。",
+      "他指非裔社群應反省並停止把自身困境轉嫁其他少數族裔。",
+      "紐約警方及家屬律師稱暫無證據顯示梁傑財遇襲涉種族仇恨。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "da23ba04fb0c48f0c7991b0f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "TGA2026｜《影之刃零》奪最佳動作獎 主創暗悼梁傑財引共鳴｜有片",
+    "url": "https://www.stheadline.com/realtime-china/3647164/TGA2026%E5%BD%B1%E4%B9%8B%E5%88%83%E9%9B%B6%E5%A5%AA%E6%9C%80%E4%BD%B3%E5%8B%95%E4%BD%9C%E7%8D%8E-%E4%B8%BB%E5%89%B5%E6%9A%97%E6%82%BC%E6%A2%81%E5%82%91%E8%B2%A1%E5%BC%95%E5%85%B1%E9%B3%B4%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-12",
+    "summary": [
+      "《影之刃零》在美國洛杉磯舉行的TGA2026奪得最佳動作遊戲大獎。",
+      "製作人梁其偉領獎時稱善良的人應團結、邪惡應受懲罰，被指暗悼梁傑財。",
+      "該作由北京靈遊坊研發，甄子丹任創意監製，發售72小時銷量破400萬份。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "173c472bfdca68b4368a365d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜「屋頂韓國人」赴美東聲援  主辦臨陣封殺斥「暴力代表」",
+    "url": "https://www.stheadline.com/realtime-china/3647182/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%B1%8B%E9%A0%82%E9%9F%93%E5%9C%8B%E4%BA%BA%E8%B5%B4%E7%BE%8E%E6%9D%B1%E8%81%B2%E6%8F%B4-%E4%B8%BB%E8%BE%A6%E8%87%A8%E9%99%A3%E5%B0%81%E6%AE%BA%E6%96%A5%E6%9A%B4%E5%8A%9B%E4%BB%A3%E8%A1%A8",
+    "published_date": "2026-12-12",
+    "summary": [
+      "「屋頂上的韓國人」代表Tony文原定赴新澤西州普林斯頓聲援梁傑財紀念集會。",
+      "主辦方臨陣撤回邀請並拒絕其入場，內部對話截圖顯示將其標籤為「暴力代表」。",
+      "Tony文發文表示失望，批評主辦方只顧控制權，事件引發亞裔社群內訌。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "e8d52b06578ed48bdaf7379a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜11歲兒抵美未知父亡缺席追思會 僑團籌逾10萬美元親交遺屬",
+    "url": "https://www.stheadline.com/realtime-china/3647186/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%8811%E6%AD%B2%E5%85%92%E6%8A%B5%E7%BE%8E%E6%9C%AA%E7%9F%A5%E7%88%B6%E4%BA%A1%E7%BC%BA%E5%B8%AD%E8%BF%BD%E6%80%9D%E6%9C%83-%E5%83%91%E5%9C%98%E7%B1%8C%E9%80%BE10%E8%90%AC%E7%BE%8E%E5%85%83%E8%A6%AA%E4%BA%A4%E9%81%BA%E5%B1%AC",
+    "published_date": "2026-12-12",
+    "summary": [
+      "梁傑財11歲兒子抵美後仍未知父親死訊，不會出席12日追思會。",
+      "當地華人僑團籌得逾10萬美元善款，已親手轉交梁傑財家屬。",
+      "梁傑財葬禮定於12月18日在布魯克林殯儀館舉行，料數千人送別。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "c67221348cd1cdbb6f7166c6",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜居美華人自保：戴口罩壓帽扮「凶狠」   餐館老闆自費叫Uber送員工",
+    "url": "https://www.stheadline.com/realtime-china/3647197/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%B1%85%E7%BE%8E%E8%8F%AF%E4%BA%BA%E8%87%AA%E4%BF%9D%E6%88%B4%E5%8F%A3%E7%BD%A9%E5%A3%93%E5%B8%BD%E6%89%AE%E5%87%B6%E7%8B%A0-%E9%A4%90%E9%A4%A8%E8%80%81%E9%97%86%E8%87%AA%E8%B2%BB%E5%8F%ABUber%E9%80%81%E5%93%A1%E5%B7%A5",
+    "published_date": "2026-12-12",
+    "summary": [
+      "紐約華人搭地鐵戴口罩壓帽簷，奉行不對視扮不好惹自保。",
+      "三藩市湘菜館老闆每晚自費約25至30美元叫Uber送員工回家。",
+      "洛杉磯華人寧購二手車或搬入韓國城，避免乘搭治安差的公共交通。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "172e030a31e5497acb1b9326",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜亞裔命賤過黑人？學者撕美政治正確虛偽「分而治之」",
+    "url": "https://www.stheadline.com/realtime-china/3647211/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E4%BA%9E%E8%A3%94%E5%91%BD%E8%B3%A4%E9%81%8E%E9%BB%91%E4%BA%BA%E5%AD%B8%E8%80%85%E6%92%95%E7%BE%8E%E6%94%BF%E6%B2%BB%E6%AD%A3%E7%A2%BA%E8%99%9B%E5%81%BD%E5%88%86%E8%80%8C%E6%B2%BB%E4%B9%8B",
+    "published_date": "2026-12-12",
+    "summary": [
+      "復旦學者潘亞玲指美式政治正確對非裔與亞裔存雙重標準，將亞裔工具化。",
+      "她稱亞裔佔美國人口6.2%，民選官員僅0.9%，政治話語權嚴重不足。",
+      "她認為梁傑財案反映亞裔缺乏政治代表性，華人應由隱忍轉向公開發聲。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "708c171d850ae27fa13353a3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜「頭七」地鐵站擺燒味飯送別 掛滿糖果鮮花網民淚崩",
+    "url": "https://www.stheadline.com/realtime-china/3647237/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E9%A0%AD%E4%B8%83%E5%9C%B0%E9%90%B5%E7%AB%99%E6%93%BA%E7%87%92%E5%91%B3%E9%A3%AF%E9%80%81%E5%88%A5-%E6%8E%9B%E6%BB%BF%E7%B3%96%E6%9E%9C%E9%AE%AE%E8%8A%B1%E7%B6%B2%E6%B0%91%E6%B7%9A%E5%B4%A9",
+    "published_date": "2026-12-12",
+    "summary": [
+      "紐約布魯克林地鐵站月台有人於梁傑財離世「頭七」擺放遺照、鮮花及燒味飯悼念。",
+      "悼念物品包括梁傑財生前任職的兩間中餐廳餐牌，網民感嘆其生前為人煮食。",
+      "同鄉網民到場獻花落淚，呼籲嚴懲兇徒，全美多地將響應紀念集會。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "897b1645a86c06ee9dd5649c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "IShowSpeed｜甲亢哥個人品牌「窿窿鞋」售¥479  廣東製造貴同類逾十倍",
+    "url": "https://www.stheadline.com/realtime-china/3647254/IShowSpeed%E7%94%B2%E4%BA%A2%E5%93%A5%E5%80%8B%E4%BA%BA%E5%93%81%E7%89%8C%E7%AA%BF%E7%AA%BF%E9%9E%8B%E5%94%AE479-%E5%BB%A3%E6%9D%B1%E8%A3%BD%E9%80%A0%E8%B2%B4%E5%90%8C%E9%A1%9E%E9%80%BE%E5%8D%81%E5%80%8D",
+    "published_date": "2026-12-12",
+    "summary": [
+      "美國網紅「甲亢哥」推出個人品牌「Balun」，主打洞洞鞋在內地定價479元。",
+      "該鞋在廣東生產，內地同類無品牌洞洞鞋僅售約30元，被質疑溢價逾十倍。",
+      "首場直播觀看人次破144萬，但銷售額僅25萬至50萬元，天貓銷量約百對。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "9feed04ec4a122b488f61a8e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "紀念西安事變90周年 王滬寧稱張學良是「千古功臣」",
+    "url": "https://www.stheadline.com/realtime-china/3647264/%E7%B4%80%E5%BF%B5%E8%A5%BF%E5%AE%89%E4%BA%8B%E8%AE%8A90%E5%91%A8%E5%B9%B4-%E7%8E%8B%E6%BB%AC%E5%AF%A7%E7%A8%B1%E5%BC%B5%E5%AD%B8%E8%89%AF%E6%98%AF%E5%8D%83%E5%8F%A4%E5%8A%9F%E8%87%A3",
+    "published_date": "2026-12-12",
+    "summary": [
+      "紀念西安事變90周年座談會在北京舉行，王滬寧出席並發表講話。",
+      "王滬寧指張學良、楊虎城發動西安事變，有大功於抗戰，是千古功臣。",
+      "王滬寧稱要弘揚愛國主義精神，堅定實現民族復興及國家統一的信心。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "08e06feef682670f3f73f4bf",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美婦稱為護15歲女轟斃2女童  律師引梁傑財案辯護：青少年打鬥可致命",
+    "url": "https://www.stheadline.com/realtime-world/3647175/%E7%BE%8E%E5%A9%A6%E7%A8%B1%E7%82%BA%E8%AD%B715%E6%AD%B2%E5%A5%B3%E8%BD%9F%E6%96%832%E5%A5%B3%E7%AB%A5-%E5%BE%8B%E5%B8%AB%E5%BC%95%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E8%BE%AF%E8%AD%B7%E9%9D%92%E5%B0%91%E5%B9%B4%E6%89%93%E9%AC%A5%E5%8F%AF%E8%87%B4%E5%91%BD",
+    "published_date": "2026-12-12",
+    "summary": [
+      "美國俄亥俄州37歲母親楊格在小學附近開槍，擊斃12歲及14歲兩名少女。",
+      "楊格被控兩項謀殺罪，辯護律師主張自衛，並引用梁傑財案佐證。",
+      "警方指現場片段只見揮拳一兩下，不認為屬殘暴攻擊。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "9b8efac1f643a548bab91441",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴西笨賊鑽ATM卡住 伸出雙腳詭異畫面曝光",
+    "url": "https://www.stheadline.com/realtime-world/3647235/%E5%B7%B4%E8%A5%BF%E7%AC%A8%E8%B3%8A%E9%91%BDATM%E5%8D%A1%E4%BD%8F-%E4%BC%B8%E5%87%BA%E9%9B%99%E8%85%B3%E8%A9%AD%E7%95%B0%E7%95%AB%E9%9D%A2%E6%9B%9D%E5%85%89",
+    "published_date": "2026-12-12",
+    "summary": [
+      "巴西戈亞尼亞市一名30歲男子破壞聯邦儲蓄銀行提款機後鑽入，上半身卡住，一雙腳露在機外。",
+      "女顧客見狀拍下畫面並報警，男子在警方抵達前逃離，數小時後落網。",
+      "警方發現多台提款機遭破壞，零件散落一地，嫌犯居無定所，有恐嚇及吸毒前科，已移交聯邦警察。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "5cf837df6347b1dce538fe74",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黑市醫美｜中國女子持觀光簽證赴韓 小紅書招客幫同胞打肉毒",
+    "url": "https://www.stheadline.com/realtime-world/3647261/%E9%BB%91%E5%B8%82%E9%86%AB%E7%BE%8E%E4%B8%AD%E5%9C%8B%E5%A5%B3%E5%AD%90%E6%8C%81%E8%A7%80%E5%85%89%E7%B0%BD%E8%AD%89%E8%B5%B4%E9%9F%93-%E5%B0%8F%E7%B4%85%E6%9B%B8%E6%8B%9B%E5%AE%A2%E5%B9%AB%E5%90%8C%E8%83%9E%E6%89%93%E8%82%89%E6%AF%92",
+    "published_date": "2026-12-12",
+    "summary": [
+      "中國籍女子持觀光簽證在釜山住處非法行醫美，25次療程包括注射肉毒桿菌。",
+      "她透過小紅書及微信招攬在韓中國同胞，並曾謊稱持博士生簽證。",
+      "釜山地方法院裁定違反《醫療法》，判罰款250萬韓元，約1.5萬港元。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f043bab13ece958934a987f4",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "塞爾維亞軍工炸藥廠凌晨大爆炸 至少700人受傷",
+    "url": "https://www.stheadline.com/realtime-world/3647267/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E8%BB%8D%E5%B7%A5%E7%82%B8%E8%97%A5%E5%BB%A0%E5%87%8C%E6%99%A8%E5%A4%A7%E7%88%86%E7%82%B8-%E8%87%B3%E5%B0%91700%E4%BA%BA%E5%8F%97%E5%82%B7",
+    "published_date": "2026-12-12",
+    "summary": [
+      "塞爾維亞貝爾格勒郊區軍工炸藥廠凌晨起火並連續爆炸，至少700人受傷。",
+      "爆炸威力引發3.1級輕微震感，氣浪摧毀廠房並波及民宅、工廠及停車場。",
+      "當局宣布災區進入緊急狀態，疏散巴里奇居民並防止二次爆炸。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "83bc5c9e6a46582a973fea5a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "加泰前領袖｜普伊格蒙特結束9年流亡 今返西班牙免被捕",
+    "url": "https://www.stheadline.com/realtime-world/3647283/%E5%8A%A0%E6%B3%B0%E5%89%8D%E9%A0%98%E8%A2%96%E6%99%AE%E4%BC%8A%E6%A0%BC%E8%92%99%E7%89%B9%E7%B5%90%E6%9D%9F9%E5%B9%B4%E6%B5%81%E4%BA%A1-%E4%BB%8A%E8%BF%94%E8%A5%BF%E7%8F%AD%E7%89%99%E5%85%8D%E8%A2%AB%E6%8D%95",
+    "published_date": "2026-12-12",
+    "summary": [
+      "普伊格蒙特結束近9年流亡，由布魯塞爾返抵巴塞隆拿，因特赦免遭逮捕。",
+      "他回國後態度強硬，稱自由返國代表西班牙失敗，仍主張加泰獨立。",
+      "其缺席期間獨立情緒降溫，所屬政黨失勢，西班牙政壇右轉。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "dcbba47d64934ca9a3235e2e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "馬斯克爭撫養權案「已解決」 與網紅作家聖克萊爾首同台 曾拒1.16億封口費",
+    "url": "https://www.stheadline.com/realtime-world/3647301/%E9%A6%AC%E6%96%AF%E5%85%8B%E7%88%AD%E6%92%AB%E9%A4%8A%E6%AC%8A%E6%A1%88%E5%B7%B2%E8%A7%A3%E6%B1%BA-%E8%88%87%E7%B6%B2%E7%B4%85%E4%BD%9C%E5%AE%B6%E8%81%96%E5%85%8B%E8%90%8A%E7%88%BE%E9%A6%96%E5%90%8C%E5%8F%B0-%E6%9B%BE%E6%8B%92116%E5%84%84%E5%B0%81%E5%8F%A3%E8%B2%BB",
+    "published_date": "2026-12-12",
+    "summary": [
+      "馬斯克與聖克萊爾就2歲兒子撫養權在紐約曼哈頓高等法院首度同場出庭。",
+      "女方律師庭後稱案件已解決，協議內容保密，撫養權及撫養費安排未公開。",
+      "聖克萊爾曾拒1,500萬美元封口費，馬斯克其後將每月撫養費減至2萬美元。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "e27380e1923600e400e17433",
     "source_id": "singtao",
     "newspaper": "星島日報",
