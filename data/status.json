@@ -1,83 +1,83 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-12T11:05:33.699Z",
-  "last_success_at": "2026-12-12T11:05:33.699Z",
+  "last_run_at": "2026-12-13T02:54:09.177Z",
+  "last_success_at": "2026-12-13T02:54:09.177Z",
   "model": "deepseek-flash",
-  "requests": 28,
+  "requests": 21,
   "saved": 3,
-  "news_saved": 18,
+  "news_saved": 15,
   "status": [
-    {
-      "source_id": "hkej",
-      "state": "restricted",
-      "message": "來源 robots.txt 禁止自動抓取，需授權 feed",
-      "updated_at": "2026-12-12T11:05:12.572Z"
-    },
     {
       "source_id": "mingpao",
       "state": "restricted",
       "message": "無法核實 robots.txt（HTTP 403）",
-      "updated_at": "2026-12-12T11:05:12.832Z"
+      "updated_at": "2026-12-13T02:53:45.561Z"
+    },
+    {
+      "source_id": "hkej",
+      "state": "restricted",
+      "message": "來源 robots.txt 禁止自動抓取，需授權 feed",
+      "updated_at": "2026-12-13T02:53:46.101Z"
     },
     {
       "source_id": "oriental",
       "state": "ok",
       "message": "新增 1 篇，檢查 1 篇",
-      "updated_at": "2026-12-12T11:05:14.982Z"
+      "updated_at": "2026-12-13T02:53:48.237Z"
     },
     {
       "source_id": "scmp",
       "state": "restricted",
       "message": "來源拒絕自動存取（HTTP 403），需授權來源；需要訂閱或授權正文",
-      "updated_at": "2026-12-12T11:05:20.699Z"
+      "updated_at": "2026-12-13T02:53:54.694Z"
     },
     {
       "source_id": "takung",
       "state": "ok",
       "message": "新增 1 篇，檢查 3 篇",
-      "updated_at": "2026-12-12T11:05:24.647Z"
+      "updated_at": "2026-12-13T02:53:57.982Z"
     },
     {
       "source_id": "singtao",
       "state": "ok",
       "message": "新增 1 篇，檢查 4 篇",
-      "updated_at": "2026-12-12T11:05:26.440Z"
+      "updated_at": "2026-12-13T02:54:01.096Z"
     },
     {
       "source_id": "hket",
       "state": "restricted",
       "message": "無法核實 robots.txt（HTTP 403）",
-      "updated_at": "2026-12-12T11:05:26.549Z"
+      "updated_at": "2026-12-13T02:54:01.337Z"
     },
     {
       "source_id": "wenwei",
       "state": "waiting",
       "message": "未找到近期可用社評",
-      "updated_at": "2026-12-12T11:05:27.857Z"
+      "updated_at": "2026-12-13T02:54:02.443Z"
     },
     {
       "source_id": "hk01",
       "state": "ok",
-      "message": "新增 0 篇，檢查 3 篇",
-      "updated_at": "2026-12-12T11:05:28.193Z"
-    },
-    {
-      "source_id": "macaodaily",
-      "state": "waiting",
-      "message": "2026-12-12 電子版尚未提供（HTTP 404）；2026-12-11 電子版尚未提供（HTTP 404）；2026-12-10 電子版尚未提供（HTTP 404）；2026-12-09 電子版尚未提供（HTTP 404）",
-      "updated_at": "2026-12-12T11:05:30.459Z"
+      "message": "新增 0 篇，檢查 2 篇",
+      "updated_at": "2026-12-13T02:54:03.740Z"
     },
     {
       "source_id": "shimin",
       "state": "attention",
       "message": "無法確認為該報社評",
-      "updated_at": "2026-12-12T11:05:30.691Z"
+      "updated_at": "2026-12-13T02:54:06.019Z"
+    },
+    {
+      "source_id": "macaodaily",
+      "state": "waiting",
+      "message": "2026-12-13 電子版尚未提供（HTTP 404）；2026-12-12 電子版尚未提供（HTTP 404）；2026-12-11 電子版尚未提供（HTTP 404）；2026-12-10 電子版尚未提供（HTTP 404）",
+      "updated_at": "2026-12-13T02:54:06.364Z"
     },
     {
       "source_id": "houkong",
       "state": "attention",
       "message": "無法確認為該報社評",
-      "updated_at": "2026-12-12T11:05:33.683Z"
+      "updated_at": "2026-12-13T02:54:09.161Z"
     }
   ]
 }
