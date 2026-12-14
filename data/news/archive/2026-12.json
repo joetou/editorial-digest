@@ -1,5 +1,341 @@
 [
   {
+    "id": "b5b36dcfa47256440329f102",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "新皇崗口岸開通帶旺「北上買餸」 港人攻陷「小潮州」赤尾村搶走地雞：師奶最識計數！",
+    "url": "https://www.stheadline.com/breaking-news/3644441/%E6%96%B0%E7%9A%87%E5%B4%97%E5%8F%A3%E5%B2%B8%E9%96%8B%E9%80%9A%E5%B8%B6%E6%97%BA%E5%8C%97%E4%B8%8A%E8%B2%B7%E9%A4%B8-%E6%B8%AF%E4%BA%BA%E6%94%BB%E9%99%B7%E5%B0%8F%E6%BD%AE%E5%B7%9E%E8%B5%A4%E5%B0%BE%E6%9D%91%E6%90%B6%E8%B5%B0%E5%9C%B0%E9%9B%9E%E5%B8%AB%E5%A5%B6%E6%9C%80%E8%AD%98%E8%A8%88%E6%95%B8",
+    "published_date": "2026-12-14",
+    "summary": [
+      "新皇崗口岸開通後交通改善，屯門居民乘巴士半小時可達，過關後轉地鐵4分鐘到赤尾。",
+      "港人湧往赤尾街市及水圍村買餸，走地雞、燒味及大閘蟹等食品受歡迎，帶旺商戶生意。",
+      "有港人稱內地走地雞肉質勝香港飼料雞且較便宜，菜心等食材網購亦遠低於香港售價。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "867f0fbbd2cb282d2213bf68",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "長沙灣道奪命工傷｜疑鋪物料所用膠水揮發不明氣體  死者暈倒命喪  身上無表面傷",
+    "url": "https://www.stheadline.com/breaking-news/3647765/%E9%95%B7%E6%B2%99%E7%81%A3%E9%81%93%E5%A5%AA%E5%91%BD%E5%B7%A5%E5%82%B7%E7%96%91%E9%8B%AA%E7%89%A9%E6%96%99%E6%89%80%E7%94%A8%E8%86%A0%E6%B0%B4%E6%8F%AE%E7%99%BC%E4%B8%8D%E6%98%8E%E6%B0%A3%E9%AB%94-%E6%AD%BB%E8%80%85%E6%9A%88%E5%80%92%E5%91%BD%E5%96%AA-%E8%BA%AB%E4%B8%8A%E7%84%A1%E8%A1%A8%E9%9D%A2%E5%82%B7",
+    "published_date": "2026-12-14",
+    "summary": [
+      "58歲王姓男工在長沙灣道地盤約5米深水缸鋪設物料時疑吸入膠水揮發氣體暈倒。",
+      "69歲余姓工友入水坑營救亦暈倒，消防花兩小時救出，王男當場不治。",
+      "警方初步調查相信膠水揮發不明氣體肇禍，案件交深水埗警區刑事支援隊跟進。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "afbd44f8d0d39be69c71fb55",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珍惜生命｜上水中學12歲男生墮樓  昏迷送院救治",
+    "url": "https://www.stheadline.com/breaking-news/3647783/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E4%B8%8A%E6%B0%B4%E4%B8%AD%E5%AD%B812%E6%AD%B2%E7%94%B7%E7%94%9F%E5%A2%AE%E6%A8%93-%E6%98%8F%E8%BF%B7%E9%80%81%E9%99%A2%E6%95%91%E6%B2%BB",
+    "published_date": "2026-12-14",
+    "summary": [
+      "上水馬會道一中學今早8時06分有12歲男生墮樓，倒臥平台昏迷。",
+      "救援人員到場將男生送威爾斯親王醫院救治，警方初步相信他從走廊墮樓。",
+      "警方未檢獲遺書，將案件列作企圖自殺，正調查事件原因。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e55100d7525de65090cc2bca",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "兩周逾30宗網上情緣騙案  中年漢戀「專家」投資以太幣失$1500萬",
+    "url": "https://www.stheadline.com/breaking-news/3647806/%E5%85%A9%E5%91%A8%E9%80%BE30%E5%AE%97%E7%B6%B2%E4%B8%8A%E6%83%85%E7%B7%A3%E9%A8%99%E6%A1%88-%E4%B8%AD%E5%B9%B4%E6%BC%A2%E6%88%80%E5%B0%88%E5%AE%B6%E6%8A%95%E8%B3%87%E4%BB%A5%E5%A4%AA%E5%B9%A3%E5%A4%B11500%E8%90%AC",
+    "published_date": "2026-12-14",
+    "summary": [
+      "警方指過去兩周接獲逾30宗網上情緣騙案，總損失逾2,200萬元。",
+      "中年男子被自稱加密貨幣投資專家誘騙，在假網站投資以太幣。",
+      "受害人一個月內分17次轉出以太幣，合共損失逾1,500萬元。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "33a631be1844ec540728e9cd",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜大窩口綠Van逆線爬頭  切雙白線「閘」城巴衝紅燈駛走",
+    "url": "https://www.stheadline.com/breaking-news/3647823/%E6%9C%89%E7%89%87%E5%A4%A7%E7%AA%A9%E5%8F%A3%E7%B6%A0Van%E9%80%86%E7%B7%9A%E7%88%AC%E9%A0%AD-%E5%88%87%E9%9B%99%E7%99%BD%E7%B7%9A%E9%96%98%E5%9F%8E%E5%B7%B4%E8%A1%9D%E7%B4%85%E7%87%88%E9%A7%9B%E8%B5%B0",
+    "published_date": "2026-12-14",
+    "summary": [
+      "一輛313線專線小巴在大窩口逆線爬頭，切雙白線強行切入930線城巴車頭。",
+      "小巴其後衝紅燈右轉往荃灣方向駛走，車Cam影片在網上流傳惹起網民譁然。",
+      "網民批評小巴司機魯莽駕駛，並指313線同類違規情況屢見不鮮。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "93aa48c9c76bbaea8cb85c2a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜美歌手Azealia Banks紐約演唱會終遭取消 反嗆：中國心理戰",
+    "url": "https://www.stheadline.com/realtime-china/3647703/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E7%BE%8E%E6%AD%8C%E6%89%8BAzealia-Banks%E7%B4%90%E7%B4%84%E6%BC%94%E5%94%B1%E6%9C%83%E7%B5%82%E9%81%AD%E5%8F%96%E6%B6%88-%E5%8F%8D%E5%97%86%E4%B8%AD%E5%9C%8B%E5%BF%83%E7%90%86%E6%88%B0",
+    "published_date": "2026-12-14",
+    "summary": [
+      "紐約市議會議長梅寧證實，主辦機構已正式取消班克斯原定12月14日的演唱會。",
+      "班克斯在X發文稱已延期演出，並反嗆事件是「中國心理戰」，未為言論道歉。",
+      "近30名民選官員聯署要求取消演出，批評班克斯針對梁傑財的言論殘酷危險。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "4b1355c2756df8ba3216b937",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "甘肅會寧5.8級地震︱61人罹難逾百受傷  習近平強調做好人員搜救︱持續更新",
+    "url": "https://www.stheadline.com/realtime-china/3647714/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A758%E7%B4%9A%E5%9C%B0%E9%9C%8761%E4%BA%BA%E7%BD%B9%E9%9B%A3%E9%80%BE%E7%99%BE%E5%8F%97%E5%82%B7-%E7%BF%92%E8%BF%91%E5%B9%B3%E5%BC%B7%E8%AA%BF%E5%81%9A%E5%A5%BD%E4%BA%BA%E5%93%A1%E6%90%9C%E6%95%91%E6%8C%81%E7%BA%8C%E6%9B%B4%E6%96%B0",
+    "published_date": "2026-12-14",
+    "summary": [
+      "甘肅會寧縣發生5.8級地震，造成61人遇難，其中甘肅59死116傷，寧夏2死5傷。",
+      "習近平就地震作出指示，要求全力做好人員搜救及傷員救治，減少人員傷亡。",
+      "當地已派出900名消防救援人員，並啟動交通及電力應急響應，部分線路已恢復供電。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "0adaa0e1f831f760c084c668",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "《GTA6》︱內地各大平台全面禁直播  或與「無版號」有關",
+    "url": "https://www.stheadline.com/realtime-china/3647743/GTA6%E5%85%A7%E5%9C%B0%E5%90%84%E5%A4%A7%E5%B9%B3%E5%8F%B0%E5%85%A8%E9%9D%A2%E7%A6%81%E7%9B%B4%E6%92%AD-%E6%88%96%E8%88%87%E7%84%A1%E7%89%88%E8%99%9F%E6%9C%89%E9%97%9C",
+    "published_date": "2026-12-14",
+    "summary": [
+      "內地多個平台未見《GTA6》直播，平台稱無版號遊戲一直禁播。",
+      "按2022年通知，未經批准遊戲及境外遊戲直播均須審批。",
+      "遊戲含暴力犯罪內容，同系列《GTA5》早被列為禁播遊戲。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "64fb81658ecea893ac1930d9",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20︱習近平晤歐盟領導人  稱一時矛盾不阻中歐關係發展大勢",
+    "url": "https://www.stheadline.com/realtime-china/3647748/G20%E7%BF%92%E8%BF%91%E5%B9%B3%E6%99%A4%E6%AD%90%E7%9B%9F%E9%A0%98%E5%B0%8E%E4%BA%BA-%E7%A8%B1%E4%B8%80%E6%99%82%E7%9F%9B%E7%9B%BE%E4%B8%8D%E9%98%BB%E4%B8%AD%E6%AD%90%E9%97%9C%E4%BF%82%E7%99%BC%E5%B1%95%E5%A4%A7%E5%8B%A2",
+    "published_date": "2026-12-14",
+    "summary": [
+      "習近平在邁阿密G20峰會期間會見歐洲理事會主席科斯塔及歐盟委員會主席馮德萊恩。",
+      "習近平提出相互尊重、互利合作、多邊主義三點主張，稱一時矛盾不阻中歐關係大勢。",
+      "歐方稱高度重視歐中關係並置於優先位置，願與中方妥處經貿分歧、擴大相互投資。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7f0cfafd80a520bcb9aaae35",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "胡錫進轉發安寧離世片  籲勿耗醫保費家財捱批急刪文",
+    "url": "https://www.stheadline.com/realtime-china/3647754/%E8%83%A1%E9%8C%AB%E9%80%B2%E8%BD%89%E7%99%BC%E5%AE%89%E5%AF%A7%E9%9B%A2%E4%B8%96%E7%89%87-%E7%B1%B2%E5%8B%BF%E8%80%97%E9%86%AB%E4%BF%9D%E8%B2%BB%E5%AE%B6%E8%B2%A1%E6%8D%B1%E6%89%B9%E6%80%A5%E5%88%AA%E6%96%87",
+    "published_date": "2026-12-14",
+    "summary": [
+      "胡錫進轉發瑞士老人安寧離世影片，建議中國老人勿為痛苦續命空耗醫保及積蓄。",
+      "言論引發強烈爭議並登上熱搜，網民批評其說法脫離普通老人實際困境。",
+      "爭議焦點轉向高幹病房等特殊醫療待遇及醫保資源分配不均問題。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "bcb90972717e4cbb30c52930",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "甘肅會寧5.8級地震︱老婦赤腳踏雪逃命  居民稱晃動近一分鐘︱有片",
+    "url": "https://www.stheadline.com/realtime-china/3647779/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A758%E7%B4%9A%E5%9C%B0%E9%9C%87%E8%80%81%E5%A9%A6%E8%B5%A4%E8%85%B3%E8%B8%8F%E9%9B%AA%E9%80%83%E5%91%BD-%E5%B1%85%E6%B0%91%E7%A8%B1%E6%99%83%E5%8B%95%E8%BF%91%E4%B8%80%E5%88%86%E9%90%98%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-14",
+    "summary": [
+      "甘肅會寧縣發生5.8級地震，居民稱晃動持續近一分鐘，有人赤腳踏雪逃出屋外。",
+      "會寧縣城居民稱震感強烈，高層住宅大幅搖晃，但縣城暫未見明顯損毀。",
+      "震中老君坡鎮、太平鎮鄉村老舊土牆及土坯房倒塌，傷者送縣醫院救治。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "47fe849d2c6b87e799b9a45d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "安斯泰來｜日籍藥廠高管在華涉間諜罪獲刑3年半 今出獄已回日",
+    "url": "https://www.stheadline.com/realtime-china/3647824/%E5%AE%89%E6%96%AF%E6%B3%B0%E4%BE%86%E6%97%A5%E7%B1%8D%E8%97%A5%E5%BB%A0%E9%AB%98%E7%AE%A1%E5%9C%A8%E8%8F%AF%E6%B6%89%E9%96%93%E8%AB%9C%E7%BD%AA%E7%8D%B2%E5%88%913%E5%B9%B4%E5%8D%8A-%E4%BB%8A%E5%87%BA%E7%8D%84%E5%B7%B2%E5%9B%9E%E6%97%A5",
+    "published_date": "2026-12-14",
+    "summary": [
+      "日本藥廠安斯泰來駐華日籍高管涉間諜罪被判囚3年半，今日刑滿出獄並已返日。",
+      "日本駐華大使金杉憲治稱多次爭取提早釋放無果，對北京要求服刑至期滿感無奈遺憾。",
+      "該高管返日後發親筆聲明表示欣慰，感謝各方支持；目前仍有4名日本人在華服刑。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "c694a9f6d8f63ce575393a9a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案︱11歲子：「爸爸去了很遠的地方」  表弟：「再到遇害地點淚不止」",
+    "url": "https://www.stheadline.com/realtime-china/3647834/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%8811%E6%AD%B2%E5%AD%90%E7%88%B8%E7%88%B8%E5%8E%BB%E4%BA%86%E5%BE%88%E9%81%A0%E7%9A%84%E5%9C%B0%E6%96%B9-%E8%A1%A8%E5%BC%9F%E5%86%8D%E5%88%B0%E9%81%87%E5%AE%B3%E5%9C%B0%E9%BB%9E%E6%B7%9A%E4%B8%8D%E6%AD%A2",
+    "published_date": "2026-12-14",
+    "summary": [
+      "梁傑財11歲兒子在追思會上稱父親「去了很遠的地方，和外公在一起」。",
+      "表弟吳繼明透露駕車經過遇害地點時忍不住流淚，坦言感到害怕。",
+      "吳繼明發文感謝民眾出席追思會，盼匯聚善意讓下一代生活更安全。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "d845da44a4b879a8f88f1576",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "微信︱「語音轉文字」升級方言無障礙  涵蓋粵語閩語客家話",
+    "url": "https://www.stheadline.com/realtime-china/3647844/%E5%BE%AE%E4%BF%A1%E8%AA%9E%E9%9F%B3%E8%BD%89%E6%96%87%E5%AD%97%E5%8D%87%E7%B4%9A%E6%96%B9%E8%A8%80%E7%84%A1%E9%9A%9C%E7%A4%99-%E6%B6%B5%E8%93%8B%E7%B2%B5%E8%AA%9E%E9%96%A9%E8%AA%9E%E5%AE%A2%E5%AE%B6%E8%A9%B1",
+    "published_date": "2026-12-14",
+    "summary": [
+      "微信推出「方言轉文字」新功能，支援粵語、客家話、閩方言等14類方言。",
+      "新功能覆蓋24個省級行政區內171個城市或地區，並持續更新。",
+      "微信同步推出小程序，讓用戶以家鄉話協助完善方言識別能力。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "b65b8ee11f90f21a2825f739",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "Panchi離世｜發病及搶救過程曝光 飼養員耳邊哭喊「加油」惜終不治",
+    "url": "https://www.stheadline.com/realtime-world/3647704/Panchi%E9%9B%A2%E4%B8%96%E7%99%BC%E7%97%85%E5%8F%8A%E6%90%B6%E6%95%91%E9%81%8E%E7%A8%8B%E6%9B%9D%E5%85%89-%E9%A3%BC%E9%A4%8A%E5%93%A1%E8%80%B3%E9%82%8A%E5%93%AD%E5%96%8A%E5%8A%A0%E6%B2%B9%E6%83%9C%E7%B5%82%E4%B8%8D%E6%B2%BB",
+    "published_date": "2026-12-14",
+    "summary": [
+      "日本千葉縣市川市動植物園人氣小獼猴Panchi本月11日病逝，年僅1歲4個月。",
+      "園方指Panchi食慾不振後出現腹瀉嘔吐，搶救期間飼養員在耳邊哭喊加油。",
+      "糞便驗出大腸纖毛蟲，惟是否直接死因仍待病理解剖及細菌檢查確認。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "24487faa1c36e46647c06fe2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20｜高市早苗尋求與特朗普對話 料談及日本五年66萬億日圓國防預算",
+    "url": "https://www.stheadline.com/realtime-world/3647721/G20%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E5%B0%8B%E6%B1%82%E8%88%87%E7%89%B9%E6%9C%97%E6%99%AE%E5%B0%8D%E8%A9%B1-%E6%96%99%E8%AB%87%E5%8F%8A%E6%97%A5%E6%9C%AC%E4%BA%94%E5%B9%B466%E8%90%AC%E5%84%84%E6%97%A5%E5%9C%93%E5%9C%8B%E9%98%B2%E9%A0%90%E7%AE%97",
+    "published_date": "2026-12-14",
+    "summary": [
+      "高市早苗啟程赴邁阿密出席G20峰會，表示將積極尋求與特朗普會面對話。",
+      "日本公布2027年起五年國防預算達66萬億日圓，外界料成美日對話焦點。",
+      "高市早苗將在峰會呼籲加強供應鏈韌性，並與馮德萊恩及梅洛妮雙邊會晤。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "15dfc51c58f33ecfb5362ec7",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜美警向七旬婦施電槍掀民怒　全鎮警員集體辭職",
+    "url": "https://www.stheadline.com/realtime-world/3647723/%E6%9C%89%E7%89%87%E7%BE%8E%E8%AD%A6%E5%90%91%E4%B8%83%E6%97%AC%E5%A9%A6%E6%96%BD%E9%9B%BB%E6%A7%8D%E6%8E%80%E6%B0%91%E6%80%92%E5%85%A8%E9%8E%AE%E8%AD%A6%E5%93%A1%E9%9B%86%E9%AB%94%E8%BE%AD%E8%81%B7",
+    "published_date": "2026-12-14",
+    "summary": [
+      "美國俄克拉荷馬州豪鎮警員截查70歲女司機時噴胡椒噴霧並多次使用電槍。",
+      "隨身攝錄片段曝光後引起公憤，鎮內4名警員包括局長其後全部辭職。",
+      "喬克托族政府關注事件，已轉交FBI評估是否涉及聯邦罪行。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "d9c36e0ec37b7343d62c90e6",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "《皇室典範》禁公主成為天皇  日本民眾示威",
+    "url": "https://www.stheadline.com/realtime-world/3647732/%E7%9A%87%E5%AE%A4%E5%85%B8%E7%AF%84%E7%A6%81%E5%85%AC%E4%B8%BB%E6%88%90%E7%82%BA%E5%A4%A9%E7%9A%87-%E6%97%A5%E6%9C%AC%E6%B0%91%E7%9C%BE%E7%A4%BA%E5%A8%81",
+    "published_date": "2026-12-14",
+    "summary": [
+      "日本國會7月通過《皇室典範》修正案，維持男性繼承制，愛子公主仍被排除在皇位繼承順位之外。",
+      "修例引發民間反彈，愛子公主支持者每周末在東京示威，要求建立性別平等的皇位繼承制度。",
+      "資深媒體人木俁正剛稱聯署已收集逾12萬個簽名，訴求正式承認愛子公主為皇位繼承人。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "fc19d863fe5d12f36b6bc34b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "英媒：Muse疑越權讀取Signal加密訊息、吐出他人銀行資料 惹私隱外洩憂慮",
+    "url": "https://www.stheadline.com/realtime-world/3647736/%E8%8B%B1%E5%AA%92Muse%E7%96%91%E8%B6%8A%E6%AC%8A%E8%AE%80%E5%8F%96Signal%E5%8A%A0%E5%AF%86%E8%A8%8A%E6%81%AF%E5%90%90%E5%87%BA%E4%BB%96%E4%BA%BA%E9%8A%80%E8%A1%8C%E8%B3%87%E6%96%99-%E6%83%B9%E7%A7%81%E9%9A%B1%E5%A4%96%E6%B4%A9%E6%86%82%E6%85%AE",
+    "published_date": "2026-12-14",
+    "summary": [
+      "Meta旗下AI代理工具Muse上周四在香港及台灣推出，可連結電郵及社交平台代辦事務。",
+      "路透社調查指Muse測試時疑越權讀取Signal加密訊息，並吐出他人銀行資料。",
+      "香港私隱專員公署提醒代理式AI風險較高，籲市民遵循資料最少化原則。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "a01b0dee57366416d1e5c193",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "英國參謀長警告俄明年或加大混合攻擊  惟不欲與北約全面開戰",
+    "url": "https://www.stheadline.com/realtime-world/3647769/%E8%8B%B1%E5%9C%8B%E5%8F%83%E8%AC%80%E9%95%B7%E8%AD%A6%E5%91%8A%E4%BF%84%E6%98%8E%E5%B9%B4%E6%88%96%E5%8A%A0%E5%A4%A7%E6%B7%B7%E5%90%88%E6%94%BB%E6%93%8A-%E6%83%9F%E4%B8%8D%E6%AC%B2%E8%88%87%E5%8C%97%E7%B4%84%E5%85%A8%E9%9D%A2%E9%96%8B%E6%88%B0",
+    "published_date": "2026-12-14",
+    "summary": [
+      "英國國防參謀長奈頓警告，俄羅斯明年或加大對歐洲的混合攻擊。",
+      "奈頓稱普京幾乎肯定不欲與北約全面開戰，但會以「門檻以下」行動分化北約。",
+      "他引述評估指普京2027年極可能加大對烏施壓，英國將大幅增加國防開支。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "b030eb5d18a9d98f19185985",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "印度地下煤礦井爆炸  致至少2死逾40人受困",
+    "url": "https://www.stheadline.com/realtime-world/3647850/%E5%8D%B0%E5%BA%A6%E5%9C%B0%E4%B8%8B%E7%85%A4%E7%A4%A6%E4%BA%95%E7%88%86%E7%82%B8-%E8%87%B4%E8%87%B3%E5%B0%912%E6%AD%BB%E9%80%BE40%E4%BA%BA%E5%8F%97%E5%9B%B0",
+    "published_date": "2026-12-14",
+    "summary": [
+      "印度西孟加拉邦庫爾蒂地區奇納庫里三號煤礦周日晚發生爆炸。",
+      "事故造成至少2名礦工死亡，另有逾40人受困地底，生死未卜。",
+      "當局已派救援隊搜救，因有毒氣體及二次坍塌風險，救援面臨挑戰。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "b108744c53d7979b6e74a148",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -123,6 +459,22 @@
       "哈爾濱有企業涉嫌屠宰及銷售瀕死豬，負責人已被控制，現場遭查封。",
       "問題生豬以每頭30元或每斤2元低價收購，打假耳標後送入定點屠宰場。",
       "問題豬肉及內臟流向當地及山東、吉林等地，當局成立聯合調查組深入調查。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ac2ec8ba12e69771941972d2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "裝修中伏｜廣州女業主¥11萬造花園撞款墳墓   被嘲「墳圍感」崩潰欲重建",
+    "url": "https://www.stheadline.com/realtime-china/3647549/%E8%A3%9D%E4%BF%AE%E4%B8%AD%E4%BC%8F%E5%BB%A3%E5%B7%9E%E5%A5%B3%E6%A5%AD%E4%B8%BB11%E8%90%AC%E9%80%A0%E8%8A%B1%E5%9C%92%E6%92%9E%E6%AC%BE%E5%A2%B3%E5%A2%93-%E8%A2%AB%E5%98%B2%E5%A2%B3%E5%9C%8D%E6%84%9F%E5%B4%A9%E6%BD%B0%E6%AC%B2%E9%87%8D%E5%BB%BA",
+    "published_date": "2026-12-13",
+    "summary": [
+      "廣州女業主花約11萬元請網紅團隊設計花園，被網民指撞款南方墳墓。",
+      "她來自北方，未見過嶺南「交椅墓」，鄰居曾提醒卻以為對方迷信。",
+      "她看對比圖後感不安，決定另聘團隊拆除重建，設計及施工方互相推責。"
     ],
     "summary_version": 2,
     "category": "內地新聞"
