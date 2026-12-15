@@ -1,5 +1,213 @@
 [
   {
+    "id": "b13d873aa26f572aa96bb14d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "大埔道奪命車禍｜涉事保時捷為銀色Cayman  男乘客生前曾拍片留影",
+    "url": "https://www.stheadline.com/breaking-news/3648147/%E5%A4%A7%E5%9F%94%E9%81%93%E5%A5%AA%E5%91%BD%E8%BB%8A%E7%A6%8D%E6%B6%89%E4%BA%8B%E4%BF%9D%E6%99%82%E6%8D%B7%E7%82%BA%E9%8A%80%E8%89%B2Cayman-%E7%94%B7%E4%B9%98%E5%AE%A2%E7%94%9F%E5%89%8D%E6%9B%BE%E6%8B%8D%E7%89%87%E7%95%99%E5%BD%B1",
+    "published_date": "2026-12-15",
+    "summary": [
+      "20歲姓蘇男乘客被困車廂燒死，生前曾拍片介紹涉事2010年銀色Cayman。",
+      "保時捷沿大埔道南行越過對面線撞工程車，20歲姓林司機涉危駕被捕。",
+      "林男盤骨受傷半昏迷送院，工程車66歲姓馬司機無受傷，警方正調查。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "a7664b26f257a553b194a336",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜17歲疑犯否認謀殺等罪 檢方揭新細節：在施襲中扮演核心角色",
+    "url": "https://www.stheadline.com/realtime-china/3648095/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%8817%E6%AD%B2%E7%96%91%E7%8A%AF%E5%90%A6%E8%AA%8D%E8%AC%80%E6%AE%BA%E7%AD%89%E7%BD%AA-%E6%AA%A2%E6%96%B9%E6%8F%AD%E6%96%B0%E7%B4%B0%E7%AF%80%E5%9C%A8%E6%96%BD%E8%A5%B2%E4%B8%AD%E6%89%AE%E6%BC%94%E6%A0%B8%E5%BF%83%E8%A7%92%E8%89%B2",
+    "published_date": "2026-12-15",
+    "summary": [
+      "17歲疑犯加迪斯特在布魯克林最高法院否認全部控罪，法官駁回轉交家事法庭申請。",
+      "檢方指加迪斯特在襲擊中扮演核心角色，與12歲羅德里格斯共同導致梁傑財死亡。",
+      "法官下令疑犯還押不准保釋，案件押後至2027年2月8日再訊。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "d205fd568bf13c2260b33166",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "甘肅會寧5.8級地震︱副總理劉國中代替張國清赴災區",
+    "url": "https://www.stheadline.com/realtime-china/3648108/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A758%E7%B4%9A%E5%9C%B0%E9%9C%87%E5%89%AF%E7%B8%BD%E7%90%86%E5%8A%89%E5%9C%8B%E4%B8%AD%E4%BB%A3%E6%9B%BF%E5%BC%B5%E5%9C%8B%E6%B8%85%E8%B5%B4%E7%81%BD%E5%8D%80",
+    "published_date": "2026-12-15",
+    "summary": [
+      "甘肅會寧地震後，副總理劉國中率有關部門負責人趕赴現場指導救援處置工作。",
+      "張國清本月兼任上海市委書記後，國務院應急管理工作或已改由劉國中負責。",
+      "劉國中是否已兼任國務院安全生產委員會主任，官方暫未有正式公告。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "02d2d6024f040b9ca5488222",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中財辦預計今年經濟增長4.6% 達成目標",
+    "url": "https://www.stheadline.com/realtime-china/3648112/%E4%B8%AD%E8%B2%A1%E8%BE%A6%E9%A0%90%E8%A8%88%E4%BB%8A%E5%B9%B4%E7%B6%93%E6%BF%9F%E5%A2%9E%E9%95%B746-%E9%81%94%E6%88%90%E7%9B%AE%E6%A8%99",
+    "published_date": "2026-12-15",
+    "summary": [
+      "中財辦預計今年內地經濟增長約4.6%，達到年初定下的4.5%至5%目標。",
+      "中財辦指明年要召開中共二十一大，須重視政策連續性並防止經濟慣性下滑。",
+      "中財辦強調統籌近中遠期問題，一體貫通落實年度計劃、五年規劃和長期戰略。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "6e4c01c82e73f47273ef1b75",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中國觀察｜從邁阿密之行看不同出訪形式",
+    "url": "https://www.stheadline.com/realtime-china/3648119/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F%E5%BE%9E%E9%82%81%E9%98%BF%E5%AF%86%E4%B9%8B%E8%A1%8C%E7%9C%8B%E4%B8%8D%E5%90%8C%E5%87%BA%E8%A8%AA%E5%BD%A2%E5%BC%8F",
+    "published_date": "2026-12-15",
+    "summary": [
+      "習近平抵達邁阿密出席G20峰會，此行屬出席國際會議，並非國事訪問。",
+      "習近平在峰會期間會見德國總理默茨等歐洲領導人，並將與特朗普舉行雙邊會晤。",
+      "文章指出領導人出訪分國事訪問、正式訪問、出席峰會及非正式會晤四類，禮賓規格各異。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "5de0e1b4abec4bf1fec6ab11",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20｜習近平穿「中式禮服」赴海湖莊園晚宴 特朗普夫婦熱情迎接",
+    "url": "https://www.stheadline.com/realtime-china/3648163/G20%E7%BF%92%E8%BF%91%E5%B9%B3%E7%A9%BF%E4%B8%AD%E5%BC%8F%E7%A6%AE%E6%9C%8D%E8%B5%B4%E6%B5%B7%E6%B9%96%E8%8E%8A%E5%9C%92%E6%99%9A%E5%AE%B4-%E7%89%B9%E6%9C%97%E6%99%AE%E5%A4%AB%E5%A9%A6%E7%86%B1%E6%83%85%E8%BF%8E%E6%8E%A5",
+    "published_date": "2026-12-15",
+    "summary": [
+      "習近平抵達海湖莊園出席G20歡迎晚宴，獲特朗普夫婦親自迎接並握手合照。",
+      "晚宴邀馬斯克、庫克等科技巨頭，黃仁勳及朱克伯格缺席引發關注。",
+      "中美元首將於峰會結束當晚舉行雙邊晚宴，磋商貿易休戰安排是否延長。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "6b34d710f3429068b33cbf56",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜17歲疑犯家屬庭外向鏡頭舉中指 亞裔女怒斥反遭拘捕",
+    "url": "https://www.stheadline.com/realtime-china/3648188/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%8817%E6%AD%B2%E7%96%91%E7%8A%AF%E5%AE%B6%E5%B1%AC%E5%BA%AD%E5%A4%96%E5%90%91%E9%8F%A1%E9%A0%AD%E8%88%89%E4%B8%AD%E6%8C%87-%E4%BA%9E%E8%A3%94%E5%A5%B3%E6%80%92%E6%96%A5%E5%8F%8D%E9%81%AD%E6%8B%98%E6%8D%95",
+    "published_date": "2026-12-15",
+    "summary": [
+      "梁傑財案17歲主犯加迪斯特在布魯克林最高法院提堂並否認控罪，法官下令繼續還押。",
+      "散庭後疑犯家屬對鏡頭舉中指挑釁，一名亞裔女子上前怒斥反遭執法人員制伏拘捕。",
+      "事件引發華人社區憤慨，網民質疑警方對受害者支持者與施暴者家屬採取雙重標準。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "9af185a9c25883422a29dc59",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美再驚傳亞裔遇害 三藩市女教師駕車起衝突 遭休班官當街槍擊亡",
+    "url": "https://www.stheadline.com/realtime-world/3648103/%E7%BE%8E%E5%86%8D%E9%A9%9A%E5%82%B3%E4%BA%9E%E8%A3%94%E9%81%87%E5%AE%B3-%E4%B8%89%E8%97%A9%E5%B8%82%E5%A5%B3%E6%95%99%E5%B8%AB%E9%A7%95%E8%BB%8A%E8%B5%B7%E8%A1%9D%E7%AA%81-%E9%81%AD%E4%BC%91%E7%8F%AD%E5%AE%98%E7%95%B6%E8%A1%97%E6%A7%8D%E6%93%8A%E4%BA%A1",
+    "published_date": "2026-12-15",
+    "summary": [
+      "三藩市50歲亞裔女子奎恩上周五傍晚疑因路怒衝突，遭休班海關與邊境保護局官員開槍身亡。",
+      "奎恩是洛威爾高中特殊教育助理教師，育有兩名子女，事件震驚當地教育界與社區。",
+      "數百人翌晚在案發地點附近舉行燭光晚會悼念，涉案官員留在現場配合調查，暫未有人被捕。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "1ca0f74792fbb0269d39d315",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20︱英揆稱普京視像與會  誓言當場對質譴責其入侵烏克蘭",
+    "url": "https://www.stheadline.com/realtime-world/3648116/G20%E8%8B%B1%E6%8F%86%E7%A8%B1%E6%99%AE%E4%BA%AC%E8%A6%96%E5%83%8F%E8%88%87%E6%9C%83-%E8%AA%93%E8%A8%80%E7%95%B6%E5%A0%B4%E5%B0%8D%E8%B3%AA%E8%AD%B4%E8%B2%AC%E5%85%B6%E5%85%A5%E4%BE%B5%E7%83%8F%E5%85%8B%E8%98%AD",
+    "published_date": "2026-12-15",
+    "summary": [
+      "英國首相貝安德稱若普京以視訊出席G20，將當場譴責俄羅斯入侵烏克蘭。",
+      "歐盟委員會主席馮德萊恩計劃在普京發言時就烏克蘭戰爭向其施壓。",
+      "克里姆林宮稱普京演說將聚焦經濟議題，不會涉及烏克蘭問題。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "90d933d6eee6ac5939b47895",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20｜普京否認入侵烏克蘭 稱須先確認烏方合法性方可談和",
+    "url": "https://www.stheadline.com/realtime-world/3648120/G20%E6%99%AE%E4%BA%AC%E5%90%A6%E8%AA%8D%E5%85%A5%E4%BE%B5%E7%83%8F%E5%85%8B%E8%98%AD-%E7%A8%B1%E9%A0%88%E5%85%88%E7%A2%BA%E8%AA%8D%E7%83%8F%E6%96%B9%E5%90%88%E6%B3%95%E6%80%A7%E6%96%B9%E5%8F%AF%E8%AB%87%E5%92%8C",
+    "published_date": "2026-12-15",
+    "summary": [
+      "普京透過視像向邁阿密G20峰會發言，否認俄軍入侵烏克蘭，稱行動涉及自決權。",
+      "普京稱達成和平協議前須先確認烏克蘭當局及憲法法院合法性，否則無法舉行公投。",
+      "普京指俄羅斯經濟較2022年增長11.4%，並感謝特朗普推動和平進程。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f564d79762e326798eb17a1f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20︱高市早苗落機連躬鞠6次  赴會前突向美國國旗行禮︱有片",
+    "url": "https://www.stheadline.com/realtime-world/3648139/G20%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E8%90%BD%E6%A9%9F%E9%80%A3%E8%BA%AC%E9%9E%A06%E6%AC%A1-%E8%B5%B4%E6%9C%83%E5%89%8D%E7%AA%81%E5%90%91%E7%BE%8E%E5%9C%8B%E5%9C%8B%E6%97%97%E8%A1%8C%E7%A6%AE%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-15",
+    "summary": [
+      "高市早苗在G20會場紅毯上突然停下，向美國國旗鞠躬，引導士兵回頭查看。",
+      "她抵達邁阿密時無美方高官迎接，下機後向不同方向接連鞠躬6次。",
+      "日本網民不解她向誰鞠躬，並重提她早前在紐約向空氣揮手的畫面。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "8011be5ee3dd21382af98241",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴菲特離世︱各員工獲至少10萬美元  子女須捐近1600億免無所事事",
+    "url": "https://www.stheadline.com/realtime-world/3648152/%E5%B7%B4%E8%8F%B2%E7%89%B9%E9%9B%A2%E4%B8%96%E5%90%84%E5%93%A1%E5%B7%A5%E7%8D%B2%E8%87%B3%E5%B0%9110%E8%90%AC%E7%BE%8E%E5%85%83-%E5%AD%90%E5%A5%B3%E9%A0%88%E6%8D%90%E8%BF%911600%E5%84%84%E5%85%8D%E7%84%A1%E6%89%80%E4%BA%8B%E4%BA%8B",
+    "published_date": "2026-12-15",
+    "summary": [
+      "巴菲特遺囑公開，妻子獲1億美元，三名子女各獲2000萬美元。",
+      "巴郡總部約20多名員工每人至少獲10萬美元，長期助手獲300萬美元。",
+      "剩餘約1570億美元巴郡股票轉入家族基金會，由三名子女於2034年底前捐出。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "72db31e20fbd99bbfb895d4e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黑客入侵雪櫃︱歐洲至少12國遭遙距控溫  歐盟制裁伊朗3人1實體",
+    "url": "https://www.stheadline.com/realtime-world/3648169/%E9%BB%91%E5%AE%A2%E5%85%A5%E4%BE%B5%E9%9B%AA%E6%AB%83%E6%AD%90%E6%B4%B2%E8%87%B3%E5%B0%9112%E5%9C%8B%E9%81%AD%E9%81%99%E8%B7%9D%E6%8E%A7%E6%BA%AB-%E6%AD%90%E7%9B%9F%E5%88%B6%E8%A3%81%E4%BC%8A%E6%9C%973%E4%BA%BA1%E5%AF%A6%E9%AB%94",
+    "published_date": "2026-12-15",
+    "summary": [
+      "歐洲至少12國超市及倉庫雪櫃遭黑客遙距調高溫度，大批食品變質報銷。",
+      "歐盟理事會制裁伊朗革命衛隊網絡部隊3名人員及1個實體，凍結資產並禁入境。",
+      "歐盟指該部隊曾破壞法國700家超市製冷系統，造成經濟損失及至少15宗火災。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "b5b36dcfa47256440329f102",
     "source_id": "singtao",
     "newspaper": "星島日報",
