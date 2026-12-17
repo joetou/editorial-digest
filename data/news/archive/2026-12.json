@@ -336,22 +336,6 @@
     "category": "內地新聞"
   },
   {
-    "id": "6b34d710f3429068b33cbf56",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "梁傑財案｜17歲疑犯家屬庭外向鏡頭舉中指 亞裔女怒斥反遭拘捕",
-    "url": "https://www.stheadline.com/realtime-china/3648188/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%8817%E6%AD%B2%E7%96%91%E7%8A%AF%E5%AE%B6%E5%B1%AC%E5%BA%AD%E5%A4%96%E5%90%91%E9%8F%A1%E9%A0%AD%E8%88%89%E4%B8%AD%E6%8C%87-%E4%BA%9E%E8%A3%94%E5%A5%B3%E6%80%92%E6%96%A5%E5%8F%8D%E9%81%AD%E6%8B%98%E6%8D%95",
-    "published_date": "2026-12-15",
-    "summary": [
-      "梁傑財案17歲主犯加迪斯特在布魯克林最高法院提堂並否認控罪，法官下令繼續還押。",
-      "散庭後疑犯家屬對鏡頭舉中指挑釁，一名亞裔女子上前怒斥反遭執法人員制伏拘捕。",
-      "事件引發華人社區憤慨，網民質疑警方對受害者支持者與施暴者家屬採取雙重標準。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
     "id": "a698eea88e6b20ab49b7afbf",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -651,22 +635,6 @@
       "胡錫進轉發瑞士老人安寧離世影片，建議中國老人勿為痛苦續命空耗醫保及積蓄。",
       "言論引發強烈爭議並登上熱搜，網民批評其說法脫離普通老人實際困境。",
       "爭議焦點轉向高幹病房等特殊醫療待遇及醫保資源分配不均問題。"
-    ],
-    "summary_version": 2,
-    "category": "內地新聞"
-  },
-  {
-    "id": "bcb90972717e4cbb30c52930",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "甘肅會寧5.8級地震︱老婦赤腳踏雪逃命  居民稱晃動近一分鐘︱有片",
-    "url": "https://www.stheadline.com/realtime-china/3647779/%E7%94%98%E8%82%85%E6%9C%83%E5%AF%A758%E7%B4%9A%E5%9C%B0%E9%9C%87%E8%80%81%E5%A9%A6%E8%B5%A4%E8%85%B3%E8%B8%8F%E9%9B%AA%E9%80%83%E5%91%BD-%E5%B1%85%E6%B0%91%E7%A8%B1%E6%99%83%E5%8B%95%E8%BF%91%E4%B8%80%E5%88%86%E9%90%98%E6%9C%89%E7%89%87",
-    "published_date": "2026-12-14",
-    "summary": [
-      "甘肅會寧縣發生5.8級地震，居民稱晃動持續近一分鐘，有人赤腳踏雪逃出屋外。",
-      "會寧縣城居民稱震感強烈，高層住宅大幅搖晃，但縣城暫未見明顯損毀。",
-      "震中老君坡鎮、太平鎮鄉村老舊土牆及土坯房倒塌，傷者送縣醫院救治。"
     ],
     "summary_version": 2,
     "category": "內地新聞"
@@ -4078,5 +4046,293 @@
     ],
     "summary_version": 2,
     "category": "國際新聞"
+  },
+  {
+    "id": "801ff2975029b9f506914e3c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "巴西擬對美限稀土出口向大型科企課稅  反擊華府加徵關稅",
+    "url": "https://www.stheadline.com/realtime-world/3648943/%E5%B7%B4%E8%A5%BF%E6%93%AC%E5%B0%8D%E7%BE%8E%E9%99%90%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E5%90%91%E5%A4%A7%E5%9E%8B%E7%A7%91%E4%BC%81%E8%AA%B2%E7%A8%85-%E5%8F%8D%E6%93%8A%E8%8F%AF%E5%BA%9C%E5%8A%A0%E5%BE%B5%E9%97%9C%E7%A8%85",
+    "published_date": "2026-12-17",
+    "summary": [
+      "巴西政府正評估限制對美稀土出口及向大型科企徵稅，以回應美國加徵關稅。",
+      "反制選項包括拒發輸美稀土出口許可，或對銷美稀土加徵出口關稅。",
+      "巴西稀土儲量居全球第二，若設限或衝擊美國相關供應鏈佈局。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "01283d051fad6a25947ad30e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "路透社：南韓晶片工程師在華因間諜罪被判監八年",
+    "url": "https://www.stheadline.com/realtime-china/3648951/%E8%B7%AF%E9%80%8F%E7%A4%BE%E5%8D%97%E9%9F%93%E6%99%B6%E7%89%87%E5%B7%A5%E7%A8%8B%E5%B8%AB%E5%9C%A8%E8%8F%AF%E5%9B%A0%E9%96%93%E8%AB%9C%E7%BD%AA%E8%A2%AB%E5%88%A4%E7%9B%A3%E5%85%AB%E5%B9%B4",
+    "published_date": "2026-12-17",
+    "summary": [
+      "一名曾任職三星、後加入長鑫存儲的南韓工程師，被中國法院以間諜罪判監八年。",
+      "法院指他涉嫌向南韓情報機構官員洩露長鑫存儲組織架構圖及部分員工姓名。",
+      "該工程師2023年底被拘留，合肥法院另罰款10萬元人民幣，其女兒稱他無法接觸關鍵訊息。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "b76d73dd738217488ce2055a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "懲教署推視像遙距診症 守護在囚者健康 善用科技連繫關懷",
+    "url": "https://www.stheadline.com/breaking-news/3648757/%E6%87%B2%E6%95%99%E7%BD%B2%E6%8E%A8%E8%A6%96%E5%83%8F%E9%81%99%E8%B7%9D%E8%A8%BA%E7%97%87-%E5%AE%88%E8%AD%B7%E5%9C%A8%E5%9B%9A%E8%80%85%E5%81%A5%E5%BA%B7-%E5%96%84%E7%94%A8%E7%A7%91%E6%8A%80%E9%80%A3%E7%B9%AB%E9%97%9C%E6%87%B7",
+    "published_date": "2026-12-17",
+    "summary": [
+      "懲教署與醫管局合作推視像遙距診症，涵蓋精神科、內科及骨科，現有6間院所設設備。",
+      "去年共1134人接受視像診症，較2024年增逾6成；截至2026年10月已近1200人。",
+      "署方今年7月起在3間院所引入專用平板電腦，並將服務擴展至仁濟醫院及瑪嘉烈醫院。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e5e5df17a0012c6ba5883b58",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "BBC財源改革，英國政府2028年起每戶年徵150英鎊，被斥人頭稅。",
+    "url": "https://www.stheadline.com/realtime-world/3648938/BBC%E8%B2%A1%E6%BA%90%E6%94%B9%E9%9D%A9%E8%8B%B1%E5%9C%8B2028%E5%B9%B4%E8%B5%B7%E6%AF%8F%E6%88%B6%E5%B9%B4%E5%BE%B5150%E8%8B%B1%E9%8E%8A-%E8%A2%AB%E6%96%A5%E4%BA%BA%E9%A0%AD%E7%A8%85",
+    "published_date": "2026-12-17",
+    "summary": [
+      "英國文化大臣藍麗珊宣布，2028年起取消每年180英鎊電視牌照費。",
+      "改向全英所有家庭徵收每年150英鎊統一徵費，困難戶可獲100英鎊優惠。",
+      "新制下住戶無論是否觀看電視或BBC節目均須繳費，保守黨批等同人頭稅。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "9d820e7e425e8ff84a10951c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "中國觀察︱今年第65虎現身 追平去年落馬紀錄",
+    "url": "https://www.stheadline.com/realtime-china/3648930/%E4%B8%AD%E5%9C%8B%E8%A7%80%E5%AF%9F%E4%BB%8A%E5%B9%B4%E7%AC%AC65%E8%99%8E%E7%8F%BE%E8%BA%AB-%E8%BF%BD%E5%B9%B3%E5%8E%BB%E5%B9%B4%E8%90%BD%E9%A6%AC%E7%B4%80%E9%8C%84",
+    "published_date": "2026-12-17",
+    "summary": [
+      "中紀委通報吉林省委常委、統戰部部長邱江涉嫌嚴重違紀違法受查。",
+      "邱江成為今年第65名官宣落馬的中管幹部，提前半個月追平去年紀錄。",
+      "距年底仍有兩周，今年落馬「老虎」數量大概率超越去年，再創十八大以來新高。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "0c954e23e24a781a9b6d5eb2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "長沙灣樂年大廈女子企跳  消防到場營救",
+    "url": "https://www.stheadline.com/breaking-news/3648940/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E9%95%B7%E6%B2%99%E7%81%A3%E5%B1%8B%E8%8B%91%E5%A5%B3%E5%AD%90%E5%8D%B1%E5%9D%90%E7%AA%97%E5%A4%96%E7%B0%B7%E7%AF%B7-%E6%B6%88%E9%98%B2%E6%B8%B8%E7%B9%A9%E7%87%9F%E6%95%91",
+    "published_date": "2026-12-17",
+    "summary": [
+      "長沙灣樂年大廈一名女子危坐單位外簷篷企圖跳樓，消防到場戒備。",
+      "消防員由天台游繩而下進行高空拯救，救護車亦到場候命。",
+      "事發於今日早上8時09分，女子被發現坐於高處簷篷，險象環生。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "dc34814bfa552f1722f5d9ab",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "南韓第一夫人G20被指戴名牌首飾 李在明：60元南大門市場平價貨",
+    "url": "https://www.stheadline.com/realtime-world/3648937/%E5%8D%97%E9%9F%93%E7%AC%AC%E4%B8%80%E5%A4%AB%E4%BA%BAG20%E8%A2%AB%E6%8C%87%E6%88%B4%E5%90%8D%E7%89%8C%E9%A6%96%E9%A3%BE-%E6%9D%8E%E5%9C%A8%E6%98%8E%E6%BE%84%E6%B8%8560%E5%85%83%E5%8D%97%E5%A4%A7%E9%96%80%E5%B9%B3%E5%83%B9%E8%B2%A8",
+    "published_date": "2026-12-17",
+    "summary": [
+      "金惠景在邁阿密G20活動佩戴首飾被指總值逾億韓圜，引發網民質疑。",
+      "李在明在X發文稱手鐲於南大門市場以1萬多韓圜購買，笑言被當成1億韓圜。",
+      "青瓦台澄清手錶為本土品牌、戒指無品牌，強調外訪穿戴國產品宣傳韓國品牌。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "74e2d4f5f6c33282460a6da8",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "「脆皮捏捏」DIY爆紅KOL演示燙傷  消防實測210℃蠟液遇水即炸｜有片",
+    "url": "https://www.stheadline.com/realtime-china/3648649/%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8FDIY%E7%88%86%E7%B4%85KOL%E6%BC%94%E7%A4%BA%E7%87%99%E5%82%B7-%E6%B6%88%E9%98%B2%E5%AF%A6%E6%B8%AC210%E8%A0%9F%E6%B6%B2%E9%81%87%E6%B0%B4%E5%8D%B3%E7%82%B8%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-17",
+    "summary": [
+      "內地及香港近日熱傳「脆皮捏捏」自製教學，多地KOL示範時被滾燙蠟油燙傷。",
+      "無錫消防實測蠟液逾210℃，遇水即蒸汽爆炸飛濺，淋豬肉表皮溫度飆至150℃。",
+      "消防提醒勿在蠟鍋旁放水，燙傷應以常溫水沖洗15至20分鐘並求醫。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "794f7e49ebf1b01031a1eb94",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "元朗七人車逆線迎頭撞私家車 碰撞後倒車離開 警方列不顧而去",
+    "url": "https://www.stheadline.com/breaking-news/3648911/%E5%85%83%E6%9C%97%E4%B8%83%E4%BA%BA%E8%BB%8A%E9%80%86%E7%B7%9A%E8%BF%8E%E9%A0%AD%E6%92%9E%E7%A7%81%E5%AE%B6%E8%BB%8A-%E7%A2%B0%E6%92%9E%E5%BE%8C%E5%80%92%E8%BB%8A%E9%9B%A2%E9%96%8B-%E8%AD%A6%E6%96%B9%E5%88%97%E4%B8%8D%E9%A1%A7%E8%80%8C%E5%8E%BB",
+    "published_date": "2026-12-17",
+    "summary": [
+      "元朗東堤街周二晚約9時16分，一輛白色七人車疑逆線撞向私家車。",
+      "七人車碰撞後倒車掉頭駛離現場，警方接報後列交通意外不顧而去。",
+      "事件中無人受傷，警方正跟進涉事七人車下落。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "8e20d2b4a53541828824bf11",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "新西蘭發布網絡威脅應急指引，呼籲國民囤糧水備現金。",
+    "url": "https://www.stheadline.com/realtime-world/3648936/%E6%96%B0%E8%A5%BF%E8%98%AD%E7%99%BC%E7%B6%B2%E7%B5%A1%E5%A8%81%E8%84%85%E6%87%89%E6%80%A5%E6%8C%87%E5%BC%95-%E7%B1%B2%E5%9C%8B%E6%B0%91%E5%9B%A4%E7%B3%A7%E6%B0%B4%E5%82%99%E7%8F%BE%E9%87%91",
+    "published_date": "2026-12-17",
+    "summary": [
+      "新西蘭政府首次發布網絡威脅應急指引，呼籲民眾儲備至少3天食物、飲用水、廁紙及現金。",
+      "新西蘭央行建議民眾在另一間銀行開設後備戶口，以防金融系統遭黑客攻擊癱瘓。",
+      "新西蘭國家網絡安全中心指，截至今年6月的一年內，嚴重網絡犯罪數量已超過過去5年總和。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2490a1eb82ebef08bb7f32d9",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "FDA批准血液檢測產品Galleri，可透過抽血篩查多種癌症。",
+    "url": "https://www.stheadline.com/realtime-world/3648935/%E7%BE%8E%E5%9C%8B%E6%A0%B8%E5%87%86%E8%A1%80%E6%AA%A2%E7%94%A2%E5%93%81-%E5%8F%AF%E6%8F%AA%E5%87%BA50%E7%A8%AE%E7%99%8C%E7%97%87%E8%A8%8A%E8%99%9F",
+    "published_date": "2026-12-17",
+    "summary": [
+      "美國FDA首次批准Galleri血液檢測，可透過一次抽血篩查逾50種癌症。",
+      "兩項大型臨牀研究癌症檢出率分別為35%及31.6%，北美試驗陽性者約77%證實患癌。",
+      "檢測須醫生處方，適用50歲或以上成年人，費用由949美元降至799美元。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "77ac3d889db8efae2d29f55b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20｜中國紅旗專車吸睛 網傳距禮兵僅1厘米 精準停車片熱傳",
+    "url": "https://www.stheadline.com/realtime-china/3648915/G20%E4%B8%AD%E5%9C%8B%E7%B4%85%E6%97%97%E5%B0%88%E8%BB%8A%E5%90%B8%E7%9D%9B-%E7%B6%B2%E5%82%B3%E8%B7%9D%E7%A6%AE%E5%85%B5%E5%83%851%E5%8E%98%E7%B1%B3-%E7%B2%BE%E6%BA%96%E5%81%9C%E8%BB%8A%E7%89%87%E7%86%B1%E5%82%B3%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-17",
+    "summary": [
+      "網傳習近平紅旗專車在G20會場入口停於禮兵面前，車頭與對方僅距約1厘米。",
+      "影片顯示禮兵未有退後，車輛亦無碰撞，習近平其後開門下車進入會場。",
+      "中方以貨機運送兩輛特製紅旗N701赴美，供習近平及核心保安人員使用。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7ff37babd92bdf5803e255f2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20峰會宣言未提到烏克蘭戰爭，萬斯、魯比奧與俄外長談笑風生，引來批評。",
+    "url": "https://www.stheadline.com/realtime-world/3648933/G20%E5%B3%B0%E6%9C%83%E5%AE%A3%E8%A8%80%E6%9C%AA%E6%8F%90%E7%83%8F%E6%88%B0-%E8%90%AC%E6%96%AF-%E9%AD%AF%E6%AF%94%E5%A5%A7%E8%88%87%E4%BF%84%E5%A4%96%E9%95%B7%E8%AB%87%E7%AC%91%E9%A2%A8%E7%94%9F%E6%8D%B1%E8%BD%9F",
+    "published_date": "2026-12-17",
+    "summary": [
+      "G20峰會宣言《多拉爾宣言》長達3000字，完全未提及俄烏戰爭。",
+      "萬斯、魯比奧與俄外長拉夫羅夫在晚宴談笑風生，畫面曝光後引來批評。",
+      "澤連斯基稱若俄同意停戰，他已準備好卸任；特朗普回應稱他應這樣做。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "e56a09abda9bb66ccbfe94b6",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黃仁勳出軌增至四人 美媒：與斯洛文尼亞女子有染",
+    "url": "https://www.stheadline.com/realtime-world/3648912/%E9%BB%83%E4%BB%81%E5%8B%B3%E5%87%BA%E8%BB%8C%E7%BE%8E%E5%AA%92%E6%9B%BE%E8%88%87%E6%96%AF%E6%B4%9B%E6%96%87%E5%B0%BC%E4%BA%9E%E5%A5%B3%E5%AD%90%E6%9C%89%E6%80%A7%E9%97%9C%E4%BF%82-Q%E7%B4%9A%E5%AE%89%E5%85%A8%E8%A8%B1%E5%8F%AF%E5%AF%A9%E6%9F%A5%E5%8F%97%E9%97%9C%E6%B3%A8",
+    "published_date": "2026-12-17",
+    "summary": [
+      "美媒報道黃仁勳在眾議院情報委員會閉門作證時，承認曾與多名外籍女子發生性關係。",
+      "知情人士指其中一名女子來自斯洛文尼亞，另有至少一名女子身處台灣，身份未明。",
+      "黃仁勳曾持有美國能源部Q級安全許可，事件引發國會對申報外國聯繫的關注。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2c67d415b4243c7f0c6da8a5",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "G20︱習近平與高市早苗交談90秒 中日關係惡化後最長互動",
+    "url": "https://www.stheadline.com/realtime-china/3648614/G20%E7%BF%92%E8%BF%91%E5%B9%B3%E8%88%87%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%BA%A4%E8%AB%8790%E7%A7%92-%E4%B8%AD%E6%97%A5%E9%97%9C%E4%BF%82%E6%83%A1%E5%8C%96%E5%BE%8C%E6%9C%80%E9%95%B7%E4%BA%92%E5%8B%95",
+    "published_date": "2026-12-16",
+    "summary": [
+      "習近平與高市早苗在G20峰會期間交談約90秒，為中日關係惡化後最長公開互動。",
+      "高市透露雙方談及甘肅地震，她詢問日方是否需要提供援助，習近平表示感謝。",
+      "高市未說明習近平是否肯定援助提議，只重申致力與中國建立建設性穩定關係。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "10308506258ba2d1879cdf6c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "上水街頭爆斬人血案 兩男捱斬浴血清醒送院 警拘兩男",
+    "url": "https://www.stheadline.com/breaking-news/3648754/%E4%B8%8A%E6%B0%B4%E8%A1%97%E9%A0%AD%E7%88%86%E6%96%AC%E4%BA%BA%E8%A1%80%E6%A1%88-%E5%85%A9%E7%94%B7%E6%8D%B1%E6%96%AC%E6%B5%B4%E8%A1%80%E6%B8%85%E9%86%92%E9%80%81%E9%99%A2-%E8%AD%A6%E6%8B%98%E5%85%A9%E7%94%B7",
+    "published_date": "2026-12-16",
+    "summary": [
+      "上水新功街及新康街交界傍晚發生斬人案，兩名男子遭多名大漢持刀襲擊。",
+      "36歲范男及41歲鄧男左大腿受傷，清醒送北區醫院，施襲者事後逃去。",
+      "警方拘捕36歲陳男及37歲本地男子，案件列傷人案交大埔警區反黑組跟進。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "18d7d0cedf8b91b007003ebb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "網傳10考生被取消電單車考試 運輸署：應考車輛未備有符合要求第三保",
+    "url": "https://www.stheadline.com/breaking-news/3648834/%E7%B6%B2%E5%82%B310%E8%80%83%E7%94%9F%E8%A2%AB%E5%8F%96%E6%B6%88%E9%9B%BB%E5%96%AE%E8%BB%8A%E8%80%83%E8%A9%A6-%E9%81%8B%E8%BC%B8%E7%BD%B2%E6%87%89%E8%80%83%E8%BB%8A%E8%BC%9B%E6%9C%AA%E5%82%99%E6%9C%89%E7%AC%A6%E5%90%88%E8%A6%81%E6%B1%82%E7%AC%AC%E4%B8%89%E4%BF%9D",
+    "published_date": "2026-12-16",
+    "summary": [
+      "網傳約10名電單車考生在何文田天光道考試中心因保險問題未能應考。",
+      "運輸署確認考生應考車輛未備有符合要求的第三者保險，會安排重考。",
+      "事件疑與日前被捕的網紅教車師傅有關，其涉出租無商業第三保電單車。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "700bf601a99c8f7240830fb0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "警察樂隊75載傳承 以悠揚樂韻伴青年成長",
+    "url": "https://www.stheadline.com/breaking-news/3648806/%E8%AD%A6%E5%AF%9F%E6%A8%82%E9%9A%8A75%E8%BC%89%E5%82%B3%E6%89%BF-%E4%BB%A5%E6%82%A0%E6%8F%9A%E6%A8%82%E9%9F%BB%E4%BC%B4%E9%9D%92%E5%B9%B4%E6%88%90%E9%95%B7",
+    "published_date": "2026-12-16",
+    "summary": [
+      "警察樂隊成立75年，每年參與逾400場演奏，自2016年起走訪逾140間學校。",
+      "《樂韻警聲亮校園》踏入10周年，活動加入國歌背景介紹及互動問答。",
+      "警員梁燿韜統籌計劃，曾參與國家主席到港歡迎儀式並做到零失誤。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
   }
 ]
