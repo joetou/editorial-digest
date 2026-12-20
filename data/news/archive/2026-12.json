@@ -1,5 +1,53 @@
 [
   {
+    "id": "9c9cf2cd2f11b599293b7558",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "CNN：烏克蘭成電話詐騙產業基地 每日撥出數百萬電話 單一電話曾騙170萬美元",
+    "url": "https://www.stheadline.com/realtime-world/3650243/CNN%E7%83%8F%E5%85%8B%E8%98%AD%E6%88%90%E9%9B%BB%E8%A9%B1%E8%A9%90%E9%A8%99%E7%94%A2%E6%A5%AD%E5%9F%BA%E5%9C%B0-%E6%AF%8F%E6%97%A5%E6%92%A5%E5%87%BA%E6%95%B8%E7%99%BE%E8%90%AC%E9%9B%BB%E8%A9%B1-%E5%96%AE%E4%B8%80%E9%9B%BB%E8%A9%B1%E6%9B%BE%E9%A8%99170%E8%90%AC%E7%BE%8E%E5%85%83",
+    "published_date": "2026-12-21",
+    "summary": [
+      "CNN調查指烏克蘭成歐洲電話詐騙主要據點，犯罪網絡規模龐大，受害者遍及俄羅斯及歐洲多國。",
+      "詐騙中心利用被盜個人資料、人工智能及心理操控行騙，單一電話線曾騙取約170萬美元。",
+      "烏克蘭當局過去一年搜查逾1,050次、關閉逾340個詐騙中心，國會9月通過新法最高判監10年。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "18f1f6ba66f45af365fc0032",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "烏克蘭防長證實襲克里米亞大橋 鐵路交通全面中斷",
+    "url": "https://www.stheadline.com/realtime-world/3650248/%E7%83%8F%E5%85%8B%E8%98%AD%E9%98%B2%E9%95%B7%E8%AD%89%E5%AF%A6%E8%A5%B2%E5%85%8B%E9%87%8C%E7%B1%B3%E4%BA%9E%E5%A4%A7%E6%A9%8B-%E9%90%B5%E8%B7%AF%E4%BA%A4%E9%80%9A%E5%85%A8%E9%9D%A2%E4%B8%AD%E6%96%B7",
+    "published_date": "2026-12-21",
+    "summary": [
+      "烏克蘭防長證實烏軍夜間多階段攻擊克里米亞大橋，橋拱及鐵路部分錄得逾20次命中。",
+      "俄方指烏軍發射逾200架無人機及導彈，大橋所有服務暫停，正檢查結構受損情況。",
+      "烏方稱部分FP-5「火烈鳥」導彈擊中橋拱支柱與橋身連接位置，鐵路交通完全中斷。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "1f7722e61fe5f8716f7cbe00",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "黎巴嫩首都舉行大型反政府集會 真主黨領袖促驅逐美國大使",
+    "url": "https://www.stheadline.com/realtime-world/3650253/%E9%BB%8E%E5%B7%B4%E5%AB%A9%E9%A6%96%E9%83%BD%E8%88%89%E8%A1%8C%E5%A4%A7%E5%9E%8B%E5%8F%8D%E6%94%BF%E5%BA%9C%E9%9B%86%E6%9C%83-%E7%9C%9F%E4%B8%BB%E9%BB%A8%E9%A0%98%E8%A2%96%E4%BF%83%E9%A9%85%E9%80%90%E7%BE%8E%E5%9C%8B%E5%A4%A7%E4%BD%BF",
+    "published_date": "2026-12-21",
+    "summary": [
+      "黎巴嫩首都貝魯特周日有數以萬計真主黨支持者集會，抗議政府近期針對該組織的措施。",
+      "真主黨領袖卡西姆呼籲政府驅逐美國駐黎大使伊薩，指責對方干涉內政及煽動分歧。",
+      "黎巴嫩總統府否認受外部勢力指使，呼籲各方停止指責，維護國家團結與主權。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "7c4f21c59f3698b4a7cd1d12",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -48,6 +96,102 @@
     "category": "港聞"
   },
   {
+    "id": "97cce785ed7ff651d7f51259",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "國泰飛印度客機疑故障緊急中止起飛 消防戒備無人傷｜有片",
+    "url": "https://www.stheadline.com/breaking-news/3650111/%E5%9C%8B%E6%B3%B0%E9%A3%9B%E5%8D%B0%E5%BA%A6%E5%AE%A2%E6%A9%9F%E7%96%91%E6%95%85%E9%9A%9C%E7%B7%8A%E6%80%A5%E4%B8%AD%E6%AD%A2%E8%B5%B7%E9%A3%9B-%E6%B6%88%E9%98%B2%E6%88%92%E5%82%99%E7%84%A1%E4%BA%BA%E5%82%B7%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-20",
+    "summary": [
+      "國泰CX695航班在香港南跑道準備起飛時系統警報響起，機師中止起飛。",
+      "客機急煞後制動系統過熱，機場消防到場戒備，乘客及機組人員均無受傷。",
+      "國泰安排乘客轉搭另一航機，該航班於晚上11時25分起飛前往新德里。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e017f05f267b61f2020be21b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "寒流襲港｜大帽山跌穿冰點錄-0.6度 警方深夜封路 市民撲空無緣登山",
+    "url": "https://www.stheadline.com/breaking-news/3650155/%E5%AF%92%E6%B5%81%E8%A5%B2%E6%B8%AF%E5%A4%A7%E5%B8%BD%E5%B1%B1%E8%B7%8C%E7%A9%BF%E5%86%B0%E9%BB%9E%E9%8C%84-06%E5%BA%A6-%E8%AD%A6%E6%96%B9%E6%B7%B1%E5%A4%9C%E5%B0%81%E8%B7%AF-%E5%B8%82%E6%B0%91%E6%92%B2%E7%A9%BA%E7%84%A1%E7%B7%A3%E7%99%BB%E5%B1%B1",
+    "published_date": "2026-12-20",
+    "summary": [
+      "寒流襲港，天文台發出寒冷及霜凍警告，市區最低9.9度，大帽山錄得零下0.6度。",
+      "運輸署晚上近11時封閉大帽山道來回方向，警方在荃錦公路交界設封鎖線禁止進入。",
+      "多名市民原擬上山感受低溫或看結霜，到場後遭截停只能折返，有人稱不介意。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "72659eb54b27163a5f2b217c",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "哈爾濱瀕死豬肉｜國務院食安辦約談市政府  60人被採刑事措施",
+    "url": "https://www.stheadline.com/realtime-china/3649792/%E5%93%88%E7%88%BE%E6%BF%B1%E7%80%95%E6%AD%BB%E8%B1%AC%E8%82%89%E5%9C%8B%E5%8B%99%E9%99%A2%E9%A3%9F%E5%AE%89%E8%BE%A6%E7%B4%84%E8%AB%87%E5%B8%82%E6%94%BF%E5%BA%9C-60%E4%BA%BA%E8%A2%AB%E6%8E%A1%E5%88%91%E4%BA%8B%E6%8E%AA%E6%96%BD",
+    "published_date": "2026-12-20",
+    "summary": [
+      "國務院食安辦聯同公安部等部門約談哈爾濱市政府，要求嚴肅追責並堵塞監管漏洞。",
+      "黑龍江省提級調查宰銷瀕死病豬事件，公安已對60人採取刑事強制措施，檢方批捕15人。",
+      "省紀委監委立案審查調查，已對5人採取留置措施，並稱將以零容忍態度深挖徹查。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "df02fef70019e00dd77ad8b1",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "寒潮夾雨雪襲內地  中央氣象台續發低溫黃色預警多省急凍",
+    "url": "https://www.stheadline.com/realtime-china/3650005/%E5%AF%92%E6%BD%AE%E5%85%A7%E5%9C%B0%E5%A4%9A%E7%9C%81%E6%B0%A3%E6%BA%AB%E8%BC%83%E5%B8%B8%E5%B9%B4%E5%81%8F%E4%BD%8E7-%E5%85%A8%E5%9C%8B%E7%94%A8%E9%9B%BB%E8%B2%A0%E8%8D%B7%E9%A6%96%E5%89%B5%E4%BB%8A%E5%86%AC%E6%96%B0%E9%AB%98",
+    "published_date": "2026-12-20",
+    "summary": [
+      "中央氣象台發布大風藍色及低溫黃色預警，多地最低氣溫較同期偏低5℃以上。",
+      "新疆北部、甘肅南部、湖北西部等地部分地區氣溫較歷史同期偏低7℃以上。",
+      "最低氣溫0℃線位於雲南北部、貴州南部至廣東北部、福建南部一帶。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "3be784d6ea1e8883e2b9aefa",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "廣州男求刺激肛塞15cm長膠樽   圖用衣架鈎出反致腸穿孔",
+    "url": "https://www.stheadline.com/realtime-china/3650047/%E5%B0%8B%E5%88%BA%E6%BF%80%E5%87%BA%E4%BA%8B%E5%BB%A3%E5%B7%9E%E7%94%B7%E5%A1%9E15cm%E9%95%B7%E8%86%A0%E6%A8%BD%E5%85%A5%E8%82%9B%E9%96%80-%E8%A1%A3%E6%9E%B6%E9%88%8E%E5%87%BA%E4%B8%8D%E6%9E%9C%E5%8F%8D%E5%88%BA%E7%A9%BF%E8%85%B8%E5%A3%81",
+    "published_date": "2026-12-20",
+    "summary": [
+      "廣州38歲陳姓男子將直徑約9厘米、長15厘米膠樽塞入肛門，膠樽滑入腸道深處。",
+      "他自製30厘米帶鈎衣架企圖取出，反刺穿腸壁，兩件異物卡在體內，硬撐兩日後求醫。",
+      "電腦掃描確診腸穿孔，手術約兩小時取出異物，他須接受腸道造口，預計至少半年後還納。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "d2c0777f96d9ad57f0ca2c8d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "國安部揭滙豐IKEA等178機構  官網遭注入惡意程式碼",
+    "url": "https://www.stheadline.com/realtime-china/3650128/%E5%9C%8B%E5%AE%89%E9%83%A8%E6%8F%AD%E6%BB%99%E8%B1%90IKEA%E7%AD%89178%E6%A9%9F%E6%A7%8B-%E5%AE%98%E7%B6%B2%E9%81%AD%E6%B3%A8%E5%85%A5%E6%83%A1%E6%84%8F%E7%A8%8B%E5%BC%8F%E7%A2%BC",
+    "published_date": "2026-12-20",
+    "summary": [
+      "國安部指攻擊者利用Optimizely漏洞，向178間機構官網注入惡意程式碼。",
+      "受影響機構包括BBC、CNN、滙豐銀行、Zoom及IKEA等知名官網。",
+      "當局呼籲及時更新電腦、手機及app，並核對賬單及關閉不常用調款功能。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
     "id": "f6f5fc4075165c894cae4606",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -75,6 +219,54 @@
       "《紐時》報道黃仁勳曾游說拜登政府反對收緊先進AI晶片出口管制。",
       "黃仁勳在視像會議中要求白宮幕僚長齊恩茨約束沙利文等政策推手。",
       "拜登政府最終公布出口管制規則，未因游說修改，特朗普政府其後撤銷。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "52ab81cd000224cebf8fa09e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "塞爾維亞大爆炸｜美媒：俄方格魯烏幕後策動  疑報復暗中向烏供武",
+    "url": "https://www.stheadline.com/realtime-world/3650002/%E5%A1%9E%E7%88%BE%E7%B6%AD%E4%BA%9E%E5%A4%A7%E7%88%86%E7%82%B8%E7%BE%8E%E5%AA%92%E4%BF%84%E6%96%B9%E6%A0%BC%E9%AD%AF%E7%83%8F%E5%B9%95%E5%BE%8C%E7%AD%96%E5%8B%95-%E7%96%91%E5%A0%B1%E5%BE%A9%E6%9A%97%E4%B8%AD%E5%90%91%E7%83%8F%E4%BE%9B%E6%AD%A6",
+    "published_date": "2026-12-20",
+    "summary": [
+      "貝爾格萊德炸藥廠12月12日爆炸，至少16死逾1,700傷，廠區部分仍列禁區。",
+      "美媒引述情報官員指俄軍情局格魯烏幕後策動，疑報復塞爾維亞暗向烏供武。",
+      "烏方審計顯示2024年曾透過中間人向塞爾維亞購買總值1,300萬美元軍火。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "df1595a724cff0c574f4f94f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "禁酒令失靈？｜駐沖繩美軍再涉酒駕被捕   12月至少兩軍官斷正",
+    "url": "https://www.stheadline.com/realtime-world/3650037/%E7%A6%81%E9%85%92%E4%BB%A4%E5%A4%B1%E9%9D%88%E9%A7%90%E6%B2%96%E7%B9%A9%E7%BE%8E%E8%BB%8D%E5%86%8D%E6%B6%89%E9%85%92%E9%A7%95%E8%A2%AB%E6%8D%95-12%E6%9C%88%E8%87%B3%E5%B0%91%E5%85%A9%E8%BB%8D%E5%AE%98%E6%96%B7%E6%AD%A3",
+    "published_date": "2026-12-20",
+    "summary": [
+      "沖繩警方19日凌晨拘捕29歲駐沖繩美軍士兵麥克弗森，他涉酒後駕駛。",
+      "麥克弗森否認指控，辯稱以為酒已醒；本月已有至少兩名駐沖繩美軍涉酒駕被捕。",
+      "美軍本月收緊非執勤時間自由制度，禁止凌晨零時至5時在基地外飲酒。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "85ef6389c58bc4889892e352",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "比利時破藝術造假集團扣逾6千贗品  法國畢加索展全A貨主嫌輕生",
+    "url": "https://www.stheadline.com/realtime-world/3650067/%E6%AF%94%E5%88%A9%E6%99%82%E7%A0%B4%E8%97%9D%E8%A1%93%E9%80%A0%E5%81%87%E9%9B%86%E5%9C%98%E6%89%A3%E9%80%BE6%E5%8D%83%E8%B4%97%E5%93%81-%E6%B3%95%E5%9C%8B%E7%95%A2%E5%8A%A0%E7%B4%A2%E5%B1%95%E5%85%A8A%E8%B2%A8%E4%B8%BB%E5%AB%8C%E8%BC%95%E7%94%9F",
+    "published_date": "2026-12-20",
+    "summary": [
+      "比利時列日檢方調查跨國藝術品造假集團，查扣約5,500至6,500件藝術品。",
+      "法國布列塔尼畢加索展受檢展品幾乎全為贗品，策展人兼主嫌已輕生身亡。",
+      "行動起出偽造來源證明的文件印章與鋼印，比法兩國續追查其餘涉案人員。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
