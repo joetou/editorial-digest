@@ -1,5 +1,133 @@
 [
   {
+    "id": "bd127c45f40bac8cd7d5b076",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "白牌車司機社交平台招客由香港往內地 警紅磡扣查3輛私家車",
+    "url": "https://www.stheadline.com/breaking-news/3651700/%E7%99%BD%E7%89%8C%E8%BB%8A%E5%8F%B8%E6%A9%9F%E7%A4%BE%E4%BA%A4%E5%B9%B3%E5%8F%B0%E6%8B%9B%E5%AE%A2%E7%94%B1%E9%A6%99%E6%B8%AF%E5%BE%80%E5%85%A7%E5%9C%B0-%E8%AD%A6%E7%B4%85%E7%A3%A1%E6%89%A3%E6%9F%A53%E8%BC%9B%E7%A7%81%E5%AE%B6%E8%BB%8A",
+    "published_date": "2026-12-25",
+    "summary": [
+      "警方在紅磡截獲三輛疑涉非法載客取酬的私家車，並扣留調查及檢驗。",
+      "涉事司機在社交平台招攬乘客，從香港經陸路口岸前往內地多個城市。",
+      "警方強調對跨境白牌車零容忍，將持續以情報主導方式執法。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "59d1a3e1346f2775ca67bdeb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜新界的士掛彩燈鹿角 平安夜穿梭新界九龍 網民質疑涉違法",
+    "url": "https://www.stheadline.com/breaking-news/3651731/%E6%9C%89%E7%89%87%E6%96%B0%E7%95%8C%E7%9A%84%E5%A3%AB%E6%8E%9B%E5%BD%A9%E7%87%88%E9%B9%BF%E8%A7%92-%E5%B9%B3%E5%AE%89%E5%A4%9C%E7%A9%BF%E6%A2%AD%E6%96%B0%E7%95%8C%E4%B9%9D%E9%BE%8D-%E7%B6%B2%E6%B0%91%E8%B3%AA%E7%96%91%E6%B6%89%E9%81%95%E6%B3%95",
+    "published_date": "2026-12-25",
+    "summary": [
+      "一輛新界的士掛滿彩色聖誕燈飾及鹿角，平安夜在屯門公路等地行駛，被網民拍下。",
+      "網民讚司機有心思，亦質疑裝飾涉非法改裝；有人稱該的士晚上被警員截查及拖走。",
+      "報道引述法例指不必要附件或獨特亮燈可違規，最高可罰款1萬元及監禁6個月。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "0ac1baf28b2b2a33d6b21154",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "八鄉兩私家車相撞 37歲司機酒測超標被捕 女乘客頸痛送院",
+    "url": "https://www.stheadline.com/breaking-news/3651735/%E5%85%AB%E9%84%89%E5%85%A9%E7%A7%81%E5%AE%B6%E8%BB%8A%E7%9B%B8%E6%92%9E-37%E6%AD%B2%E5%8F%B8%E6%A9%9F%E9%85%92%E6%B8%AC%E8%B6%85%E6%A8%99%E8%A2%AB%E6%8D%95-%E5%A5%B3%E4%B9%98%E5%AE%A2%E9%A0%B8%E7%97%9B%E9%80%81%E9%99%A2",
+    "published_date": "2026-12-25",
+    "summary": [
+      "八鄉錦上路近吳家村兩輛私家車相撞，一名37歲女乘客頸痛送院。",
+      "警方到場後發現37歲鄧姓男司機酒精呼氣測試超標，涉酒後駕駛被捕。",
+      "另一名64歲鄭姓男司機酒精測試結果為零，涉事兩車均有損毀。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "582bc0d23b0146f40cb6f513",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕期間警東九龍打擊酒駕 逾1400司機接受酒精測試 3男被捕",
+    "url": "https://www.stheadline.com/breaking-news/3651742/%E8%81%96%E8%AA%95%E6%9C%9F%E9%96%93%E8%AD%A6%E6%9D%B1%E4%B9%9D%E9%BE%8D%E6%89%93%E6%93%8A%E9%85%92%E9%A7%95-%E9%80%BE1400%E5%8F%B8%E6%A9%9F%E6%8E%A5%E5%8F%97%E9%85%92%E7%B2%BE%E6%B8%AC%E8%A9%A6-3%E7%94%B7%E8%A2%AB%E6%8D%95",
+    "published_date": "2026-12-25",
+    "summary": [
+      "東九龍總區交通部於聖誕期間展開「追捕者」行動，打擊酒後駕駛。",
+      "人員向逾1,400名司機進行酒精呼氣測試，拘捕3名29至48歲本地男子。",
+      "警方另向兩名男子發口頭警告，並扣留四輛疑非法改裝電單車檢驗。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "638282d40de5b7fd3b7e92eb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "俄羅斯擴大禁止入境名單 反制歐盟新一輪制裁",
+    "url": "https://www.stheadline.com/realtime-world/3651733/%E4%BF%84%E7%BE%85%E6%96%AF%E6%93%B4%E5%A4%A7%E7%A6%81%E6%AD%A2%E5%85%A5%E5%A2%83%E5%90%8D%E5%96%AE-%E5%8F%8D%E5%88%B6%E6%AD%90%E7%9B%9F%E6%96%B0%E4%B8%80%E8%BC%AA%E5%88%B6%E8%A3%81",
+    "published_date": "2026-12-25",
+    "summary": [
+      "俄羅斯外交部發言人扎哈羅娃表示，為反制歐盟制裁，俄方已大幅擴大禁止入境名單。",
+      "名單涵蓋歐洲機構、歐盟成員國及部分支持歐盟對俄政策的歐洲國家代表。",
+      "扎哈羅娃指歐盟第22輪制裁顯示無意和平解決俄烏衝突，俄方將續以政治及經濟手段回應。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "9e24f299b9d6c46f89ebfdc5",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "新加坡國立健保集團系統遭入侵 約110萬居民個人資料或外洩",
+    "url": "https://www.stheadline.com/realtime-world/3651737/%E6%96%B0%E5%8A%A0%E5%9D%A1%E5%9C%8B%E7%AB%8B%E5%81%A5%E4%BF%9D%E9%9B%86%E5%9C%98%E7%B3%BB%E7%B5%B1%E9%81%AD%E5%85%A5%E4%BE%B5-%E7%B4%84110%E8%90%AC%E5%B1%85%E6%B0%91%E5%80%8B%E4%BA%BA%E8%B3%87%E6%96%99%E6%88%96%E5%A4%96%E6%B4%A9",
+    "published_date": "2026-12-25",
+    "summary": [
+      "新加坡國立健保集團客戶關係管理系統於8月及9月遭未經授權存取。",
+      "約110萬名居民姓名、聯絡方式、身份證號碼及慢性疾病資料可能外洩。",
+      "入侵者經互聯網意見調查應用程式進入，醫療及財務資料未受影響。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "efbe6b243f5682ae607c2d8e",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "特朗普稱將簽署AI晶片出口管制法案 承認或引發多項問題",
+    "url": "https://www.stheadline.com/realtime-world/3651738/%E7%89%B9%E6%9C%97%E6%99%AE%E7%A8%B1%E5%B0%87%E7%B0%BD%E7%BD%B2AI%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E6%89%BF%E8%AA%8D%E6%88%96%E5%BC%95%E7%99%BC%E5%A4%9A%E9%A0%85%E5%95%8F%E9%A1%8C",
+    "published_date": "2026-12-25",
+    "summary": [
+      "特朗普表示，即使收緊對華AI晶片出口限制或引發中國報復，他仍會簽署相關法案。",
+      "法案將改革美國先進晶片及製造設備出口管制，並要求企業追蹤晶片流向以防走私。",
+      "中國早前警告可能反制，路透社指中方正考慮對稀土出口實施廣泛新限制甚至全面禁令。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "b324497bb8d30c523923ed3f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美軍據報派數百海軍陸戰隊員赴關塔那摩 特朗普數周內決定是否對古巴動武",
+    "url": "https://www.stheadline.com/realtime-world/3651740/%E7%BE%8E%E8%BB%8D%E6%93%9A%E5%A0%B1%E6%B4%BE%E6%95%B8%E7%99%BE%E6%B5%B7%E8%BB%8D%E9%99%B8%E6%88%B0%E9%9A%8A%E5%93%A1%E8%B5%B4%E9%97%9C%E5%A1%94%E9%82%A3%E6%91%A9-%E7%89%B9%E6%9C%97%E6%99%AE%E6%95%B8%E5%91%A8%E5%85%A7%E6%B1%BA%E5%AE%9A%E6%98%AF%E5%90%A6%E5%B0%8D%E5%8F%A4%E5%B7%B4%E5%8B%95%E6%AD%A6",
+    "published_date": "2026-12-25",
+    "summary": [
+      "特朗普稱未來數周內決定是否對古巴採取軍事行動，並會查清古巴是否製造武器。",
+      "美媒引述官員指五角大樓將派數百名海軍陸戰隊員赴關塔那摩灣參與訓練演習。",
+      "古巴總統迪亞斯卡內爾警告入侵者將面對人間地獄，但表示願與美國化解緊張關係。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "8b95e7434e737a1f48fd7667",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -48,6 +176,70 @@
     "category": "港聞"
   },
   {
+    "id": "0955c426abf02a4a4eb0e0c2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "平安夜．實時交通｜港鐵：較早前暫時關閉的車站出入口已重新開放 西九文化區單向人流管制",
+    "url": "https://www.stheadline.com/breaking-news/3651627/%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%AF%A6%E6%99%82%E4%BA%A4%E9%80%9A%E6%B8%AF%E9%90%B5%E8%BC%83%E6%97%A9%E5%89%8D%E6%9A%AB%E6%99%82%E9%97%9C%E9%96%89%E7%9A%84%E8%BB%8A%E7%AB%99%E5%87%BA%E5%85%A5%E5%8F%A3%E5%B7%B2%E9%87%8D%E6%96%B0%E9%96%8B%E6%94%BE-%E8%A5%BF%E4%B9%9D%E6%96%87%E5%8C%96%E5%8D%80%E5%96%AE%E5%90%91%E4%BA%BA%E6%B5%81%E7%AE%A1%E5%88%B6",
+    "published_date": "2026-12-24",
+    "summary": [
+      "平安夜港島及尖沙咀一帶封路，多條道路交通繁忙，警方實施人潮管制。",
+      "港鐵較早前暫時關閉的車站出入口已重新開放，並呼籲乘客留意最新安排。",
+      "西九文化區實施單向人流管制，公眾應經九龍站E4出口進入，渡輪服務正常。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "edb109ce3fa2f7699e20cb5a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "香港航空飛札幌客機液壓系統警示 起飛不久後折返安全著陸",
+    "url": "https://www.stheadline.com/breaking-news/3651643/%E9%A6%99%E6%B8%AF%E8%88%AA%E7%A9%BA%E9%A3%9B%E6%9C%AD%E5%B9%8C%E5%AE%A2%E6%A9%9F%E6%B6%B2%E5%A3%93%E7%B3%BB%E7%B5%B1%E8%AD%A6%E7%A4%BA-%E8%B5%B7%E9%A3%9B%E4%B8%8D%E4%B9%85%E5%BE%8C%E6%8A%98%E8%BF%94%E5%AE%89%E5%85%A8%E8%91%97%E9%99%B8",
+    "published_date": "2026-12-24",
+    "summary": [
+      "香港航空HX690航班今早飛札幌途中接獲液壓系統警示，折返香港機場安全著陸。",
+      "事件中無人受傷，因札幌機場傍晚宵禁，旅客改乘明日上午航班繼續行程。",
+      "回程航班HX691順延至明日下午返港，港航安排交通及酒店並致歉。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "e87269b8d9cfb76004836105",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "38歲港男泰國布吉醫院墮樓亡 事前參加音樂節後失控 入境處接家屬求助",
+    "url": "https://www.stheadline.com/breaking-news/3651660/38%E6%AD%B2%E6%B8%AF%E7%94%B7%E6%B3%B0%E5%9C%8B%E5%B8%83%E5%90%89%E9%86%AB%E9%99%A2%E5%A2%AE%E6%A8%93%E4%BA%A1-%E4%BA%8B%E5%89%8D%E5%8F%83%E5%8A%A0%E9%9F%B3%E6%A8%82%E7%AF%80%E5%BE%8C%E5%A4%B1%E6%8E%A7-%E5%85%A5%E5%A2%83%E8%99%95%E6%8E%A5%E5%AE%B6%E5%B1%AC%E6%B1%82%E5%8A%A9",
+    "published_date": "2026-12-24",
+    "summary": [
+      "38歲香港男子在泰國布吉一間醫院從4樓墮下身亡，泰國警方正調查原因。",
+      "該男子事發前曾參加音樂節，返酒店後情緒失控，凌晨被送院治理。",
+      "入境處接獲家屬求助，已透過公署及總領事館了解情況並提供協助。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "48dac869be23f5ff798c84d2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕假期港島警方加強打擊爆竊 海陸空出動高調巡邏",
+    "url": "https://www.stheadline.com/breaking-news/3651665/%E8%81%96%E8%AA%95%E5%81%87%E6%9C%9F%E6%B8%AF%E5%B3%B6%E8%AD%A6%E6%96%B9%E5%8A%A0%E5%BC%B7%E6%89%93%E6%93%8A%E7%88%86%E7%AB%8A-%E6%B5%B7%E9%99%B8%E7%A9%BA%E5%87%BA%E5%8B%95%E9%AB%98%E8%AA%BF%E5%B7%A1%E9%82%8F",
+    "published_date": "2026-12-24",
+    "summary": [
+      "警方港島總區聯同多個警區、水警及機動部隊，今日起展開跨部門反爆竊行動。",
+      "行動重點巡查半山、跑馬地及南區山坡密林，並設路障截查可疑車輛及人士。",
+      "無人機隊及政府飛行服務隊夜間巡邏空域，警方呼籲市民鎖好門窗及防盜系統。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
     "id": "f259f65bda8dcfdf8cc37b85",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -75,6 +267,70 @@
       "內地受新一股寒流影響，逾20省區市將出現斷崖式降溫，部分地區降幅可達14℃以上。",
       "廣東東部今日至26日氣溫最多累降11℃，降溫後最低氣溫0℃線將直抵華南。",
       "黑龍江東南部、吉林東南部及遼寧東部降溫最猛，四天最高氣溫累計降幅可達16℃以上。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "f88d1b35dabed99863e21f5d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "iPhone自燃｜16 Pro充電起火燙傷女機主  蘋果賠18 Pro兼醫療費",
+    "url": "https://www.stheadline.com/realtime-china/3651547/iPhone%E8%87%AA%E7%87%8316-Pro%E5%85%85%E9%9B%BB%E8%B5%B7%E7%81%AB%E7%87%99%E5%82%B7%E5%A5%B3%E6%A9%9F%E4%B8%BB-%E8%98%8B%E6%9E%9C%E8%B3%A018-Pro%E5%85%BC%E9%86%AB%E7%99%82%E8%B2%BB",
+    "published_date": "2026-12-24",
+    "summary": [
+      "內地女機主iPhone 16 Pro充電時自燃，手臂燙傷起水泡，床單被袋燒毀。",
+      "蘋果稱起火非產品問題，仍同意更換512GB版iPhone 18 Pro並賠醫療及財物損失。",
+      "涉事手機經授權店購入，從未換電池，蘋果已取走檢測但未公布最終報告。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "b01d51cd4008918b1359cd81",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "金包鎢︱光譜儀證99.9%足金熔化始穿崩  電商指適合送禮婚嫁",
+    "url": "https://www.stheadline.com/realtime-china/3651583/%E9%87%91%E5%8C%85%E9%8E%A2%E5%85%89%E8%AD%9C%E5%84%80%E8%AD%89999%E8%B6%B3%E9%87%91%E7%86%94%E5%8C%96%E5%A7%8B%E7%A9%BF%E5%B4%A9-%E9%9B%BB%E5%95%86%E6%8C%87%E9%81%A9%E5%90%88%E9%80%81%E7%A6%AE%E5%A9%9A%E5%AB%81",
+    "published_date": "2026-12-24",
+    "summary": [
+      "內地電商平台售可定制「金包鎢」假金，外觀有999印記，光譜儀顯示含金量99.99%。",
+      "媒體以2553元人民幣購入8.51克假金戒指，高溫熔化表面後露出黑色鎢金屬。",
+      "報道曝光後相關商品連結已下架，多個涉事電商平台表示已採取措施。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "60ce0040672754f54e312324",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "雲南民宅廚房驚現巨型馬蜂窩大如4隻炒鑊  淡定屋主：入冬唔怕",
+    "url": "https://www.stheadline.com/realtime-china/3651644/%E9%9B%B2%E5%8D%97%E6%B0%91%E5%AE%85%E5%BB%9A%E6%88%BF%E9%A9%9A%E7%8F%BE%E5%B7%A8%E5%9E%8B%E9%A6%AC%E8%9C%82%E7%AA%A9%E5%A4%A7%E5%A6%824%E9%9A%BB%E7%82%92%E9%91%8A-%E6%B7%A1%E5%AE%9A%E5%B1%8B%E4%B8%BB%E5%85%A5%E5%86%AC%E5%94%94%E6%80%95",
+    "published_date": "2026-12-24",
+    "summary": [
+      "雲南昭通鹽津縣一間長期空置民居的廚房牆身，近日發現巨型黃蜂窩，體積約有4隻炒鑊般大。",
+      "屋主李先生外出數月回家才發現蜂窩，因入冬蜂群活躍度低且未傷人，決定暫時保留觀察。",
+      "消防提醒發現大型蜂窩切勿自行拍打、煙燻或噴殺蟲劑，應聯絡消防或專業除蜂人員處理。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "970281f9e00141dac65842b3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "內蒙古前書記孫紹騁貪腐細節曝光  要私企設豪華接待會所",
+    "url": "https://www.stheadline.com/realtime-china/3651658/%E5%85%A7%E8%92%99%E5%8F%A4%E5%89%8D%E6%9B%B8%E8%A8%98%E5%AD%AB%E7%B4%B9%E9%A8%81%E8%B2%AA%E8%85%90%E7%B4%B0%E7%AF%80%E6%9B%9D%E5%85%89-%E8%A6%81%E7%A7%81%E4%BC%81%E8%A8%AD%E8%B1%AA%E8%8F%AF%E6%8E%A5%E5%BE%85%E6%9C%83%E6%89%80",
+    "published_date": "2026-12-24",
+    "summary": [
+      "中紀委通報孫紹騁任內違規收受私企禮金，並要求私企設豪華私人會所。",
+      "孫紹騁在會所接受宴請並飲高檔酒水，另多次在公司餐廳接受宴請。",
+      "孫紹騁被開除黨籍公職，涉嫌犯罪問題移送檢察機關審查起訴。"
     ],
     "summary_version": 2,
     "category": "內地新聞"
@@ -155,6 +411,54 @@
       "法國總統府公布2027年總統大選提前一周，首輪及次輪投票改於4月11日和25日。",
       "原定次輪投票5月2日緊接勞動節，多數政黨反對，政府磋商後決定兩輪一併提前。",
       "選舉將在勞動節前完成，以免示威活動干擾；馬克龍預計明年5月13日卸任。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "e1596361a0446192fe348fba",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聯合國代理秘書長｜波拉德獲聯大批准就任　成81年來首位女性掌舵",
+    "url": "https://www.stheadline.com/realtime-world/3651638/%E8%81%AF%E5%90%88%E5%9C%8B%E4%BB%A3%E7%90%86%E7%A7%98%E6%9B%B8%E9%95%B7%E6%B3%A2%E6%8B%89%E5%BE%B7%E7%8D%B2%E8%81%AF%E5%A4%A7%E6%89%B9%E5%87%86%E5%B0%B1%E4%BB%BB%E6%88%9081%E5%B9%B4%E4%BE%86%E9%A6%96%E4%BD%8D%E5%A5%B3%E6%80%A7%E6%8E%8C%E8%88%B5",
+    "published_date": "2026-12-24",
+    "summary": [
+      "聯合國大會鼓掌通過，批准波拉德由2027年1月1日起出任代理秘書長，任期兩個月。",
+      "66歲的波拉德來自圭亞那，1989年起在聯合國工作，將成聯合國81年來首位女性掌舵人。",
+      "波拉德宣誓後稱懷着深深謙卑領導聯合國，確保和平、發展及人權工作不中斷。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "fb03b062843b468828d3213f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "俄烏聖誕停火｜雙方互控違規 澤連斯基：前線大致平靜但有平民死傷",
+    "url": "https://www.stheadline.com/realtime-world/3651672/%E4%BF%84%E7%83%8F%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E9%9B%99%E6%96%B9%E4%BA%92%E6%8E%A7%E9%81%95%E8%A6%8F-%E6%BE%A4%E9%80%A3%E6%96%AF%E5%9F%BA%E5%89%8D%E7%B7%9A%E5%A4%A7%E8%87%B4%E5%B9%B3%E9%9D%9C%E4%BD%86%E6%9C%89%E5%B9%B3%E6%B0%91%E6%AD%BB%E5%82%B7",
+    "published_date": "2026-12-24",
+    "summary": [
+      "烏俄兩天聖誕停火生效，澤連斯基稱前線大致平靜，但部分地區有違規並致平民死傷。",
+      "俄方指烏軍持續炮擊及無人機攻擊，錄得346宗違規，涉337架無人機及9次炮擊。",
+      "美軍歐洲司令部啟動停火監督溝通管道，烏方提交違規記錄並要求美俄溝通。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "4dfaa773f1c78d4311839e7f",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "特朗普曬與史泰龍合照  手背厚粉貼膠布再陷健康疑雲",
+    "url": "https://www.stheadline.com/realtime-world/3651675/%E7%89%B9%E6%9C%97%E6%99%AE%E6%9B%AC%E8%88%87%E5%8F%B2%E6%B3%B0%E9%BE%8D%E5%90%88%E7%85%A7-%E6%89%8B%E8%83%8C%E5%8E%9A%E7%B2%89%E8%B2%BC%E8%86%A0%E5%B8%83%E5%86%8D%E9%99%B7%E5%81%A5%E5%BA%B7%E7%96%91%E9%9B%B2",
+    "published_date": "2026-12-24",
+    "summary": [
+      "特朗普在社交平台發布與史泰龍等人的合照，右手背貼膠布並塗厚粉，引發健康疑雲。",
+      "網民放大照片後發現膠布周圍膚色明顯塗抹厚重且不均勻的遮瑕粉底。",
+      "特朗普曾確診慢性靜脈功能不全，醫生指右手瘀青與頻繁握手及服阿士匹靈有關。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
