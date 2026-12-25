@@ -368,22 +368,6 @@
     "category": "國際新聞"
   },
   {
-    "id": "45eb7a8ac6b555d46626ace3",
-    "source_id": "singtao",
-    "newspaper": "星島日報",
-    "region": "香港",
-    "title": "傳中國擬大幅收緊稀土出口管制 或實施全面禁令反制美晶片法案",
-    "url": "https://www.stheadline.com/realtime-world/3651398/%E5%82%B3%E4%B8%AD%E5%9C%8B%E6%93%AC%E5%A4%A7%E5%B9%85%E6%94%B6%E7%B7%8A%E7%A8%80%E5%9C%9F%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6-%E6%88%96%E5%AF%A6%E6%96%BD%E5%85%A8%E9%9D%A2%E7%A6%81%E4%BB%A4%E5%8F%8D%E5%88%B6%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95%E6%A1%88",
-    "published_date": "2026-12-24",
-    "summary": [
-      "中國考慮大幅收緊稀土出口管制，包括可能全面禁止，以反制美國新通過的晶片法案。",
-      "中方研究將管制延伸至含中國稀土的外國製晶片設備，並已警告歐洲供應商。",
-      "中國佔全球磁材用稀土精煉產量91%，商務部表明將對美方新法案採取反制。"
-    ],
-    "summary_version": 2,
-    "category": "國際新聞"
-  },
-  {
     "id": "f4f27f95d583a86e46567031",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -6126,5 +6110,213 @@
     ],
     "summary_version": 2,
     "category": "國際新聞"
+  },
+  {
+    "id": "2fad81aae4f21876a09e9640",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "Anthropic被揭亞洲狂掃850噸實體書 拆書掃描訓練AI模型後銷毀惹議",
+    "url": "https://www.stheadline.com/realtime-world/3651991/Anthropic%E8%A2%AB%E6%8F%AD%E4%BA%9E%E6%B4%B2%E7%8B%82%E6%8E%83850%E5%99%B8%E5%AF%A6%E9%AB%94%E6%9B%B8-%E6%8B%86%E6%9B%B8%E6%8E%83%E6%8F%8F%E8%A8%93%E7%B7%B4AI%E6%A8%A1%E5%9E%8B%E5%BE%8C%E9%8A%B7%E6%AF%80%E6%83%B9%E8%AD%B0",
+    "published_date": "2026-12-26",
+    "summary": [
+      "Anthropic在版權訴訟文件中被揭購入大量二手書，拆書脊掃描成電子檔訓練AI模型。",
+      "書本完成掃描後被棄置或銷毀，引發版權界及出版界對破壞實體書的爭議。",
+      "美國法官裁定合法購書數碼化作內部訓練屬合理使用，但網上盜版書庫不獲保障。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "e38f171c4978104ad2ecbfab",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "兩內地少女平安夜尖沙咀疑遇的士拒載 失珍藏相機及證件街頭痛哭",
+    "url": "https://www.stheadline.com/breaking-news/3651989/%E5%85%A9%E5%85%A7%E5%9C%B0%E5%B0%91%E5%A5%B3%E5%B9%B3%E5%AE%89%E5%A4%9C%E5%B0%96%E6%B2%99%E5%92%80%E7%96%91%E9%81%87%E7%9A%84%E5%A3%AB%E6%8B%92%E8%BC%89-%E5%A4%B1%E7%8F%8D%E8%97%8F%E7%9B%B8%E6%A9%9F%E5%8F%8A%E8%AD%89%E4%BB%B6%E8%A1%97%E9%A0%AD%E7%97%9B%E5%93%AD",
+    "published_date": "2026-12-26",
+    "summary": [
+      "17歲內地少女與女網友在尖沙咀截的士，司機疑嫌路程短拒載並趕兩人下車。",
+      "兩女未及取回行李，的士駛走，行李內有證件、財物及兩部珍藏舊相機。",
+      "兩女報案後因金錢不足未能租住酒店，在警署報案室過夜，翌日早上離開。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "8efe775612ee4fa43ddd7ec7",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕節｜英王室成員出席禮拜 查理斯三世率威廉一家現身 卡米拉一原因缺席",
+    "url": "https://www.stheadline.com/realtime-world/3651985/%E8%81%96%E8%AA%95%E7%AF%80%E8%8B%B1%E7%8E%8B%E5%AE%A4%E6%88%90%E5%93%A1%E5%87%BA%E5%B8%AD%E7%A6%AE%E6%8B%9C-%E6%9F%A5%E7%90%86%E6%96%AF%E4%B8%89%E4%B8%96%E7%8E%87%E5%A8%81%E5%BB%89%E4%B8%80%E5%AE%B6%E7%8F%BE%E8%BA%AB-%E5%8D%A1%E7%B1%B3%E6%8B%89%E4%B8%80%E5%8E%9F%E5%9B%A0%E7%BC%BA%E5%B8%AD",
+    "published_date": "2026-12-26",
+    "summary": [
+      "英國王室成員聖誕日在諾福克郡桑德靈厄姆出席傳統禮拜，數百名民眾到場守候。",
+      "查理斯三世與威廉一家現身，王后卡米拉因感染流感缺席。",
+      "安德魯及兩名女兒未出席公開禮拜，哈里與梅根在美國加州過節。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "ae67a957e24b879e9c0210c3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "珍惜生命｜啟德德朗邨68歲翁墮樓　兒子揭發惜返魂無術",
+    "url": "https://www.stheadline.com/breaking-news/3651982/%E7%8F%8D%E6%83%9C%E7%94%9F%E5%91%BD%E5%95%9F%E5%BE%B7%E5%BE%B7%E6%9C%97%E9%82%A868%E6%AD%B2%E7%BF%81%E5%A2%AE%E6%A8%93%E5%85%92%E5%AD%90%E6%8F%AD%E7%99%BC%E6%83%9C%E8%BF%94%E9%AD%82%E7%84%A1%E8%A1%93",
+    "published_date": "2026-12-26",
+    "summary": [
+      "啟德德朗邨德瑩樓昨晚發生墮樓事件，一名68歲姓劉男子倒臥大廈對開。",
+      "警方接獲死者兒子報案後到場，救援人員檢驗後證實男子當場死亡。",
+      "警方初步相信死者從上址單位墮下，現場無遺書，死因有待驗屍確定。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "be706cbb9f377b6cd1a20ecb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "英懷孕女暗比求救手勢19次 機警路人網上查證報警 家暴男友囚11年",
+    "url": "https://www.stheadline.com/realtime-world/3651984/%E6%9C%89%E7%89%87%E8%8B%B1%E6%87%B7%E5%AD%95%E5%A5%B3%E6%9A%97%E6%AF%94%E6%B1%82%E6%95%91%E6%89%8B%E5%8B%A219%E6%AC%A1-%E6%A9%9F%E8%AD%A6%E8%B7%AF%E4%BA%BA%E7%B6%B2%E4%B8%8A%E6%9F%A5%E8%AD%89%E5%A0%B1%E8%AD%A6-%E5%AE%B6%E6%9A%B4%E7%94%B7%E5%8F%8B%E5%9B%9A11%E5%B9%B4",
+    "published_date": "2026-12-26",
+    "summary": [
+      "英國伯克郡一名懷孕女子在商店內向身後比出「540」求救手勢19次，引起女顧客注意。",
+      "女顧客上網查證手勢後報警，警方拘捕其21歲男友格奧爾基耶夫，揭發長期家暴及控制。",
+      "格奧爾基耶夫多項罪名成立，被判監禁11年，刑滿後另須接受3年延長監管。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "66c1cdc45ec0966072661cf1",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "印度恐怖殺妻案｜為8毫子尿片起爭執 印航高層鐵鎚砸頭25下打死妻",
+    "url": "https://www.stheadline.com/realtime-world/3651944/%E5%8D%B0%E5%BA%A6%E6%81%90%E6%80%96%E6%AE%BA%E5%A6%BB%E6%A1%88%E7%82%BA8%E6%AF%AB%E5%AD%90%E5%B0%BF%E7%89%87%E8%B5%B7%E7%88%AD%E5%9F%B7-%E5%8D%B0%E8%88%AA%E9%AB%98%E5%B1%A4%E9%90%B5%E9%8E%9A%E7%A0%B8%E9%A0%AD25%E4%B8%8B%E6%89%93%E6%AD%BB%E5%A6%BB",
+    "published_date": "2026-12-25",
+    "summary": [
+      "印度德里一名33歲印航資深副經理疑因尿片爭執，用鐵鎚狂擊29歲妻子頭部25下致死。",
+      "死者事發前曾致電母親訴苦，稱丈夫為一片10盧比尿片與她爭吵，該通話成最後通話。",
+      "死者父母指女婿重男輕女、索討嫁妝並長期施暴，事發前一個月曾因施暴被拘留一晚。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "63fbee21ec60bec36f37458b",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "空腹吃山楂｜30歲男腹痛3天驚現胃石 醫生內鏡切割逾1小時",
+    "url": "https://www.stheadline.com/realtime-china/3651871/%E7%A9%BA%E8%85%B9%E5%90%83%E5%B1%B1%E6%A5%8230%E6%AD%B2%E7%94%B7%E8%85%B9%E7%97%9B3%E5%A4%A9%E9%A9%9A%E7%8F%BE%E8%83%83%E7%9F%B3-%E9%86%AB%E7%94%9F%E5%85%A7%E9%8F%A1%E5%88%87%E5%89%B2%E9%80%BE1%E5%B0%8F%E6%99%82",
+    "published_date": "2026-12-25",
+    "summary": [
+      "內地一名30多歲男子空腹吃山楂後腹痛腹脹3天，就醫確診胃石症。",
+      "醫生以內鏡耗時逾1小時切割碎石，防止結石移位並繼發腸梗阻。",
+      "醫生指山楂、柿子及黑棗富含鞣酸及果膠，空腹進食易形成胃石。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "5af60eea7021eaf48159b2da",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕夜油麻地果欄爆鹹水管 黃泥水浸貨物 水務署派挖泥機清理現場",
+    "url": "https://www.stheadline.com/breaking-news/3651943/%E8%81%96%E8%AA%95%E5%A4%9C%E6%B2%B9%E9%BA%BB%E5%9C%B0%E6%9E%9C%E6%AC%84%E7%88%86%E9%B9%B9%E6%B0%B4%E7%AE%A1-%E9%BB%83%E6%B3%A5%E6%B0%B4%E6%B5%B8%E8%B2%A8%E7%89%A9-%E6%B0%B4%E5%8B%99%E7%BD%B2%E6%B4%BE%E6%8C%96%E6%B3%A5%E6%A9%9F%E6%B8%85%E7%90%86%E7%8F%BE%E5%A0%B4",
+    "published_date": "2026-12-25",
+    "summary": [
+      "油麻地窩打老道與渡船街交界一條450毫米鹹水供水管爆裂，黃泥水淹浸行車線及水果檔貨物。",
+      "水務署關上水掣並派挖泥機清理淤泥，沖廁水供應不受影響，部分行車線暫時封閉。",
+      "檔主黃先生指貨物被泥水浸壞，損失未算嚴重，並稱已非首次遇爆水管。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "2748e8f2152a25b69bccd933",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕奪命火｜南韓光州百年木屋起火 父母外出購物3兄妹躲廁所慘死",
+    "url": "https://www.stheadline.com/realtime-world/3651928/%E8%81%96%E8%AA%95%E5%A5%AA%E5%91%BD%E7%81%AB%E5%8D%97%E9%9F%93%E5%85%89%E5%B7%9E%E7%99%BE%E5%B9%B4%E6%9C%A8%E5%B1%8B%E8%B5%B7%E7%81%AB-%E7%88%B6%E6%AF%8D%E5%A4%96%E5%87%BA%E8%B3%BC%E7%89%A93%E5%85%84%E5%A6%B9%E8%BA%B2%E5%BB%81%E6%89%80%E6%85%98%E6%AD%BB",
+    "published_date": "2026-12-25",
+    "summary": [
+      "南韓光州一棟96年歷史木屋聖誕日中午起火，屋內三名7至11歲兄妹被發現倒臥廁所，送院不治。",
+      "父母外出購物留下孩子，鄰居發現濃煙報警，消防到場搜救，火勢約下午3時撲滅。",
+      "消防初步推測乾燥木結構令火勢急劇蔓延，警方及消防等將於26日到場視察調查。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f28d7621acf1546f304ed9b1",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "職場欺凌？︱22歲港中深畢業生 入職華為3個月墜亡",
+    "url": "https://www.stheadline.com/realtime-china/3651878/%E8%81%B7%E5%A0%B4%E6%AC%BA%E5%87%8C22%E6%AD%B2%E6%B8%AF%E4%B8%AD%E6%B7%B1%E7%95%A2%E6%A5%AD%E7%94%9F-%E5%85%A5%E8%81%B7%E8%8F%AF%E7%82%BA3%E5%80%8B%E6%9C%88%E5%A2%9C%E4%BA%A1",
+    "published_date": "2026-12-25",
+    "summary": [
+      "22歲港中深畢業生許藝馨入職華為財經部3個多月後，從公司宿舍24樓墮亡。",
+      "家屬指控許藝馨遭導師冷暴力及排擠，請同事喝咖啡無人敢收，華為否認職場霸凌。",
+      "港中深一度清理悼念鮮花捱轟，學院發信致歉並證實有校友離世。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "24508f37346f9e9431bf45af",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "日本入冬最強寒流｜東京26日午後或飄雪 大阪京都亦落雪JR恐停駛",
+    "url": "https://www.stheadline.com/realtime-world/3651905/%E6%97%A5%E6%9C%AC%E5%85%A5%E5%86%AC%E6%9C%80%E5%BC%B7%E5%AF%92%E6%B5%81%E6%9D%B1%E4%BA%AC26%E6%97%A5%E5%8D%88%E5%BE%8C%E6%88%96%E9%A3%84%E9%9B%AA-%E5%A4%A7%E9%98%AA%E4%BA%AC%E9%83%BD%E4%BA%A6%E8%90%BD%E9%9B%AAJR%E6%81%90%E5%81%9C%E9%A7%9B",
+    "published_date": "2026-12-25",
+    "summary": [
+      "日本氣象廳指北日本至西日本約20個道府縣或出現警報級大雪。",
+      "東京26日午後或飄雪，大阪及京都市區平地亦有機會降雪積雪。",
+      "JR多條路線恐延誤或停駛，部分公路或預防性封閉，當局籲避免外出。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "1eaa5df57866b871b1188774",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "鄭州高中斷欄杆3生墜地1癱瘓  調查8年仍無定論",
+    "url": "https://www.stheadline.com/realtime-china/3651868/%E9%84%AD%E5%B7%9E%E9%AB%98%E4%B8%AD%E6%96%B7%E6%AC%84%E6%9D%863%E7%94%9F%E5%A2%9C%E5%9C%B01%E7%99%B1%E7%98%93-%E8%AA%BF%E6%9F%A58%E5%B9%B4%E4%BB%8D%E7%84%A1%E5%AE%9A%E8%AB%96",
+    "published_date": "2026-12-25",
+    "summary": [
+      "鄭州外國語新楓楊學校2018年欄杆斷裂，三名高中生墜樓，小熊高位截癱。",
+      "鄭州市教育局曾通報校長停職，但聯合調查組至今仍未公布調查結果。",
+      "傷者父親熊傑多次追問，學校稱正等待調查結論，責任仍難釐清。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ca6397bc9f2badb9948da9ed",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "梁傑財案｜家人將返廣東親告75歲母死訊 眾籌1億港元設基金會",
+    "url": "https://www.stheadline.com/realtime-china/3651827/%E6%A2%81%E5%82%91%E8%B2%A1%E6%A1%88%E5%AE%B6%E4%BA%BA%E5%B0%87%E8%BF%94%E5%BB%A3%E6%9D%B1%E8%A6%AA%E5%91%8A75%E6%AD%B2%E6%AF%8D%E6%AD%BB%E8%A8%8A-%E7%9C%BE%E7%B1%8C1%E5%84%84%E6%B8%AF%E5%85%83%E8%A8%AD%E5%9F%BA%E9%87%91%E6%9C%83",
+    "published_date": "2026-12-25",
+    "summary": [
+      "家屬將返廣東恩平，親口向75歲梁母告知兒子遇害噩耗，並安放牌位。",
+      "家屬籌設紀念基金會，委聘莫虎團隊研究民事追責，兩律師行均義務代理。",
+      "GoFundMe累計約16.6萬筆捐款，籌得約1296萬美元，即約1億港元。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
   }
 ]
