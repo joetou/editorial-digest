@@ -1,5 +1,85 @@
 [
   {
+    "id": "e8615cf3c101d4f31a7d5487",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "陳奕迅演藝學院開騷 警場外拘兩黃牛黨 主辦方作廢7門票",
+    "url": "https://www.stheadline.com/breaking-news/3652486/%E9%99%B3%E5%A5%95%E8%BF%85%E6%BC%94%E8%97%9D%E5%AD%B8%E9%99%A2%E9%96%8B%E9%A8%B7-%E8%AD%A6%E5%A0%B4%E5%A4%96%E6%8B%98%E5%85%A9%E9%BB%83%E7%89%9B%E9%BB%A8-%E4%B8%BB%E8%BE%A6%E6%96%B9%E4%BD%9C%E5%BB%A27%E9%96%80%E7%A5%A8",
+    "published_date": "2026-12-28",
+    "summary": [
+      "警方在演藝學院外拘捕一男一女，涉以3,000元高價兜售原價1,280元門票。",
+      "警員在被捕男子身上檢獲7張不同日子的陳奕迅演唱會門票。",
+      "經警方通報後，主辦方已將全部7張涉案門票即時作廢。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "036d4dee4cc40005785e7e47",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "導演未嗌Cut︱-4℃台下零觀眾  孫悟空：無人都要演完︱有片",
+    "url": "https://www.stheadline.com/realtime-china/3652350/%E5%B0%8E%E6%BC%94%E6%9C%AA%E5%97%8CCut%E5%B1%B1%E8%A5%BF%E6%99%AF%E5%8D%80-4%E5%8F%B0%E4%B8%8B%E9%9B%B6%E8%A7%80%E7%9C%BE-%E5%AD%AB%E6%82%9F%E7%A9%BA%E7%84%A1%E4%BA%BA%E9%83%BD%E8%A6%81%E6%BC%94%E5%AE%8C%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-28",
+    "summary": [
+      "山西牛魔王逍遙谷景區在-4℃下，孫悟空演員袁國軍面對零觀眾仍完成演出。",
+      "33歲袁國軍演孫悟空逾十年，稱戲已開始即使無人也要演完，戲服單薄最難忘是冷。",
+      "影片在網上熱傳，網民讚其敬業，有人想前往景區看他表演，他仍以平常心看待。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "83b62442abdb6e05c8795cb8",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜巴西女網紅平安夜遭8持槍匪徒綁架　連人帶車擄走被棄工業區",
+    "url": "https://www.stheadline.com/realtime-world/3652512/%E6%9C%89%E7%89%87%E5%A5%B3%E7%B6%B2%E7%B4%85%E5%B9%B3%E5%AE%89%E5%A4%9C%E9%81%AD8%E6%A7%8D%E5%8C%AA%E7%B6%81%E6%9E%B6-%E9%80%A3%E4%BA%BA%E5%B8%B6%E8%BB%8A%E6%93%84%E8%B5%B0-%E8%A2%AB%E6%A3%84%E5%B7%A5%E6%A5%AD%E5%8D%80%E7%8D%B2%E9%80%94%E4%BA%BA%E7%9B%B8%E6%95%91",
+    "published_date": "2026-12-28",
+    "summary": [
+      "巴西女網紅門德斯平安夜在瑪瑙斯遭8名蒙面持槍匪徒包圍，連人帶車被擄走。",
+      "門德斯其後被棄於工業區，獲途人協助安全回家，匪徒搶走珠寶、金錢及汽車。",
+      "警方正追緝8名涉案匪徒，暫未有人落網，閉路電視片段已交予警方調查。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "715f07d976d80c97cec6e38a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "特朗普突拒簽晶片出口管制法案　稱將嚴重損害美中關係",
+    "url": "https://www.stheadline.com/realtime-world/3652513/%E7%89%B9%E6%9C%97%E6%99%AE%E7%AA%81%E6%8B%92%E7%B0%BD%E6%99%B6%E7%89%87%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88-%E6%96%A5%E5%9A%B4%E9%87%8D%E6%90%8D%E5%AE%B3%E7%BE%8E%E4%B8%AD%E9%97%9C%E4%BF%82-%E6%83%9F%E7%84%A1%E5%90%A6%E6%B1%BA%E6%88%96%E5%85%83%E6%97%A6%E8%87%AA%E5%8B%95%E7%94%9F%E6%95%88",
+    "published_date": "2026-12-28",
+    "summary": [
+      "特朗普表示不會簽署《出口管制現代化法案》，稱立法將嚴重損害美中關係。",
+      "特朗普未明言會否否決，若不行使否決權，法案將於2027年元旦自動生效。",
+      "法案禁止高端AI晶片出口中國，並要求加強追蹤及向盟友施壓收緊設備出口。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2f8eb8609050c86035e509d0",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "新婚變悲劇｜英酒店浴缸惡箘超標200倍 新郎蜜月染病亡",
+    "url": "https://www.stheadline.com/realtime-world/3652517/%E6%96%B0%E5%A9%9A%E8%AE%8A%E6%82%B2%E5%8A%87%E8%8B%B1%E9%85%92%E5%BA%97%E6%B5%B4%E7%BC%B8%E6%83%A1%E7%AE%98%E8%B6%85%E6%A8%99200%E5%80%8D-%E6%96%B0%E9%83%8E%E8%9C%9C%E6%9C%88%E6%9F%93%E7%97%85%E4%BA%A1",
+    "published_date": "2026-12-28",
+    "summary": [
+      "英國蘇格蘭60歲男子普雷斯韋爾新婚入住酒店套房，使用按摩浴缸後感染退伍軍人症。",
+      "他婚後僅14日於醫院不治，當局化驗發現浴缸水退伍軍人桿菌濃度超標200倍。",
+      "酒店營運商承認違反健康及安全法例，被判罰款12.9萬英鎊，約135萬港元。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "a5835e069f8373b6e4204a85",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -32,6 +112,22 @@
     "category": "港聞"
   },
   {
+    "id": "41ae8f3286ad4ece1c05c7db",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "聖誕回港人潮｜深圳灣口岸人頭湧湧 往多區直通巴現排隊人龍",
+    "url": "https://www.stheadline.com/breaking-news/3652410/%E8%81%96%E8%AA%95%E5%9B%9E%E6%B8%AF%E4%BA%BA%E6%BD%AE%E6%B7%B1%E5%9C%B3%E7%81%A3%E5%8F%A3%E5%B2%B8%E4%BA%BA%E9%A0%AD%E6%B9%A7%E6%B9%A7-%E5%BE%80%E5%A4%9A%E5%8D%80%E7%9B%B4%E9%80%9A%E5%B7%B4%E7%8F%BE%E6%8E%92%E9%9A%8A%E4%BA%BA%E9%BE%8D",
+    "published_date": "2026-12-27",
+    "summary": [
+      "聖誕假期結束，深圳灣口岸下午起出現回港人潮，直通巴及巴士站排隊。",
+      "記者傍晚直擊，返港市民扶老攜幼，現場秩序大致暢順。",
+      "有市民稱過關約15至20分鐘，有人提早回港避開入夜人潮。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
     "id": "2686636dbeaa0448c00802a0",
     "source_id": "singtao",
     "newspaper": "星島日報",
@@ -59,6 +155,102 @@
       "北京移動及聯通本月公布，將於2026年12月起陸續為用戶關閉境外來電和短信接收功能。",
       "廣東移動自12月19日起以短信確認需求，用戶48小時內未回覆即統一關閉相關功能。",
       "用戶如有跨境聯絡需要，可透過短信指令、客服熱線、App或營業廳重新開通。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "655f1b29cc5a8c76eb0bbc48",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "假滷牛𦟌｜湖北超市¥39.9促銷 平過入貨價揭純豬製成",
+    "url": "https://www.stheadline.com/realtime-china/3652304/%E5%81%87%E6%BB%B7%E7%89%9B%F0%A6%9F%8C%E6%B9%96%E5%8C%97%E8%B6%85%E5%B8%82399%E4%BF%83%E9%8A%B7-%E5%B9%B3%E9%81%8E%E5%85%A5%E8%B2%A8%E5%83%B9%E6%8F%AD%E7%B4%94%E8%B1%AC%E8%A3%BD%E6%88%90",
+    "published_date": "2026-12-27",
+    "summary": [
+      "湖北廣水超市以每斤39.9元促銷「滷牛腱」，售價低於鮮牛肉來貨價，引起監管人員懷疑。",
+      "經DNA檢測證實該批熟食為純豬肉、不含牛肉，涉事商戶已被行政處罰並下架召回產品。",
+      "國家市場監管總局本月18日發布新檢驗方法，精準測定肉製品中豬鴨雞源性成分比例。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "0277aa70c1b5ce61cdefa9a3",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "貓界李子柒｜AI貓咪半年吸粉200萬 接拍Prada香水廣告",
+    "url": "https://www.stheadline.com/realtime-china/3652314/%E8%B2%93%E7%95%8C%E6%9D%8E%E5%AD%90%E6%9F%92AI%E8%B2%93%E5%92%AA%E5%8D%8A%E5%B9%B4%E5%90%B8%E7%B2%89200%E8%90%AC-%E6%8E%A5%E6%8B%8DPrada%E9%A6%99%E6%B0%B4%E5%BB%A3%E5%91%8A",
+    "published_date": "2026-12-27",
+    "summary": [
+      "成都95後創作者以三隻AI貓咪拍鄉村手工影片，半年吸粉逾200萬、播放破5億。",
+      "帳號「貓子柒」獲Prada、雅詩蘭黛等品牌合作，Prada香水商單助其破圈。",
+      "創作者否認半年賺百萬，稱扣除返點、稅費及工具成本後月入數萬元。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "2119e57bee8fe8f6d9b9ed28",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "長春滑雪場｜遊客講電話遭纜車勾頭盔  懸空拖拽墮地受傷︱有片",
+    "url": "https://www.stheadline.com/realtime-china/3652362/%E9%95%B7%E6%98%A5%E6%BB%91%E9%9B%AA%E5%A0%B4%E9%81%8A%E5%AE%A2%E8%AC%9B%E9%9B%BB%E8%A9%B1%E9%81%AD%E7%BA%9C%E8%BB%8A%E5%8B%BE%E9%A0%AD%E7%9B%94-%E6%87%B8%E7%A9%BA%E6%8B%96%E6%8B%BD%E5%A2%AE%E5%9C%B0%E5%8F%97%E5%82%B7%E6%9C%89%E7%89%87",
+    "published_date": "2026-12-27",
+    "summary": [
+      "吉林長春蓮花山滑雪場一名遊客落纜車後繞過感應設施接電話，頭盔遭吊椅腳踏勾住拖拽。",
+      "事主懸空抓欄杆後失衡墮地受傷，送院救治後情況穩定，文旅局已介入調查。",
+      "雪場公布整改措施，將增設警示標誌、加派值守人員並加裝防護網隔離。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ac5d43c34a350c82cff4fe62",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "南京博物院醜聞2.0？︱上海民眾捐祖傳瓷盆  秋霞圃認已下落不明",
+    "url": "https://www.stheadline.com/realtime-china/3652363/%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%86%9C%E8%81%9E20%E4%B8%8A%E6%B5%B7%E6%B0%91%E7%9C%BE%E6%8D%90%E7%A5%96%E5%82%B3%E7%93%B7%E7%9B%86-%E7%A7%8B%E9%9C%9E%E5%9C%83%E8%AA%8D%E5%B7%B2%E4%B8%8B%E8%90%BD%E4%B8%8D%E6%98%8E",
+    "published_date": "2026-12-27",
+    "summary": [
+      "杭州湯先生稱祖父1987年捐出青花瓷盆予上海嘉定秋霞圃，近日查詢獲告知下落不明。",
+      "該瓷盆直徑約27厘米，繪有蝦趣圖案，可能出自明清時期民窯。",
+      "嘉定區園林綠化管理所通報高度重視，已組織多部門聯合調查。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "71b18abbf5f5fed004b1eb98",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "網傳西安的士瘋撞人群  多人倒地浴血家屬發帖求助",
+    "url": "https://www.stheadline.com/realtime-china/3652376/%E7%B6%B2%E5%82%B3%E8%A5%BF%E5%AE%89%E7%9A%84%E5%A3%AB%E7%98%8B%E6%92%9E%E4%BA%BA%E7%BE%A4-%E5%A4%9A%E4%BA%BA%E5%80%92%E5%9C%B0%E6%B5%B4%E8%A1%80%E5%AE%B6%E5%B1%AC%E7%99%BC%E5%B8%96%E6%B1%82%E5%8A%A9",
+    "published_date": "2026-12-27",
+    "summary": [
+      "網傳西安青龍寺附近24日有的士撞入人群及多輛汽車，多人倒地受傷。",
+      "自稱傷者家屬在網上發帖求助，稱父親去世並尋找目擊者了解情況。",
+      "相關影片及話題在內地社交平台被刪，官方未通報，傷亡及原因未明。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "7b1fb6762cd13b54b1f798ac",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "國泰CX257︱香港飛倫敦途中折返  疑高空放油後急降成都",
+    "url": "https://www.stheadline.com/realtime-china/3652378/%E5%9C%8B%E6%B3%B0CX257%E9%A6%99%E6%B8%AF%E9%A3%9B%E5%80%AB%E6%95%A6%E9%80%94%E4%B8%AD%E6%8A%98%E8%BF%94-%E7%96%91%E9%AB%98%E7%A9%BA%E6%94%BE%E6%B2%B9%E5%BE%8C%E6%80%A5%E9%99%8D%E6%88%90%E9%83%BD%E5%85%A8%E5%93%A1%E5%AE%89%E5%85%A8",
+    "published_date": "2026-12-27",
+    "summary": [
+      "國泰CX257由香港飛倫敦途中折返，疑高空放油後急降成都雙流機場。",
+      "國泰稱航班因技術問題按標準程序轉飛成都，所有乘客及機組人員安全。",
+      "國泰正協助受影響乘客，並安排替代客機接載乘客返回香港繼續行程。"
     ],
     "summary_version": 2,
     "category": "內地新聞"
@@ -171,6 +363,22 @@
       "美國國防部公布新版網絡戰略，主張對外國敵手採取更主動應對，並將中國列為首要疑慮來源。",
       "新戰略擬僱用民間企業直接參與網絡軍事任務，並擴大運用人工智能，以在敵手入侵前辨識及阻斷威脅。",
       "國防部長赫格塞思已批准該戰略，但資訊安全專家憂慮監督不足，恐令承包商行動超出合理範圍。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "2bbb5eadbcce066f94ae4b05",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "北海道暴雪︱最強外賣員雪中送餐相片瘋傳  網民：他是冒險家",
+    "url": "https://www.stheadline.com/realtime-world/3652364/%E5%8C%97%E6%B5%B7%E9%81%93%E6%9A%B4%E9%9B%AA%E6%9C%80%E5%BC%B7%E5%A4%96%E8%B3%A3%E5%93%A1%E9%9B%AA%E4%B8%AD%E9%80%81%E9%A4%90%E7%9B%B8%E7%89%87%E7%98%8B%E5%82%B3-%E7%B6%B2%E6%B0%91%E4%BB%96%E6%98%AF%E5%86%92%E9%9A%AA%E5%AE%B6",
+    "published_date": "2026-12-27",
+    "summary": [
+      "日本北海道受寒流吹襲，札幌降大雪，交通嚴重混亂，電車亦停駛。",
+      "一名外賣員在暴風雪中堅持騎單車送餐，照片在網上瘋傳並引發熱議。",
+      "網民佩服其毅力，但更多人擔憂其安全，呼籲極端天氣下應暫停工作。"
     ],
     "summary_version": 2,
     "category": "國際新聞"
