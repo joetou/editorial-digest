@@ -1,19 +1,19 @@
 {
-  "last_run_at": "2026-12-25T22:53:31.233Z",
+  "last_run_at": "2026-12-27T00:46:46.921Z",
   "status": [
     {
       "source_id": "singtao",
       "state": "ok",
-      "message": "取得 13 篇候選報道；同事件只保留一個來源。",
-      "updated_at": "2026-12-25T22:53:13.472Z"
+      "message": "取得 16 篇候選報道；同事件只保留一個來源。",
+      "updated_at": "2026-12-27T00:46:18.052Z"
     },
     {
       "source_id": "macaodaily",
       "state": "waiting",
       "message": "來源頁面尚未提供（HTTP 404）",
-      "updated_at": "2026-12-25T22:53:16.364Z"
+      "updated_at": "2026-12-27T00:46:21.162Z"
     }
   ],
-  "saved": 13,
-  "merged": 1
+  "saved": 15,
+  "merged": 0
 }
