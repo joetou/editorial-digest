@@ -1,5 +1,133 @@
 [
   {
+    "id": "a335e764e833dd287c5b7a0d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "有片｜港鐵調景嶺站疑情侶爭執 男方嘶聲咆哮遭瀏海女兩度摑面 網民笑：超級撒亞人",
+    "url": "https://www.stheadline.com/breaking-news/3652874/%E6%9C%89%E7%89%87%E6%B8%AF%E9%90%B5%E8%AA%BF%E6%99%AF%E5%B6%BA%E7%AB%99%E6%83%85%E4%BE%B6%E7%88%86%E7%88%AD%E5%9F%B7-%E9%BB%91%E8%A1%AB%E7%94%B7%E5%98%B6%E8%81%B2%E5%92%86%E5%93%AE%E9%81%AD%E7%80%8F%E6%B5%B7%E5%A5%B3%E7%8B%A0%E6%91%91%E5%88%B6%E6%AD%A2-%E7%B6%B2%E6%B0%91%E5%98%B2%E8%B6%85%E7%B4%9A%E6%92%92%E4%BA%9E%E4%BA%BA",
+    "published_date": "2026-12-29",
+    "summary": [
+      "網上流傳短片顯示，一對年輕情侶在港鐵調景嶺站內疑似爭執。",
+      "黑衣男子情緒激動嘶聲咆哮，瀏海女子兩度掌摑其臉並質問。",
+      "影片引發網民熱議，多人形容男子吼叫似《龍珠》超級撒亞人。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "1db0e680627ee875ba5b8d8d",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "內地女尖沙咀室內遊樂場失21萬卡地亞鑽鏈 警即日荃灣拘夫婦起回失物",
+    "url": "https://www.stheadline.com/breaking-news/3652882/%E5%85%A7%E5%9C%B0%E5%A5%B3%E5%B0%96%E6%B2%99%E5%92%80%E5%AE%A4%E5%85%A7%E9%81%8A%E6%A8%82%E5%A0%B4%E5%A4%B121%E8%90%AC%E5%8D%A1%E5%9C%B0%E4%BA%9E%E9%91%BD%E9%8F%88-%E8%AD%A6%E5%8D%B3%E6%97%A5%E8%8D%83%E7%81%A3%E6%8B%98%E5%A4%AB%E5%A9%A6%E8%B5%B7%E5%9B%9E%E5%A4%B1%E7%89%A9",
+    "published_date": "2026-12-29",
+    "summary": [
+      "一名43歲內地女子在尖沙咀室內遊樂場遺失約值21萬元的卡地亞鑽石手鏈。",
+      "警方翻查閉路電視後鎖定目標，即日在荃灣拘捕一對40歲夫婦。",
+      "警方在荃灣單位起回失物，案件交由油尖警區刑事調查隊跟進。"
+    ],
+    "summary_version": 2,
+    "category": "港聞"
+  },
+  {
+    "id": "dca8cb68a7ebffbd9b5a3f5a",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "愛國博主涉詐粉絲逾百萬元 帳號被封警方調查",
+    "url": "https://www.stheadline.com/realtime-china/3652899/%E6%84%9B%E5%9C%8B%E5%8D%9A%E4%B8%BB%E6%B6%89%E8%A9%90%E7%B2%89%E7%B5%B2%E9%80%BE%E7%99%BE%E8%90%AC%E5%85%83-%E5%B8%B3%E8%99%9F%E8%A2%AB%E5%B0%81%E8%AD%A6%E6%96%B9%E8%AA%BF%E6%9F%A5",
+    "published_date": "2026-12-29",
+    "summary": [
+      "微信公眾號「血飲」涉利用粉絲信任引流詐騙，已被封號，多地警方介入調查。",
+      "廣西梧州及湖北荊門通報，有居民分別被騙30萬元及90萬元，警方成功止付挽損。",
+      "多名粉絲稱被誘入投資群及下載涉詐APP，累計被騙逾百萬元，部分款項未追回。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "5a206d440442be18d24cb6a2",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "人工智能法草案送審 建分級分類治理機制",
+    "url": "https://www.stheadline.com/realtime-china/3652900/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%B3%95%E8%8D%89%E6%A1%88%E9%80%81%E5%AF%A9-%E5%BB%BA%E5%88%86%E7%B4%9A%E5%88%86%E9%A1%9E%E6%B2%BB%E7%90%86%E6%A9%9F%E5%88%B6",
+    "published_date": "2026-12-29",
+    "summary": [
+      "《人工智能法（草案）》提請十四屆全國人大常委會第二十六次會議初次審議。",
+      "草案共6章81條，提出建立AI分級分類治理機制及動態適應監管體系。",
+      "草案對關鍵AI治理作特別規定，並明確不履行安全義務等行為的法律責任。"
+    ],
+    "summary_version": 2,
+    "category": "內地新聞"
+  },
+  {
+    "id": "ea6ef646b8583833fb442cc8",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "北海道美瑛旅遊巴雪地傾側 港台團友太平門逃生拍大合照",
+    "url": "https://www.stheadline.com/realtime-world/3652881/%E5%8C%97%E6%B5%B7%E9%81%93%E7%BE%8E%E7%91%9B%E6%97%85%E9%81%8A%E5%B7%B4%E9%9B%AA%E5%9C%B0%E5%82%BE%E5%81%B4-%E6%B8%AF%E5%8F%B0%E5%9C%98%E5%8F%8B%E5%A4%AA%E5%B9%B3%E9%96%80%E9%80%83%E7%94%9F%E6%8B%8D%E5%A4%A7%E5%90%88%E7%85%A7",
+    "published_date": "2026-12-29",
+    "summary": [
+      "北海道美瑛町一輛接載港台團友的旅遊巴疑因積雪路滑傾側，車上眾人平安無恙。",
+      "司機指示團友經太平門有序撤離，眾人步行前往拓真館參觀，等候替補車輛。",
+      "數十名團友在傾側旅遊巴前拍大合照，替補車約一個半小時後到場接載繼續行程。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "294666d5e4aa62cc16f3c4cd",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "BHV︱巴黎170年歷史百貨公司結業  顧客傷感告別",
+    "url": "https://www.stheadline.com/realtime-world/3652887/BHV%E5%B7%B4%E9%BB%8E170%E5%B9%B4%E6%AD%B7%E5%8F%B2%E7%99%BE%E8%B2%A8%E5%85%AC%E5%8F%B8%E7%B5%90%E6%A5%AD-%E9%A1%A7%E5%AE%A2%E5%82%B7%E6%84%9F%E5%91%8A%E5%88%A5",
+    "published_date": "2026-12-29",
+    "summary": [
+      "巴黎BHV百貨公司營運170年後於周日結業，700名員工受影響。",
+      "該店1856年開幕，以商品種類繁多聞名，顧客感傷告別。",
+      "BHV近年面臨供應商關係緊張及與Shein合作爭議等困難。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "f5b8d7d2cf1596fe9e4320cb",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美國突襲古巴 | 歐洲多國爆發聲援古巴示威 數千人抗議美軍空襲",
+    "url": "https://www.stheadline.com/realtime-world/3652890/%E7%BE%8E%E5%9C%8B%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4-%E6%AD%90%E6%B4%B2%E5%A4%9A%E5%9C%8B%E7%88%86%E7%99%BC%E8%81%B2%E6%8F%B4%E5%8F%A4%E5%B7%B4%E7%A4%BA%E5%A8%81-%E6%95%B8%E5%8D%83%E4%BA%BA%E6%8A%97%E8%AD%B0%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2",
+    "published_date": "2026-12-29",
+    "summary": [
+      "美國空襲古巴哈瓦那後，歐洲多國城市爆發示威，數千民眾上街聲援古巴。",
+      "巴黎、柏林、羅馬、馬德里、雅典及倫敦等地示威者聚集美國使館外抗議。",
+      "示威者高舉「不要碰古巴」等標語，法國左翼領袖梅朗雄及古巴駐法大使發言譴責美方。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
+    "id": "474b375183438c2b497b6dd6",
+    "source_id": "singtao",
+    "newspaper": "星島日報",
+    "region": "香港",
+    "title": "美軍突襲古巴｜應中俄要求 聯合國安理會周二召開緊急會議",
+    "url": "https://www.stheadline.com/realtime-world/3652892/%E7%BE%8E%E8%BB%8D%E7%AA%81%E8%A5%B2%E5%8F%A4%E5%B7%B4%E6%87%89%E4%B8%AD%E4%BF%84%E8%A6%81%E6%B1%82-%E8%81%AF%E5%90%88%E5%9C%8B%E5%AE%89%E7%90%86%E6%9C%83%E5%91%A8%E4%BA%8C%E5%8F%AC%E9%96%8B%E7%B7%8A%E6%80%A5%E6%9C%83%E8%AD%B0",
+    "published_date": "2026-12-29",
+    "summary": [
+      "美軍空襲古巴首都哈瓦那，應中國及俄羅斯要求，聯合國安理會將於周二召開緊急會議。",
+      "聯合國秘書長古特雷斯譴責空襲違反國際法，呼籲美古雙方保持克制並透過對話解決分歧。",
+      "巴西、墨西哥、南非及歐盟等相繼譴責或質疑美方行動，但美國作為常任理事國擁有否決權。"
+    ],
+    "summary_version": 2,
+    "category": "國際新聞"
+  },
+  {
     "id": "e8615cf3c101d4f31a7d5487",
     "source_id": "singtao",
     "newspaper": "星島日報",
