@@ -1,83 +1,83 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-30T06:23:06.042Z",
+  "last_run_at": "2026-12-30T15:08:16.191Z",
   "last_success_at": "2026-12-27T23:52:07.303Z",
   "model": "deepseek-flash",
-  "requests": 12,
+  "requests": 13,
   "saved": 0,
   "news_saved": 0,
   "status": [
     {
-      "source_id": "hkej",
-      "state": "restricted",
-      "message": "來源 robots.txt 禁止自動抓取，需授權 feed",
-      "updated_at": "2026-12-30T06:22:44.659Z"
-    },
-    {
       "source_id": "mingpao",
       "state": "restricted",
       "message": "無法核實 robots.txt（HTTP 403）",
-      "updated_at": "2026-12-30T06:22:44.827Z"
+      "updated_at": "2026-12-30T15:07:55.421Z"
+    },
+    {
+      "source_id": "hkej",
+      "state": "restricted",
+      "message": "來源 robots.txt 禁止自動抓取，需授權 feed",
+      "updated_at": "2026-12-30T15:07:55.854Z"
     },
     {
       "source_id": "oriental",
       "state": "attention",
       "message": "DeepSeek API HTTP 402",
-      "updated_at": "2026-12-30T06:22:45.692Z"
+      "updated_at": "2026-12-30T15:07:56.427Z"
     },
     {
       "source_id": "takung",
       "state": "attention",
       "message": "來源 HTTP 400",
-      "updated_at": "2026-12-30T06:22:47.466Z"
+      "updated_at": "2026-12-30T15:07:59.242Z"
     },
     {
       "source_id": "scmp",
       "state": "restricted",
       "message": "來源拒絕自動存取（HTTP 403），需授權來源；需要訂閱或授權正文",
-      "updated_at": "2026-12-30T06:22:51.087Z"
+      "updated_at": "2026-12-30T15:08:03.988Z"
     },
     {
       "source_id": "singtao",
       "state": "attention",
       "message": "來源跳轉循環；DeepSeek API HTTP 402",
-      "updated_at": "2026-12-30T06:22:57.480Z"
+      "updated_at": "2026-12-30T15:08:07.118Z"
     },
     {
       "source_id": "hket",
       "state": "restricted",
       "message": "無法核實 robots.txt（HTTP 403）",
-      "updated_at": "2026-12-30T06:22:57.592Z"
+      "updated_at": "2026-12-30T15:08:07.281Z"
     },
     {
       "source_id": "wenwei",
       "state": "attention",
       "message": "來源 HTTP 400",
-      "updated_at": "2026-12-30T06:22:58.373Z"
+      "updated_at": "2026-12-30T15:08:08.364Z"
     },
     {
       "source_id": "hk01",
       "state": "attention",
       "message": "DeepSeek API HTTP 402",
-      "updated_at": "2026-12-30T06:23:01.370Z"
+      "updated_at": "2026-12-30T15:08:11.228Z"
     },
     {
       "source_id": "shimin",
       "state": "attention",
       "message": "無法確認為該報社評",
-      "updated_at": "2026-12-30T06:23:03.299Z"
+      "updated_at": "2026-12-30T15:08:13.446Z"
     },
     {
       "source_id": "macaodaily",
       "state": "waiting",
       "message": "2026-12-30 電子版尚未提供（HTTP 404）；2026-12-29 電子版尚未提供（HTTP 404）；2026-12-28 電子版尚未提供（HTTP 404）；2026-12-27 電子版尚未提供（HTTP 404）",
-      "updated_at": "2026-12-30T06:23:03.521Z"
+      "updated_at": "2026-12-30T15:08:13.670Z"
     },
     {
       "source_id": "houkong",
       "state": "attention",
       "message": "無法確認為該報社評",
-      "updated_at": "2026-12-30T06:23:06.018Z"
+      "updated_at": "2026-12-30T15:08:16.164Z"
     }
   ]
 }
